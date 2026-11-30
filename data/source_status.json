@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T03:07:34.780737+00:00",
+ "generated": "2026-11-30T03:35:27.397306+00:00",
  "failed": 1,
  "total": 19,
  "sources": [
@@ -7,7 +7,7 @@
    "id": "nejm",
    "name": "NEJM",
    "ok": true,
-   "fetched": 59,
+   "fetched": 63,
    "new": 0
   },
   {
@@ -15,7 +15,7 @@
    "name": "The Lancet",
    "ok": true,
    "fetched": 27,
-   "new": 15
+   "new": 0
   },
   {
    "id": "jama",
@@ -28,7 +28,7 @@
    "id": "bmj",
    "name": "BMJ",
    "ok": false,
-   "error": "HTTPError: HTTP Error 404: Not Found"
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "id": "annals",
@@ -83,57 +83,57 @@
    "id": "st-sg",
    "name": "Straits Times Singapore",
    "ok": true,
-   "fetched": 43,
-   "new": 20
+   "fetched": 33,
+   "new": 23
   },
   {
    "id": "st-biz",
    "name": "Straits Times Business",
    "ok": true,
-   "fetched": 23,
-   "new": 11
+   "fetched": 17,
+   "new": 15
   },
   {
    "id": "cna-sg",
    "name": "CNA Singapore",
    "ok": true,
-   "fetched": 20,
-   "new": 7
+   "fetched": 11,
+   "new": 10
   },
   {
    "id": "cna-asia",
    "name": "CNA Asia",
    "ok": true,
    "fetched": 20,
-   "new": 11
+   "new": 14
   },
   {
    "id": "cna-biz",
    "name": "CNA Business",
    "ok": true,
-   "fetched": 20,
+   "fetched": 10,
    "new": 8
   },
   {
    "id": "bbc-world",
    "name": "BBC World",
    "ok": true,
-   "fetched": 26,
-   "new": 21
+   "fetched": 31,
+   "new": 25
   },
   {
    "id": "bbc-biz",
    "name": "BBC Business",
    "ok": true,
-   "fetched": 53,
-   "new": 6
+   "fetched": 46,
+   "new": 9
   },
   {
    "id": "ars",
    "name": "Ars Technica",
    "ok": true,
    "fetched": 20,
-   "new": 2
+   "new": 1
   }
  ]
 }
