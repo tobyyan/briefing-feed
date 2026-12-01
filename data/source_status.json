@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T03:35:27.397306+00:00",
+ "generated": "2026-12-01T11:00:17.882914+00:00",
  "failed": 1,
  "total": 19,
  "sources": [
@@ -28,21 +28,21 @@
    "id": "bmj",
    "name": "BMJ",
    "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "id": "annals",
    "name": "Annals of Internal Medicine (via PubMed)",
    "ok": true,
    "fetched": 50,
-   "new": 0
+   "new": 19
   },
   {
    "id": "bja",
    "name": "British Journal of Anaesthesia",
    "ok": true,
-   "fetched": 150,
-   "new": 0
+   "fetched": 153,
+   "new": 3
   },
   {
    "id": "anaesthesia",
@@ -63,7 +63,7 @@
    "name": "FDA MedWatch safety alerts",
    "ok": true,
    "fetched": 20,
-   "new": 0
+   "new": 1
   },
   {
    "id": "hsa",
@@ -77,63 +77,63 @@
    "name": "MOH press room",
    "ok": true,
    "fetched": 13,
-   "new": 0
+   "new": 3
   },
   {
    "id": "st-sg",
    "name": "Straits Times Singapore",
    "ok": true,
-   "fetched": 33,
-   "new": 23
+   "fetched": 41,
+   "new": 34
   },
   {
    "id": "st-biz",
    "name": "Straits Times Business",
    "ok": true,
-   "fetched": 17,
-   "new": 15
+   "fetched": 40,
+   "new": 37
   },
   {
    "id": "cna-sg",
    "name": "CNA Singapore",
    "ok": true,
-   "fetched": 11,
-   "new": 10
+   "fetched": 20,
+   "new": 20
   },
   {
    "id": "cna-asia",
    "name": "CNA Asia",
    "ok": true,
    "fetched": 20,
-   "new": 14
+   "new": 20
   },
   {
    "id": "cna-biz",
    "name": "CNA Business",
    "ok": true,
-   "fetched": 10,
-   "new": 8
+   "fetched": 20,
+   "new": 20
   },
   {
    "id": "bbc-world",
    "name": "BBC World",
    "ok": true,
-   "fetched": 31,
-   "new": 25
+   "fetched": 23,
+   "new": 22
   },
   {
    "id": "bbc-biz",
    "name": "BBC Business",
    "ok": true,
-   "fetched": 46,
-   "new": 9
+   "fetched": 53,
+   "new": 23
   },
   {
    "id": "ars",
    "name": "Ars Technica",
    "ok": true,
    "fetched": 20,
-   "new": 1
+   "new": 14
   }
  ]
 }
