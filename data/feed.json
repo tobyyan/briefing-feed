@@ -1,17 +1,1447 @@
 {
- "generated": "2026-12-03T21:38:27.986736+00:00",
+ "generated": "2026-12-04T11:07:39.507601+00:00",
  "since_hours": 36,
  "items": [
+  {
+   "title": "[Comment] Offline: Why the Ottawa Charter still matters",
+   "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02443-8/fulltext?rss=yes",
+   "summary": "Who remembers the Ottawa Charter today? Written at the first International Conference on Health Promotion on Nov 21, 1986, the Charter sought to describe how to achieve the goal of Health for All\u2014the inspirational outcome of the Declaration of Alma-Ata, published in 1978. The concept of health promotion was disarmingly simple: \u201cHealth promotion is the process of enabling people to increase control over, and to improve, their health.\u201d Health promotion was not a technical roadmap for strengthening health systems.",
+   "date": "2026-12-05T00:00:00+00:00",
+   "source": "The Lancet",
+   "source_id": "lancet",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "abf76e5e5d129c4f"
+  },
+  {
+   "title": "[World Report] New tuberculosis vaccines: preparations and pitfalls",
+   "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02446-3/fulltext?rss=yes",
+   "summary": "Clinical studies are under way for several promising new tuberculosis vaccines but getting them to the people who most need them will not be easy. Kat Lay reports.",
+   "date": "2026-12-05T00:00:00+00:00",
+   "source": "The Lancet",
+   "source_id": "lancet",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "f8bdd821eb327633"
+  },
+  {
+   "title": "[World Report] Remembering Sabra and Shatila",
+   "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02447-5/fulltext?rss=yes",
+   "summary": "The scale of the killing of Palestinian refugees and Lebanese civilians in 1982 was exposed by health workers. Saleyha Ahsan reports.",
+   "date": "2026-12-05T00:00:00+00:00",
+   "source": "The Lancet",
+   "source_id": "lancet",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "df71e7702b90b13b"
+  },
+  {
+   "title": "[Perspectives] Ramani Atkuri: a forever optimist in rural India",
+   "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02416-5/fulltext?rss=yes",
+   "summary": "\u201cThe fact that we do not invest enough in public health services is well known\u201d, notes Ramani Atkuri, an independent public health physician based in Bangalore, India. \u201cWhen health-care access is already difficult due to distance and poor connectivity, and the public hospital is poorly equipped and staffed, people are pushed to using highly priced private hospitals. The result is that many families go into debt\u201d, she says. And, as the gripping stories collected in her 2026 book Staying Alive: Dispatches from the Margins show, it too often also leads to tragic, untimely deaths, like that of a y",
+   "date": "2026-12-05T00:00:00+00:00",
+   "source": "The Lancet",
+   "source_id": "lancet",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "d70788e845c35925"
+  },
+  {
+   "title": "[Perspectives] A call for activism and health justice",
+   "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02417-7/fulltext?rss=yes",
+   "summary": "In May, 2026, The Lancet announced the formation of a Commission on activism and health. Describing the need for this work, Rochelle A Burgess and colleagues noted: \u201cGiven the irrefutable influences of power and political and commercial interests in all areas of health, activism should be seen by medical and public health communities as indispensable to their mission to improve health. And yet, activism remains a dirty word.\u201d The authors distinguished activism from advocacy. Advocacy calls for improvement; activism requires determination to act.",
+   "date": "2026-12-05T00:00:00+00:00",
+   "source": "The Lancet",
+   "source_id": "lancet",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "60b684d346cbf8ca"
+  },
+  {
+   "title": "[Perspectives] Unwarranted influence",
+   "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02418-9/fulltext?rss=yes",
+   "summary": "When Dwight D Eisenhower, US President from 1953 to 1961, coined the term military\u2013industrial complex in 1961, he did not mean it as a compliment. The arms industry that he and others had encouraged during World War 2 in the interests of national security had become too powerful, and he believed its links to the military threatened democracy. Eisenhower counselled against the undue influence of this new vested interest, warning that \u201cthe potential for the disastrous rise of misplaced power exists and will persist\u201d.",
+   "date": "2026-12-05T00:00:00+00:00",
+   "source": "The Lancet",
+   "source_id": "lancet",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "ccde004d3ff363e6"
+  },
+  {
+   "title": "[Obituary] Felton James Earls",
+   "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02419-0/fulltext?rss=yes",
+   "summary": "Child psychiatrist who led the Project on Human Development in Chicago Neighbourhoods. Born in New Orleans, LA, USA, on Jan 20, 1942, he died in Westwood, MA, USA, from Parkinson's disease progression on Sept 5, 2026, aged 84 years.",
+   "date": "2026-12-05T00:00:00+00:00",
+   "source": "The Lancet",
+   "source_id": "lancet",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "03a3cfdd3eae0288"
+  },
+  {
+   "title": "[Correspondence] One year since the ceasefire: Gaza's patients are still waiting",
+   "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02285-3/fulltext?rss=yes",
+   "summary": "One year since the ceasefire, at least 15 000 patients await medical evacuation from the Gaza Strip.1 These patients do not have the luxury of waiting.2,3 The Israeli Government has fragmented the Palestinian geography, creating scattered health services and restrictions on the movement of patients, staff, and equipment. Although the permit regime that regulated the exit of patients from the Gaza Strip was flawed and unjust, thousands of patients exited the Gaza Strip each month.4 Following Oct 7, 2023, the Israeli Government blocked this humanitarian corridor.",
+   "date": "2026-12-05T00:00:00+00:00",
+   "source": "The Lancet",
+   "source_id": "lancet",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "f5620bf17ee7aaa4"
+  },
+  {
+   "title": "[Correspondence] The future of medical research: human-inspired, AI-conducted",
+   "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02144-6/fulltext?rss=yes",
+   "summary": "In medicine, the use of artificial intelligence (AI) has largely focused on clinical tasks. Recent evidence on AI-assisted hypothesis generation suggests AI will alter how research is conducted from the formation of the question to trial design and analysis, to publication.1",
+   "date": "2026-12-05T00:00:00+00:00",
+   "source": "The Lancet",
+   "source_id": "lancet",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "17dc39fd7829493d"
+  },
+  {
+   "title": "[Correspondence] Contemporary colonialism and health: manifestations and mechanisms",
+   "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02145-8/fulltext?rss=yes",
+   "summary": "Colonialism is increasingly recognised as a structural determinant of health.1,2 Scholarship spanning Indigenous health, occupied territories, resource extraction (including mining and oil and gas production), global health governance, and digital technologies has shown that colonial relationships continue to shape health and health care.1\u20136 Yet these bodies of scholarship have largely developed in parallel, each examining a particular manifestation of colonial power. Contemporary colonialism operates through different structures of control, and treating it as a single phenomenon can obscure t",
+   "date": "2026-12-05T00:00:00+00:00",
+   "source": "The Lancet",
+   "source_id": "lancet",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "cf3df9c2a208cef6"
+  },
+  {
+   "title": "[Correspondence] Consolidating institutions without consolidating the room",
+   "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02287-7/fulltext?rss=yes",
+   "summary": "The Accra Reset High-Level Panel's report, presented at the UN General Assembly in September, 2026, proposes that Gavi, the Vaccine Alliance, the Global Fund, the Global Financing Facility, the Pandemic Fund, and Unitaid sit under one board, one replenishment, and one country interface within 12\u201336 months.1 The body mandated to take such proposals forward, WHO's Joint Task Force on Global Health Architecture Reform, cannot: its terms of reference bar it from proposing mergers; five of its 25 seats belong to the institutions in question, and none to civil society, affected communities, or young",
+   "date": "2026-12-05T00:00:00+00:00",
+   "source": "The Lancet",
+   "source_id": "lancet",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "c31b413bbae1b473"
+  },
+  {
+   "title": "[Correspondence] Understanding reproductive autonomy in Britain",
+   "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02117-3/fulltext?rss=yes",
+   "summary": "Pathak and colleagues provide a foundation for understanding Britain's changing reproductive health landscape.1 Their findings highlight a challenge for reproductive health research and policy: identifying disparities is not the same as explaining them.",
+   "date": "2026-12-05T00:00:00+00:00",
+   "source": "The Lancet",
+   "source_id": "lancet",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "2ca12efd1d1feb74"
+  },
+  {
+   "title": "[Correspondence] Sexual health in Britain after a turbulent decade",
+   "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02118-5/fulltext?rss=yes",
+   "summary": "The latest National Survey of Sexual Attitudes and Lifestyles (Natsal-4)1 provides an important overview of sexual health in Britain following a decade characterised by public health funding constraints, service digitisation, advances in HIV prevention, and the disruption of the COVID-19 pandemic. The survey demonstrates low overall prevalence of laboratory-confirmed sexually transmitted infections (STIs), but highlights persisting concentrations of infection and sexual risk behaviours among people younger than 25 years and other key populations.",
+   "date": "2026-12-05T00:00:00+00:00",
+   "source": "The Lancet",
+   "source_id": "lancet",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "eff00cf3aca7ab47"
+  },
+  {
+   "title": "[Correspondence] LatAm-FINGERS: from evidence to equitable implementation",
+   "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01992-6/fulltext?rss=yes",
+   "summary": "Crivelli and colleagues provide landmark evidence that a culturally adapted multidomain intervention improves cognitive performance among Latin American populations at increased dementia risk.1 The magnitude of the cognitive effect was notable relative to earlier multidomain trials in high-income countries.2,3 The cultural, ethnic, and geographical diversity of the participants is an outstanding strength, but at the point of care, who will it reach?",
+   "date": "2026-12-05T00:00:00+00:00",
+   "source": "The Lancet",
+   "source_id": "lancet",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "c76ebc5a7acfe607"
+  },
+  {
+   "title": "[Correspondence] LatAm-FINGERS: from evidence to equitable implementation \u2013 Authors' reply",
+   "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02288-9/fulltext?rss=yes",
+   "summary": "We thank Barbosa and colleagues for their thoughtful comments on LatAm-FINGERS1 and agree that translating efficacy into equitable access is an essential next challenge. However, the distinction between a randomised controlled trial and health-system delivery is important. Implementation will have its own challenges, but these should not diminish the value of evidence that a culturally adapted multidomain intervention can improve cognitive outcomes in a region historically under-represented in dementia prevention trials.",
+   "date": "2026-12-05T00:00:00+00:00",
+   "source": "The Lancet",
+   "source_id": "lancet",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "cb64807da87f8bc7"
+  },
+  {
+   "title": "[Department of Error] Department of Error",
+   "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02451-7/fulltext?rss=yes",
+   "summary": "Briggs AM, Bowden JL, Risberg MA, et al. Strengthening health systems to prioritise, provide care, and prevent osteoarthritis: a roadmap for global health policy. Lancet 2026; 408: 2475\u201392\u2014In this Health Policy, the colours of the key representing the prevalence per 100 000 people in figure 1 have been corrected. This correction has been made to the online version as of Dec 3, 2026, and the printed version is correct.",
+   "date": "2026-12-05T00:00:00+00:00",
+   "source": "The Lancet",
+   "source_id": "lancet",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "68a0e9ba74d512ae"
+  },
+  {
+   "title": "Exclusive-Online travel agency AirAsia Move to cut up to 30% of staff, sources say",
+   "link": "https://www.channelnewsasia.com/business/exclusive-online-travel-agency-airasia-move-cut-up-30-staff-sources-say-6604921",
+   "summary": "",
+   "date": "2026-12-04T18:51:41+08:00",
+   "source": "CNA Business",
+   "source_id": "cna-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "ed1f3c7b1b1ab963"
+  },
+  {
+   "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+   "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+   "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
+   "date": "2026-12-04T10:51:22+00:00",
+   "source": "BBC Business",
+   "source_id": "bbc-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "d30471c9f18e647d"
+  },
+  {
+   "title": "CSA urges S\u2019pore firms to adopt quantum-safe encryption ahead of deadlines amid AI concerns",
+   "link": "https://www.straitstimes.com/tech/csa-urges-spore-firms-to-adopt-quantum-safe-encryption-ahead-of-deadlines-amid-ai-concerns",
+   "summary": "Shifting from current encryption methods to newer ones can take years.",
+   "date": "2026-12-04T18:40:00+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "f8a90d88a19794da"
+  },
+  {
+   "title": "Sembcorp unit enters agreement with Malaysia\u2019s Petronas to trade LNG",
+   "link": "https://www.straitstimes.com/business/sembcorp-unit-enters-agreement-with-malaysias-petronas-to-trade-lng",
+   "summary": "The collaboration with Petronas is aimed at strengthening the security and resilience of gas supply to Singapore.",
+   "date": "2026-12-04T18:35:00+08:00",
+   "source": "Straits Times Business",
+   "source_id": "st-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "3dcaad6ab46492d4"
+  },
+  {
+   "title": "Incoming Chief Justice Sushil Nair appointed to Presidential Council for Minority Rights",
+   "link": "https://www.straitstimes.com/singapore/incoming-chief-justice-sushil-nair-appointed-to-presidential-council-for-minority-rights",
+   "summary": "He has been appointed member, and will assume the chairmanship on Feb 26 for three years.",
+   "date": "2026-12-04T18:10:00+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "ddb78ef0bb9a7a17"
+  },
+  {
+   "title": "Bitcoin hits two-year low over AI encryption fears",
+   "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+   "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+   "date": "2026-12-04T10:09:32+00:00",
+   "source": "BBC Business",
+   "source_id": "bbc-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "436042d1567000ab"
+  },
+  {
+   "title": "Car crashes into wall of HDB ground-floor unit, another into Northpoint City; no injuries reported",
+   "link": "https://www.straitstimes.com/singapore/car-crashes-into-wall-of-hdb-ground-floor-unit-another-into-northpoint-city-no-injuries-reported",
+   "summary": "Police are investigating both accidents.",
+   "date": "2026-12-04T18:05:00+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "b983a1bebdb6d713"
+  },
+  {
+   "title": "StarHub, M1 to retain sub-brands\u2019 $10 mobile plans for a year after proposed merger",
+   "link": "https://www.straitstimes.com/tech/starhub-m1-to-retain-sub-brands-10-mobile-plans-for-a-year-after-proposed-merger",
+   "summary": "The two telcos also said they would not increase the price of active plans held by existing customers.",
+   "date": "2026-12-04T18:00:00+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "1c0e80c5c44f24b9"
+  },
+  {
+   "title": "Young Africans increasingly keen to study and work in China, report shows",
+   "link": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
+   "summary": "Economic and educational opportunities remain key drivers of migration in several African countries.",
+   "date": "2026-12-04T09:59:28+00:00",
+   "source": "BBC World",
+   "source_id": "bbc-world",
+   "cat": "global",
+   "topic": "Global event",
+   "key": "e84d95a01b308525"
+  },
+  {
+   "title": "Europe's timeline for next generation encryption must be sped up, Romanian minister says",
+   "link": "https://www.channelnewsasia.com/business/europes-timeline-next-generation-encryption-must-be-sped-up-romanian-minister-says-6604791",
+   "summary": "",
+   "date": "2026-12-04T17:52:05+08:00",
+   "source": "CNA Business",
+   "source_id": "cna-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "2550f3e85ef38435"
+  },
+  {
+   "title": "Driving to Malaysia? Expect 5-hour wait or longer at Tuas Checkpoint: ICA",
+   "link": "https://www.straitstimes.com/singapore/driving-to-malaysia-expect-5-hour-wait-or-longer-at-tuas-checkpoint-ica",
+   "summary": "The very heavy departure traffic is due to tailback from Malaysia, said the authority.",
+   "date": "2026-12-04T17:49:17+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "27955afc199308fa"
+  },
+  {
+   "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+   "link": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
+   "summary": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
+   "date": "2026-12-04T09:35:40+00:00",
+   "source": "BBC World",
+   "source_id": "bbc-world",
+   "cat": "global",
+   "topic": "Global event",
+   "key": "e573c36e631bb98c"
+  },
+  {
+   "title": "Suspected China-linked Threads accounts targeted Taiwan polls with thousands of posts, think-tank says",
+   "link": "https://www.channelnewsasia.com/asia/taiwan-elections-china-doublethink-lab-threads-6604446",
+   "summary": "According to Taiwan-based Doublethink Lab, the accounts were mostly critical of the ruling Democratic Progressive Party, and posts from 100 of them attracted more than 25 million views.",
+   "date": "2026-12-04T17:26:25+08:00",
+   "source": "CNA Asia",
+   "source_id": "cna-asia",
+   "cat": "general",
+   "topic": "Southeast Asia",
+   "key": "0cd50c021d85ad40"
+  },
+  {
+   "title": "Singapore International Marathon organisers apologise over long waits, take steps to ease race pack queues",
+   "link": "https://www.channelnewsasia.com/singapore/byd-singapore-international-marathon-long-wait-queue-complaint-6604536",
+   "summary": "Some participants said they waited nearly two hours to collect their race packs.",
+   "date": "2026-12-04T17:24:00+08:00",
+   "source": "CNA Singapore",
+   "source_id": "cna-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "7718684fd2e0d994"
+  },
+  {
+   "title": "SG for Humanity network seeks 100 volunteers to pack winter relief items for Gaza",
+   "link": "https://www.straitstimes.com/singapore/politics/sg-for-humanity-network-seeks-100-volunteers-to-pack-winter-relief-items-for-gaza",
+   "summary": "There will also be an Aid for Gaza 2027 campaign to provide urgent items such as food and clean drinking water.",
+   "date": "2026-12-04T17:23:35+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "942ab9dc2c21f46f"
+  },
+  {
+   "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+   "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+   "summary": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.",
+   "date": "2026-12-04T09:21:24+00:00",
+   "source": "BBC World",
+   "source_id": "bbc-world",
+   "cat": "global",
+   "topic": "Global event",
+   "key": "21a6cb4d89512710"
+  },
+  {
+   "title": "SPCA warns of online impersonation scam after fake call for volunteers emerges on social media",
+   "link": "https://www.straitstimes.com/singapore/spca-warns-of-online-impersonation-scam-after-fake-call-for-volunteers-emerges-on-social-media",
+   "summary": "It said volunteers will never collect personal details or financial details on its behalf.",
+   "date": "2026-12-04T17:00:00+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "fae9c95257105c0f"
+  },
+  {
+   "title": "Man jailed after collecting nearly $960k in scam proceeds from 18 victims",
+   "link": "https://www.straitstimes.com/singapore/courts-crime/man-jailed-after-collecting-nearly-960k-in-scam-proceeds-from-18-victims",
+   "summary": "Guo Chaowen, who is a Chinese national, had collected the money over 38 occasions.",
+   "date": "2026-12-04T16:57:37+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "55a523694cc3c477"
+  },
+  {
+   "title": "Aussie budget carrier Jetstar Airways to stop flights out of Singapore from mid-2027",
+   "link": "https://www.straitstimes.com/singapore/transport/aussie-budget-carrier-jetstar-airways-to-stop-flights-out-of-singapore-from-mid-2027",
+   "summary": "It currently flies four times a week to Melbourne and daily to Denpasar from Singapore.",
+   "date": "2026-12-04T16:56:08+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "09e72ce9d56f7951"
+  },
+  {
+   "title": "New 3-storey glasshouse with restaurants and event space to open at Changi Airport in 2028",
+   "link": "https://www.channelnewsasia.com/lifestyle/dining/1-conserva3-changi-airport-glasshouse-6604571",
+   "summary": "1-Conserva3 will open near Changi Airport Terminal 3 and Jewel Changi Airport in 2028.",
+   "date": "2026-12-04T16:53:00+08:00",
+   "source": "CNA Singapore",
+   "source_id": "cna-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "6810af4340db35c0"
+  },
+  {
+   "title": "American YouTube star IShowSpeed to return to Singapore as part of second Asia tour",
+   "link": "https://www.straitstimes.com/singapore/american-youtube-star-ishowspeed-to-return-to-singapore-as-part-of-second-asia-tour",
+   "summary": "IShowSpeed, who hails from Ohio, last visited Singapore in September 2024.",
+   "date": "2026-12-04T16:50:00+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "518817ea16fadbdd"
+  },
+  {
+   "title": "HSA warns of potent steroid and undeclared ingredients in eczema relief cream",
+   "link": "https://www.straitstimes.com/singapore/hsa-warns-of-potent-steroid-and-undeclared-ingredients-in-eczema-relief-cream",
+   "summary": "Anyone who has used the product should see a doctor as soon as possible.",
+   "date": "2026-12-04T16:30:00+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "46718a5af1d4b6ea"
+  },
+  {
+   "title": "Ninja Van to end consumer-to-consumer deliveries, pick-up and drop-off services in Singapore",
+   "link": "https://www.straitstimes.com/business/ninja-van-to-end-pick-up-drop-off-services-and-consumer-to-consumer-deliveries-in-singapore",
+   "summary": "Customers will continue to receive online retail orders delivered by Ninja Van to their doorstep.",
+   "date": "2026-12-04T16:25:00+08:00",
+   "source": "Straits Times Business",
+   "source_id": "st-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "82844d5c2c3c993e"
+  },
+  {
+   "title": "AI adoption could boost euro zone productivity sharply, ECB's Vujcic says",
+   "link": "https://www.channelnewsasia.com/business/ai-adoption-could-boost-euro-zone-productivity-sharply-ecbs-vujcic-says-6604621",
+   "summary": "",
+   "date": "2026-12-04T16:20:20+08:00",
+   "source": "CNA Business",
+   "source_id": "cna-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "6b9671defe1a0657"
+  },
+  {
+   "title": "MFA warns Singaporeans against travel to Venezuela, Bolivia, Tunisia amid security concerns",
+   "link": "https://www.straitstimes.com/singapore/mfa-warns-singaporeans-against-travel-to-venezuela-bolivia-amid-security-concerns",
+   "summary": "Travellers heading to any of the countries are strongly urged to e-register with MFA at eregister.mfa.gov.sg",
+   "date": "2026-12-04T16:18:00+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "d0eb3dc1fc6e3e93"
+  },
+  {
+   "title": "Independent Chinese bookshop Grassroots Book Room to close in August 2027 after more than 30 years",
+   "link": "https://www.channelnewsasia.com/lifestyle/living/grassroots-book-room-chinese-bookshop-closure-2027-6604531",
+   "summary": "Founded in 1995 by the late Cultural Medallion recipient Yeng Pway Ngon, the independent Chinese bookshop at Bukit Pasoh Road cited the non-renewal of its lease and financial difficulties as reasons for its closure. Its last day of operations will be on Aug 31, 2027.",
+   "date": "2026-12-04T16:18:00+08:00",
+   "source": "CNA Singapore",
+   "source_id": "cna-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "d903148492b5299c"
+  },
+  {
+   "title": "'Even something as basic as blankets': Singapore seeks 100 volunteers to pack Gaza winter relief supplies",
+   "link": "https://www.channelnewsasia.com/singapore/singapore-aid-volunteers-gaza-humanitarian-zaqy-mohamad-6604106",
+   "summary": "Acting Minister-in-charge of Muslim Affairs Zaqy Mohamad says the effort will help families still living in tents in Gaza as winter sets in, with more volunteering opportunities possible as Singapore expands its relief efforts.",
+   "date": "2026-12-04T16:18:00+08:00",
+   "source": "CNA Singapore",
+   "source_id": "cna-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "8b5ba3719152526d"
+  },
+  {
+   "title": "Malaysia's AirAsia to add carbon surcharge on international routes",
+   "link": "https://www.channelnewsasia.com/business/malaysia-airasia-carbon-surcharge-international-routes-6604421",
+   "summary": "The carbon surcharge applies to all international flights sold and operated by AirAsia, AirAsia X, Thai AirAsia, Thai AirAsia X and Indonesia AirAsia from Jan 15.",
+   "date": "2026-12-04T16:06:00+08:00",
+   "source": "CNA Asia",
+   "source_id": "cna-asia",
+   "cat": "general",
+   "topic": "Southeast Asia",
+   "key": "d3e4bdcd5b079127"
+  },
+  {
+   "title": "Four tenants at The Animal Lodge granted short-term extensions as Dec 5 deadline looms",
+   "link": "https://www.channelnewsasia.com/singapore/tenants-animal-lodge-lease-extension-avs-6604351",
+   "summary": "Eight commercial tenants at The Animal Lodge were told in September that their leases would not be renewed as they failed to meet the minimum requirements of a tender exercise.",
+   "date": "2026-12-04T15:45:07+08:00",
+   "source": "CNA Singapore",
+   "source_id": "cna-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "5aed107f7b702592"
+  },
+  {
+   "title": "Kioxia files draft registration to list shares in US",
+   "link": "https://www.channelnewsasia.com/business/kioxia-files-draft-registration-list-shares-in-us-6604506",
+   "summary": "",
+   "date": "2026-12-04T15:29:03+08:00",
+   "source": "CNA Business",
+   "source_id": "cna-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "4c371e0b79acbb62"
+  },
+  {
+   "title": "ComfortDelGro rolls out pet-friendly rides, giving pet owners more options",
+   "link": "https://www.straitstimes.com/singapore/comfortdelgro-rolls-out-pet-friendly-rides-giving-pet-owners-more-options",
+   "summary": "Only household pets approved by the AVS, such as cats and dogs, are allowed on board.",
+   "date": "2026-12-04T15:20:00+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "6bd44a23d991e43c"
+  },
   {
    "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
    "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
    "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-   "date": "2026-12-03T21:35:35+00:00",
+   "date": "2026-12-04T07:16:32+00:00",
    "source": "BBC World",
    "source_id": "bbc-world",
    "cat": "global",
    "topic": "Global event",
    "key": "91357d3317b1727c"
+  },
+  {
+   "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+   "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+   "summary": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
+   "date": "2026-12-04T07:12:22+00:00",
+   "source": "BBC World",
+   "source_id": "bbc-world",
+   "cat": "global",
+   "topic": "Global event",
+   "key": "a22bcaa526a2d2cc"
+  },
+  {
+   "title": "Deep vs. standard neuromuscular blockade and intra\u2010operative safety in complex laparoscopic surgery: a multicentre randomised controlled trial*",
+   "link": "https://associationofanaesthetists-publications.onlinelibrary.wiley.com/doi/10.1111/anae.70464?af=R",
+   "summary": "Anaesthesia, EarlyView.",
+   "date": "2026-12-03T23:10:29-08:00",
+   "source": "Anaesthesia",
+   "source_id": "anaesthesia",
+   "cat": "medical",
+   "topic": "Anaesthesia",
+   "key": "ff9f2272062dc299"
+  },
+  {
+   "title": "The Assembly Place suffers data breach to Campus student hostel website",
+   "link": "https://www.straitstimes.com/singapore/the-assembly-place-suffers-data-breach-to-campus-student-hostel-website",
+   "summary": "No highly sensitive personal data is involved in the incident, such as NRIC, dates of birth or financial information.",
+   "date": "2026-12-04T15:00:00+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "a6b4d837a2bba7a3"
+  },
+  {
+   "title": "Cantor-backed BGC alerts police over unusual trades by Singapore-based trader",
+   "link": "https://www.straitstimes.com/business/cantor-backed-bgc-alerts-police-over-unusual-trades",
+   "summary": "At issue are trades arranged regularly between 2022 and 2025 on behalf of a Saudi Aramco unit.",
+   "date": "2026-12-04T14:55:00+08:00",
+   "source": "Straits Times Business",
+   "source_id": "st-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "27d30ddeeea3db2f"
+  },
+  {
+   "title": "Nepal makes first DNA matches of August flood victims",
+   "link": "https://www.channelnewsasia.com/asia/nepal-flood-dna-matches-victims-6604441",
+   "summary": "Hundreds of foreigners are among the dead and missing, but all 13 people identified through DNA testing so far are Nepalis.",
+   "date": "2026-12-04T14:52:38+08:00",
+   "source": "CNA Asia",
+   "source_id": "cna-asia",
+   "cat": "general",
+   "topic": "Southeast Asia",
+   "key": "7d5c2694333cf3a4"
+  },
+  {
+   "title": "Asian shares fall after US stocks zigzag, Bitcoin tumbles to 2-year low",
+   "link": "https://www.straitstimes.com/business/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear",
+   "summary": "Tech stocks led Asia\u2019s losses as security fears rattled cryptocurrencies and Wall Street grew shaky.",
+   "date": "2026-12-04T14:30:00+08:00",
+   "source": "Straits Times Business",
+   "source_id": "st-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "7e49517669387000"
+  },
+  {
+   "title": "Who are the winners and losers from the Scottish Budget?",
+   "link": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
+   "summary": "BBC Verify has examined what we know about how the Scottish Budget is likely to affect different groups across the country.",
+   "date": "2026-12-04T06:26:00+00:00",
+   "source": "BBC Business",
+   "source_id": "bbc-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "6ec2d313e6341857"
+  },
+  {
+   "title": "AirAsia to enforce up to $4.60 carbon surcharge on international flights from Jan 15, 2027",
+   "link": "https://www.straitstimes.com/business/airasia-to-enforce-up-to-4-60-carbon-surcharge-on-international-flights-from-jan-15-2027",
+   "summary": "",
+   "date": "2026-12-04T14:01:00+08:00",
+   "source": "Straits Times Business",
+   "source_id": "st-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "55694201b7332971"
+  },
+  {
+   "title": "Shinee's Taemin to headline Mediacorp's Let's Celebrate 2027 countdown show",
+   "link": "https://www.channelnewsasia.com/lifestyle/entertainment/shinee-taemin-mediacorp-countdown-show-2027-6604066",
+   "summary": "This year's show will be held at Sentosa's Siloso Beach on Dec 31, and will also feature performances from Benjamin Kheng, Shazza and more.",
+   "date": "2026-12-04T13:51:25+08:00",
+   "source": "CNA Singapore",
+   "source_id": "cna-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "a9488c9977ad1a95"
+  },
+  {
+   "title": "BOJ sees rising inflation risks, but no wage-price spiral, sources say",
+   "link": "https://www.channelnewsasia.com/business/boj-sees-rising-inflation-risks-no-wage-price-spiral-sources-say-6604376",
+   "summary": "",
+   "date": "2026-12-04T13:50:15+08:00",
+   "source": "CNA Business",
+   "source_id": "cna-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "a9abea87929669a4"
+  },
+  {
+   "title": "'Groundbreaking' Japan court ruling recognises overseas same-sex marriage",
+   "link": "https://www.channelnewsasia.com/east-asia/japan-courts-recognises-overseas-same-sex-marriage-first-ruling-6604161",
+   "summary": "A Japanese court recognised a same-sex marriage performed in France, a ruling lawyers say could set a precedent for future unions in Japan.",
+   "date": "2026-12-04T13:48:00+08:00",
+   "source": "CNA Asia",
+   "source_id": "cna-asia",
+   "cat": "general",
+   "topic": "Southeast Asia",
+   "key": "dc0c1953bdd3d10d"
+  },
+  {
+   "title": "Stay safe at sea during the north-east monsoon season: MPA",
+   "link": "https://www.straitstimes.com/singapore/stay-safe-at-sea-during-the-north-east-monsoon-season-mpa",
+   "summary": "People should check weather forecasts and tide conditions, and stay ashore during bad weather.",
+   "date": "2026-12-04T13:34:39+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "68dec9a30e2b524e"
+  },
+  {
+   "title": "Zero1 customers' personal information affected by data security incident",
+   "link": "https://www.channelnewsasia.com/singapore/zero1-cybersecurity-incident-customer-data-affected-6604231",
+   "summary": "Mobile service provider Zero1 said affected customer details including names, dates of birth, mobile numbers, email addresses and residential addresses.",
+   "date": "2026-12-04T13:18:00+08:00",
+   "source": "CNA Singapore",
+   "source_id": "cna-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "fb30a0f2f1256e9f"
+  },
+  {
+   "title": "Public advised to avoid areas in west, east of Singapore over risk of flash floods",
+   "link": "https://www.straitstimes.com/singapore/public-advised-to-avoid-service-road-off-upper-paya-lebar-road-due-to-risk-of-flash-floods",
+   "summary": "Road users are advised to avoid those locations for the next hour.",
+   "date": "2026-12-04T13:13:45+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "adb5b39f460582d6"
+  },
+  {
+   "title": "Man gets jail, fine for using device to blast more than 11,000 WhatsApp phishing messages",
+   "link": "https://www.channelnewsasia.com/singapore/whatsapp-scam-message-crime-6604181",
+   "summary": "Enticed by the highest salary he had ever been offered in his life, 28-year-old delivery driver Lie Dao Jing accepted a job that promised him \"fast cash\".",
+   "date": "2026-12-04T13:11:00+08:00",
+   "source": "CNA Singapore",
+   "source_id": "cna-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "45ea04d2e4965a54"
+  },
+  {
+   "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+   "link": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
+   "summary": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
+   "date": "2026-12-04T05:10:30+00:00",
+   "source": "BBC World",
+   "source_id": "bbc-world",
+   "cat": "global",
+   "topic": "Global event",
+   "key": "eb6382d0cc3b14db"
+  },
+  {
+   "title": "BTS' Jin thanks fans in heartfelt letter as ARMYs celebrate his 34th birthday in Bangkok",
+   "link": "https://www.channelnewsasia.com/lifestyle/entertainment/bts-jin-birthday-bangkok-army-weverse-letter-2026-6604156",
+   "summary": "From an onstage birthday celebration at Rajamangala National Stadium to billboards and decorated trucks around Bangkok, ARMYs have gone all out for Jin's birthday, and the 34-year-old responded by thanking fans in a Weverse letter.",
+   "date": "2026-12-04T13:06:00+08:00",
+   "source": "CNA Asia",
+   "source_id": "cna-asia",
+   "cat": "general",
+   "topic": "Southeast Asia",
+   "key": "4433bfb51ca872b2"
+  },
+  {
+   "title": "US military brings in new off-base rules after Okinawa murder case",
+   "link": "https://www.channelnewsasia.com/east-asia/us-military-new-rules-japan-okinawa-murder-6604201",
+   "summary": "No US military personnel will be allowed in an off-base drinking establishment from midnight to 5am, according to the new rules.",
+   "date": "2026-12-04T13:02:00+08:00",
+   "source": "CNA Asia",
+   "source_id": "cna-asia",
+   "cat": "general",
+   "topic": "Southeast Asia",
+   "key": "f2f53dc6bbf5901a"
+  },
+  {
+   "title": "Lower fees at some private pre-schools from mid-2027 as new grant helps operators stay competitive",
+   "link": "https://www.straitstimes.com/singapore/community/lower-fees-at-some-private-pre-schools-from-mid-2027-as-new-grant-helps-operators-stay-competitive",
+   "summary": "Under the grant, monthly childcare fees for eligible centres will be capped at $600 by 2030.",
+   "date": "2026-12-04T13:00:00+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "dccef7c1462c2474"
+  },
+  {
+   "title": "More families to pay lower preschool fees under new grant helping private operators join government scheme",
+   "link": "https://www.channelnewsasia.com/singapore/preschool-fees-transformation-grant-private-ecda-6604221",
+   "summary": "From mid-2027, full-day childcare fees at participating preschools will be capped at S$1,200 before GST, and gradually reduced to S$600 by 2030.",
+   "date": "2026-12-04T13:00:00+08:00",
+   "source": "CNA Singapore",
+   "source_id": "cna-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "b6d8eb4bdafad119"
+  },
+  {
+   "title": "Guilty of \u2018butchery\u2019: Ex-husband, 2 former in-laws convicted of murdering Hong Kong socialite Abby Choi",
+   "link": "https://www.channelnewsasia.com/east-asia/hong-kong-abby-choi-murder-ex-husband-former-in-laws-found-guilty-6604241",
+   "summary": "Choi\u2019s ex-husband, Alex Kwong, his brother, Anthony Kwong, and their father, Kwong Kau, were given mandatory life sentences.",
+   "date": "2026-12-04T12:54:00+08:00",
+   "source": "CNA Asia",
+   "source_id": "cna-asia",
+   "cat": "general",
+   "topic": "Southeast Asia",
+   "key": "4f95fd4532786f5f"
+  },
+  {
+   "title": "Australian cyber breaches mount in 2026",
+   "link": "https://www.channelnewsasia.com/business/australian-cyber-breaches-mount-in-2026-6603826",
+   "summary": "",
+   "date": "2026-12-04T12:50:31+08:00",
+   "source": "CNA Business",
+   "source_id": "cna-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "25a1e1f9de5a934d"
+  },
+  {
+   "title": "Oil extends decline as rising US inventories offset Middle East disruptions",
+   "link": "https://www.channelnewsasia.com/business/oil-extends-decline-rising-us-inventories-offset-middle-east-disruptions-6603811",
+   "summary": "",
+   "date": "2026-12-04T12:43:31+08:00",
+   "source": "CNA Business",
+   "source_id": "cna-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "038f1416aada2d29"
+  },
+  {
+   "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+   "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+   "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
+   "date": "2026-12-04T04:38:48+00:00",
+   "source": "BBC World",
+   "source_id": "bbc-world",
+   "cat": "global",
+   "topic": "Global event",
+   "key": "d191860275e4251a"
+  },
+  {
+   "title": "South Korean rom-com set in Singapore wins Mediacorp pitch",
+   "link": "https://www.channelnewsasia.com/lifestyle/entertainment/korean-rom-com-wins-mediacorp-pitch-6603831",
+   "summary": "The winning project, My Ex's Honeymoon, follows a Korean tour guide tasked with leading her ex-boyfriend's honeymoon tour in Singapore.",
+   "date": "2026-12-04T12:34:00+08:00",
+   "source": "CNA Singapore",
+   "source_id": "cna-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "f80bbcc029ea95da"
+  },
+  {
+   "title": "Malaysia considers delaying start of school year for some students after exam paper leak",
+   "link": "https://www.channelnewsasia.com/asia/malaysia-delays-school-year-2027-exam-paper-leak-6604136",
+   "summary": "Malaysia\u2019s 2027 school year is scheduled to begin nationwide on Jan 4, a week before the rescheduled national examinations.",
+   "date": "2026-12-04T12:32:00+08:00",
+   "source": "CNA Asia",
+   "source_id": "cna-asia",
+   "cat": "general",
+   "topic": "Southeast Asia",
+   "key": "5ca702862fffd655"
+  },
+  {
+   "title": "Business Insider to cut nearly half of staff in Singapore in global layoffs",
+   "link": "https://www.straitstimes.com/business/business-insider-to-cut-nearly-half-of-staff-in-singapore-in-global-layoffs",
+   "summary": "The German-owned publisher had nine Singapore-based staff listed on LinkedIn, according to ST\u2019s count.",
+   "date": "2026-12-04T12:31:52+08:00",
+   "source": "Straits Times Business",
+   "source_id": "st-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "2e4b85d05910a162"
+  },
+  {
+   "title": "Heightened security in Indonesia\u2019s Papua region as death toll from riots rises to 62",
+   "link": "https://www.channelnewsasia.com/asia/indonesia-papua-violence-deaths-6604151",
+   "summary": "Authorities will strengthen security around student dormitories and public facilities and improve early-warning capabilities to prevent further clashes, said Coordinating Minister for Political and Security Affairs Dudung Abdurachman.",
+   "date": "2026-12-04T12:30:00+08:00",
+   "source": "CNA Asia",
+   "source_id": "cna-asia",
+   "cat": "general",
+   "topic": "Southeast Asia",
+   "key": "7dda6433822f3379"
+  },
+  {
+   "title": "Exiled opposition leader Edmundo Gonz\u00e1lez returns to Venezuela",
+   "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+   "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicol\u00e1s Maduro.",
+   "date": "2026-12-04T04:22:31+00:00",
+   "source": "BBC World",
+   "source_id": "bbc-world",
+   "cat": "global",
+   "topic": "Global event",
+   "key": "008f234d12a64f6b"
+  },
+  {
+   "title": "Woolworths says 14 million Australian customers' data exposed in cyber breach",
+   "link": "https://www.channelnewsasia.com/business/woolworths-says-14-million-australian-customers-data-exposed-in-cyber-breach-6604176",
+   "summary": "",
+   "date": "2026-12-04T12:10:10+08:00",
+   "source": "CNA Business",
+   "source_id": "cna-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "2b76231ecba86595"
+  },
+  {
+   "title": "Australian shares head for best week in eight months ahead of RBA decision",
+   "link": "https://www.straitstimes.com/business/australian-shares-head-for-best-week-in-eight-months-ahead-of-rba-decision",
+   "summary": "The RBA is expected to keep its cash rate at 4.85% on Dec 1, a near two-decade high.",
+   "date": "2026-12-04T12:10:00+08:00",
+   "source": "Straits Times Business",
+   "source_id": "st-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "0e85fe0c398028b5"
+  },
+  {
+   "title": "Singapore International Marathon organisers eye Platinum status with revamped route; plan future wheelchair category",
+   "link": "https://www.channelnewsasia.com/singapore/byd-singapore-international-marathon-eye-platinum-status-inclusivity-6604076",
+   "summary": "With a revamped route and new race features, organisers hope to elevate the national marathon to the world's top tier.",
+   "date": "2026-12-04T12:09:54+08:00",
+   "source": "CNA Singapore",
+   "source_id": "cna-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "0717f6019c53af1f"
+  },
+  {
+   "title": "Duterte defends wealth, decries allies' 'persecution' at impeachment trial",
+   "link": "https://www.channelnewsasia.com/asia/philippine-vp-sara-duterte-takes-stand-impeachment-trial-6604131",
+   "summary": "If convicted, she could be barred for life from holding political office.",
+   "date": "2026-12-04T12:02:00+08:00",
+   "source": "CNA Asia",
+   "source_id": "cna-asia",
+   "cat": "general",
+   "topic": "Southeast Asia",
+   "key": "43b47d1e0a55c9c9"
+  },
+  {
+   "title": "Australia to see reduced government revenue as economy slows",
+   "link": "https://www.straitstimes.com/business/australia-to-see-reduced-government-revenue-as-economy-slows",
+   "summary": "Australia\u2019s economy has been buffeted by elevated borrowing costs and stubbornly strong inflation.",
+   "date": "2026-12-04T11:35:00+08:00",
+   "source": "Straits Times Business",
+   "source_id": "st-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "27b588739f8a8d2c"
+  },
+  {
+   "title": "Mediacorp's CNA wins 4 awards at Asian Academy Creative Awards 2026, The Violinist bags two",
+   "link": "https://www.channelnewsasia.com/singapore/cna-wins-asian-academy-creative-awards-2026-6603971",
+   "summary": "Singapore scored a total of seven wins at this year's Asian Academy Creative Awards, held on Thursday (Dec 3) night.",
+   "date": "2026-12-04T11:33:00+08:00",
+   "source": "CNA Singapore",
+   "source_id": "cna-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "1cf7d2e760785ef0"
+  },
+  {
+   "title": "2nd man who drove around S\u2019pore with \u2018blaster device\u2019 to send phishing messages jailed for cheating",
+   "link": "https://www.straitstimes.com/singapore/courts-crime/2nd-man-who-drove-around-spore-with-blaster-device-to-send-phishing-messages-jailed-for-cheating",
+   "summary": "More than 11,000 phishing messages were transmitted to multiple people in Singapore.",
+   "date": "2026-12-04T11:26:07+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "0da19fd708ff844d"
+  },
+  {
+   "title": "From arcade hangouts to a 2030 reboot: SingLand CEO\u2019s vision for Marina Square",
+   "link": "https://www.straitstimes.com/business/companies-markets/from-arcade-hangouts-to-a-2030-reboot-singland-ceos-vision-for-marina-square",
+   "summary": "Jonathan Eu plans to ditch traditional anchor tenants and offer longer runways to home-grown start-ups.",
+   "date": "2026-12-04T11:23:00+08:00",
+   "source": "Straits Times Business",
+   "source_id": "st-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "b872114b74b0e87f"
+  },
+  {
+   "title": "US administration officials met with signers of AI accord on Thursday",
+   "link": "https://www.channelnewsasia.com/business/us-administration-officials-met-signers-ai-accord-thursday-6603981",
+   "summary": "",
+   "date": "2026-12-04T11:04:47+08:00",
+   "source": "CNA Business",
+   "source_id": "cna-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "ba75f37fc348b66d"
+  },
+  {
+   "title": "StarHub to sell remaining 38.9% stake in Ensign to Temasek subsidiary for $330 million",
+   "link": "https://www.straitstimes.com/business/starhub-to-sell-remaining-38-9-stake-in-ensign-to-temasek-subsidiary-for-330-million",
+   "summary": "This follows StarHub\u2019s earlier divestment of a 16.81% stake in Ensign in April.",
+   "date": "2026-12-04T11:00:00+08:00",
+   "source": "Straits Times Business",
+   "source_id": "st-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "a8d179de7f2f33b8"
+  },
+  {
+   "title": "One dead, six injured after explosion at Jurong Island worksite",
+   "link": "https://www.channelnewsasia.com/singapore/jurong-island-fire-silo-one-dead-6603921",
+   "summary": "The worker who died was 24 years old. He was taken to hospital unconscious after the explosion in a silo containing biomass material.",
+   "date": "2026-12-04T10:57:00+08:00",
+   "source": "CNA Singapore",
+   "source_id": "cna-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "5f7f406655ad636c"
+  },
+  {
+   "title": "Singapore Literature Prize 2026: Jemimah Wei, Chim Sher Ting among 8 winners across 4 languages",
+   "link": "https://www.channelnewsasia.com/lifestyle/living/singapore-literature-prize-2026-winners-jemimah-wei-6601961",
+   "summary": "This year's recipients include first-time nominees Jemimah Wei, Chim Sher Ting, Tey Jack Yi and Chan Keen Mun, alongside established literary figures Jamal Ismail, Ahmad Md Tahir, Sithuraj Ponraj and Manimala Mathialagan.",
+   "date": "2026-12-04T10:55:00+08:00",
+   "source": "CNA Singapore",
+   "source_id": "cna-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "3c1450a860ce1fd6"
+  },
+  {
+   "title": "Kim returns to North Korea after China trip, dairy factory visit",
+   "link": "https://www.channelnewsasia.com/east-asia/kim-jong-un-returns-north-korea-after-china-trip-6603506",
+   "summary": "",
+   "date": "2026-12-04T10:33:00+08:00",
+   "source": "CNA Asia",
+   "source_id": "cna-asia",
+   "cat": "general",
+   "topic": "Southeast Asia",
+   "key": "ee28c97b4a136ab3"
+  },
+  {
+   "title": "Anthropic secures Nasdaq 100 spot after volatile post-IPO ride",
+   "link": "https://www.straitstimes.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
+   "summary": "The inclusion could provide a fresh boost to the stock.",
+   "date": "2026-12-04T10:25:00+08:00",
+   "source": "Straits Times Business",
+   "source_id": "st-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "9b1a50730b7c748c"
+  },
+  {
+   "title": "Stocks struggle as cyber and AI fears hit sentiment ahead of payrolls data",
+   "link": "https://www.channelnewsasia.com/business/stocks-struggle-cyber-and-ai-fears-hit-sentiment-ahead-payrolls-data-6603886",
+   "summary": "",
+   "date": "2026-12-04T10:23:21+08:00",
+   "source": "CNA Business",
+   "source_id": "cna-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "be8d1dfa17c5b744"
+  },
+  {
+   "title": "Dollar set for sixth weekly gain as AI jitters, Fed outlook drive demand",
+   "link": "https://www.channelnewsasia.com/business/dollar-set-sixth-weekly-gain-ai-jitters-fed-outlook-drive-demand-6603866",
+   "summary": "",
+   "date": "2026-12-04T10:15:29+08:00",
+   "source": "CNA Business",
+   "source_id": "cna-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "11ac916d8268cf7c"
+  },
+  {
+   "title": "The Hainan Story closes Jewel, Jalan Sultan and Jurong Point outlets, website 'temporarily unavailable'",
+   "link": "https://www.channelnewsasia.com/lifestyle/dining/hainan-story-close-jewel-hotel-boss-jurong-point-6603761",
+   "summary": "Singaporean F&B chain The Hainan Story has shuttered several outlets in Singapore in recent weeks.",
+   "date": "2026-12-04T10:04:04+08:00",
+   "source": "CNA Singapore",
+   "source_id": "cna-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "5d2ff58134c4eb95"
+  },
+  {
+   "title": "What happened in the 7 incidents involving self-driving vehicles since July 2026",
+   "link": "https://www.straitstimes.com/singapore/transport/what-happened-in-the-7-incidents-involving-self-driving-vehicles-since-july-2026",
+   "summary": "None of the incidents led to injuries or deaths.",
+   "date": "2026-12-04T10:03:59+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "7bc43a1e7913025b"
+  },
+  {
+   "title": "New pilot to vaccinate some birds against deadly avian flu in Mandai Wildlife Reserve begins",
+   "link": "https://www.straitstimes.com/singapore/environment/new-pilot-to-vaccinate-some-birds-against-deadly-bird-flu-in-mandai-wildlife-reserve-begins",
+   "summary": "Raptors and birds from its presentation team will be among the first to be vaccinated.",
+   "date": "2026-12-04T10:00:00+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "a3868ee26342bfe2"
+  },
+  {
+   "title": "30 self-driving vehicles logged 190,000km on S\u2019pore roads from Jan to Sept, caused no accidents",
+   "link": "https://www.straitstimes.com/singapore/transport/30-self-driving-vehicles-logged-nearly-190000km-on-spore-roads-from-jan-to-sept-caused-no-accidents",
+   "summary": "The AVs comprise 24 vehicles that ferry passengers and 6 used in logistics and utility operations.",
+   "date": "2026-12-04T10:00:00+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "0daee2455703cbb0"
+  },
+  {
+   "title": "Seven autonomous vehicle incidents flagged in LTA\u2019s first report on safety and deployment",
+   "link": "https://www.channelnewsasia.com/singapore/autonomous-vehicles-first-lta-report-deployment-safety-6603821",
+   "summary": "No traffic incidents involving AVs have resulted in injuries or deaths, says the Land Transport Authority.",
+   "date": "2026-12-04T10:00:00+08:00",
+   "source": "CNA Singapore",
+   "source_id": "cna-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "17aa3b1a6b8da9a2"
+  },
+  {
+   "title": "Number of billionaires hits record high, banking giant says",
+   "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+   "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
+   "date": "2026-12-04T01:51:56+00:00",
+   "source": "BBC World",
+   "source_id": "bbc-world",
+   "cat": "global",
+   "topic": "Global event",
+   "key": "79520cdcc4c217c4"
+  },
+  {
+   "title": "Carney abandons 2030 climate target as his major projects bill advances",
+   "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+   "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
+   "date": "2026-12-04T01:41:18+00:00",
+   "source": "BBC World",
+   "source_id": "bbc-world",
+   "cat": "global",
+   "topic": "Global event",
+   "key": "c87da565e9b64bc4"
+  },
+  {
+   "title": "Zero1 restores website, app after more than a week of disruption; reports data security incident",
+   "link": "https://www.straitstimes.com/tech/zero1-restores-website-app-after-more-than-a-week-of-disruption-reports-data-incident",
+   "summary": "The virtual telco has not confirmed whether it had suffered a cyberattack.",
+   "date": "2026-12-04T09:40:21+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "2e40581cb4e3a7d7"
+  },
+  {
+   "title": "1 dead, 5 still in hospital after Jurong Island silo blast; prolonged damping-down ops ahead",
+   "link": "https://www.straitstimes.com/singapore/7-taken-to-hospital-after-fire-in-jurong-island-silo-damping-down-ops-expected-to-be-prolonged",
+   "summary": "MOM is investigating the incident and has instructed the occupier to stop all work activities in relation to biomass materials.",
+   "date": "2026-12-04T09:13:09+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "336416dfaaeef10f"
+  },
+  {
+   "title": "Nvidia fallout hastens global investor exodus from TSMC shares",
+   "link": "https://www.straitstimes.com/business/nvidia-fallout-hastens-global-investor-exodus-from-tsmc-shares",
+   "summary": "Its shares have seen foreign ownership drop to around 68%, the lowest since 2005.",
+   "date": "2026-12-04T09:13:00+08:00",
+   "source": "Straits Times Business",
+   "source_id": "st-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "20158d05a5c966d4"
+  },
+  {
+   "title": "CNA Now: Motorists face waits of 5 hours or more at Tuas Checkpoint, plus other news as it happens",
+   "link": "https://www.channelnewsasia.com/singapore/cna-now-dec-4-live-blog-6602081",
+   "summary": "Stay on top of the day's biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world.",
+   "date": "2026-12-04T09:03:00+08:00",
+   "source": "CNA Singapore",
+   "source_id": "cna-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "68612f2a34efbbd2"
+  },
+  {
+   "title": "Anthropic IPO delivers US$1 billion income tax boost to California",
+   "link": "https://www.straitstimes.com/business/anthropic-ipo-delivers-us1-billion-income-tax-boost-to-california",
+   "summary": "The payday offers a striking example of how the artificial intelligence boom is bolstering public finances.",
+   "date": "2026-12-04T08:50:00+08:00",
+   "source": "Straits Times Business",
+   "source_id": "st-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "92c8ba9bc6535fc0"
+  },
+  {
+   "title": "Gold drops as tech sell-off snuffs out crypto-driven haven rally",
+   "link": "https://www.straitstimes.com/business/gold-surges-as-bitcoin-selloff-sparks-investor-flight-to-safety",
+   "summary": "The precious metal is down 15% so far in 2026, on track for its worst performance since 2013.",
+   "date": "2026-12-04T08:40:00+08:00",
+   "source": "Straits Times Business",
+   "source_id": "st-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "b4bf3d9c6d50eae3"
+  },
+  {
+   "title": "Faxes and analogue phones: Europe\u2019s largest fund manager readies for cyber risks",
+   "link": "https://www.straitstimes.com/business/faxes-and-analogue-phones-europes-largest-fund-manager-readies-for-cyberrisks",
+   "summary": "Amundi cited cyberthreats as among the biggest tail risks for financial markets.",
+   "date": "2026-12-04T08:30:00+08:00",
+   "source": "Straits Times Business",
+   "source_id": "st-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "2653a536fc4b5a43"
+  },
+  {
+   "title": "Five takeaways from Nvidia chief's bruising US Senate hearing",
+   "link": "https://www.channelnewsasia.com/world/five-takeaways-nvidia-jensen-huang-us-senate-hearing-6603681",
+   "summary": "From smuggled Nvidia chips and suspected Chinese espionage to Donald Trump and an admission of a geopolitical blind spot, here are five takeaways from Jensen Huang\u2019s bruising Senate hearing.",
+   "date": "2026-12-04T08:30:00+08:00",
+   "source": "CNA Business",
+   "source_id": "cna-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "e442db8ede75be7f"
+  },
+  {
+   "title": "New York City to ban fast e-bikes after fatal crashes",
+   "link": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
+   "summary": "New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles.",
+   "date": "2026-12-04T00:19:25+00:00",
+   "source": "BBC World",
+   "source_id": "bbc-world",
+   "cat": "global",
+   "topic": "Global event",
+   "key": "882d89600487dc09"
+  },
+  {
+   "title": "Why people see totally different social media comments",
+   "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+   "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+   "date": "2026-12-04T00:14:54+00:00",
+   "source": "BBC Business",
+   "source_id": "bbc-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "4cb0092f5b481c42"
+  },
+  {
+   "title": "From spending limits to wacky gifts: What makes a good Secret Santa present?",
+   "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
+   "summary": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
+   "date": "2026-12-04T00:09:49+00:00",
+   "source": "BBC Business",
+   "source_id": "bbc-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "0902b4178bc1c5af"
+  },
+  {
+   "title": "The Purple Parade set to return in March 2027 after haze rained on 2026 edition",
+   "link": "https://www.straitstimes.com/singapore/the-purple-parade-set-to-return-in-march-2027-after-haze-rained-on-2026-edition",
+   "summary": "There will be only one edition in 2027, event organisers say.",
+   "date": "2026-12-04T08:08:00+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "b61827668d11cc44"
+  },
+  {
+   "title": "Bitcoin hits two-year low as AI, quantum concerns rattle crypto",
+   "link": "https://www.straitstimes.com/business/bitcoin-hits-two-year-low-as-ai-quantum-concerns-rattle-crypto",
+   "summary": "More than US$2.77 billion (S$3.5 billion) in bullish crypto bets were wiped out over the space of 12 hours.",
+   "date": "2026-12-04T08:00:00+08:00",
+   "source": "Straits Times Business",
+   "source_id": "st-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "cbb6099590d8feb8"
+  },
+  {
+   "title": "From treating babies with cancer to setting up brain tumour trials, her young patients keep this doctor going",
+   "link": "https://www.channelnewsasia.com/lifestyle/women/kkh-paediatric-oncologist-enrica-tan-childhood-cancer-6583946",
+   "summary": "Some of Dr Enrica Tan's young cancer patients recover and return to school, although others face lifelong complications. Some have incurable tumours. The paediatric oncologist from KK Women's and Children's Hospital also cares for survivors decades after their treatment, helping them navigate adulthood.",
+   "date": "2026-12-04T07:19:00+08:00",
+   "source": "CNA Singapore",
+   "source_id": "cna-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "4f64ff5666f98d08"
+  },
+  {
+   "title": "Florida court seeks investigation into prison AI use over inmate's filings",
+   "link": "https://www.channelnewsasia.com/business/florida-court-seeks-investigation-prison-ai-use-over-inmates-filings-6603616",
+   "summary": "",
+   "date": "2026-12-04T07:17:42+08:00",
+   "source": "CNA Business",
+   "source_id": "cna-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "8644bd5823e5c118"
+  },
+  {
+   "title": "Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication'",
+   "link": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
+   "summary": "Matt Handbury admitted he said Tame was \"looking to be raped again\" because of the way she was dressed.",
+   "date": "2026-12-03T23:15:32+00:00",
+   "source": "BBC World",
+   "source_id": "bbc-world",
+   "cat": "global",
+   "topic": "Global event",
+   "key": "e0bf8409265a5a65"
+  },
+  {
+   "title": "DoorDash says AI-powered attack exposed user contact information",
+   "link": "https://www.channelnewsasia.com/business/doordash-says-ai-powered-attack-exposed-user-contact-information-6603606",
+   "summary": "",
+   "date": "2026-12-04T07:10:50+08:00",
+   "source": "CNA Business",
+   "source_id": "cna-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "fe30c7f3aaa4a69a"
+  },
+  {
+   "title": "News Corp, Brave end US copyright dispute over news article scraping for AI",
+   "link": "https://www.channelnewsasia.com/business/news-corp-brave-end-us-copyright-dispute-over-news-article-scraping-ai-6603601",
+   "summary": "",
+   "date": "2026-12-04T07:00:44+08:00",
+   "source": "CNA Business",
+   "source_id": "cna-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "cfcfdeb207e458e9"
+  },
+  {
+   "title": "The Taliban didn't ban the use of women's names - but it's complicated",
+   "link": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss",
+   "summary": "A claim that women's names had been banned in hospitals in a northern province recently went viral.",
+   "date": "2026-12-03T22:59:13+00:00",
+   "source": "BBC World",
+   "source_id": "bbc-world",
+   "cat": "global",
+   "topic": "Global event",
+   "key": "844a7a17774bcc9f"
+  },
+  {
+   "title": "What we learned from Jensen Huang's tense Senate hearing",
+   "link": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
+   "summary": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.",
+   "date": "2026-12-03T22:57:43+00:00",
+   "source": "BBC World",
+   "source_id": "bbc-world",
+   "cat": "global",
+   "topic": "Global event",
+   "key": "4b705632539f1c21"
+  },
+  {
+   "title": "The biggest revelations of Jensen Huang's week in Washington",
+   "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+   "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+   "date": "2026-12-03T22:51:27+00:00",
+   "source": "BBC Business",
+   "source_id": "bbc-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "ad1c1e1c2f9937bc"
+  },
+  {
+   "title": "The NSA's six steps to prepare for post-quantum cryptography",
+   "link": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+   "summary": "Preparing for quantum-safe encryption means securing today's systems.",
+   "date": "2026-12-03T22:46:16+00:00",
+   "source": "Ars Technica",
+   "source_id": "ars",
+   "cat": "general",
+   "topic": "Tech/AI",
+   "key": "1574aa8c14c3ec5c"
+  },
+  {
+   "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
+   "link": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+   "summary": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions.",
+   "date": "2026-12-03T22:27:30+00:00",
+   "source": "Ars Technica",
+   "source_id": "ars",
+   "cat": "general",
+   "topic": "Tech/AI",
+   "key": "fda339147fd45b1e"
+  },
+  {
+   "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+   "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+   "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+   "date": "2026-12-03T22:21:29+00:00",
+   "source": "BBC World",
+   "source_id": "bbc-world",
+   "cat": "global",
+   "topic": "Global event",
+   "key": "7dac2d359bf9ee9f"
+  },
+  {
+   "title": "Mercedes-Benz, UAW back revised legislation to ban Chinese vehicles in US",
+   "link": "https://www.channelnewsasia.com/business/mercedes-benz-uaw-back-revised-legislation-ban-chinese-vehicles-in-us-6603516",
+   "summary": "",
+   "date": "2026-12-04T06:06:30+08:00",
+   "source": "CNA Business",
+   "source_id": "cna-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "0d33ded3962de632"
+  },
+  {
+   "title": "Consumers concerned about higher prices under proposed packaging fees, but welcome waste reduction",
+   "link": "https://www.channelnewsasia.com/singapore/consumers-concerned-higher-prices-packaging-fees-6598996",
+   "summary": "The Singapore Environment Council, a non-governmental organisation, recommended fees for producers and importers of all types of packaging.",
+   "date": "2026-12-04T06:00:00+08:00",
+   "source": "CNA Singapore",
+   "source_id": "cna-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "ad1abbf752d70300"
+  },
+  {
+   "title": "More than child's play: How traditional games are bringing Indonesian adults together",
+   "link": "https://www.channelnewsasia.com/asia/komunitas-bermain-indonesia-traditional-games-6555091",
+   "summary": "In 2024, a few Taylor Swift fans got together and played an Indonesian jump rope game for fun. That kickstarted a weekly gathering which two years later has become a community of 30,000 members.",
+   "date": "2026-12-04T06:00:00+08:00",
+   "source": "CNA Asia",
+   "source_id": "cna-asia",
+   "cat": "general",
+   "topic": "Southeast Asia",
+   "key": "6c8ef920d0afd496"
+  },
+  {
+   "title": "What Kim\u2019s state visit reveals about China\u2019s evolving priorities on North Korea",
+   "link": "https://www.channelnewsasia.com/east-asia/kim-jong-un-china-state-visit-denuclearisation-6602256",
+   "summary": "Kim Jong Un\u2019s first state visit to China highlights Beijing\u2019s efforts to reinforce its influence over North Korea while playing down differences over its nuclear weapons programme. But closer ties do not necessarily translate into greater leverage, say analysts.",
+   "date": "2026-12-04T06:00:00+08:00",
+   "source": "CNA Asia",
+   "source_id": "cna-asia",
+   "cat": "general",
+   "topic": "Southeast Asia",
+   "key": "2d77d990140e67b1"
+  },
+  {
+   "title": "Commentary: After 3 successive state election setbacks, can PM Anwar turn the tide for his Pakatan Harapan coalition?",
+   "link": "https://www.channelnewsasia.com/commentary/malaysia-prime-minister-anwar-ibrahim-ge16-johor-negeri-sembilan-melaka-6598381",
+   "summary": "Malaysian Prime Minister Anwar Ibrahim's coalition has lost every state poll in 2026. With the next general election at most 15 months away, regaining ground requires deeds and political will, writes CNA\u2019s Leslie Lopez.",
+   "date": "2026-12-04T05:59:00+08:00",
+   "source": "CNA Asia",
+   "source_id": "cna-asia",
+   "cat": "general",
+   "topic": "Southeast Asia",
+   "key": "e92553e13cbf75c6"
+  },
+  {
+   "title": "Commentary: Why Xi\u2019s embrace of Kim raises the price of Korean Peninsula diplomacy",
+   "link": "https://www.channelnewsasia.com/commentary/kim-jong-un-xi-jinping-first-state-visit-china-diplomacy-6601976",
+   "summary": "Beijing\u2019s lavish welcome for the North Korean leader is not a warm-up act for a Trump\u2013Kim deal but hardens Pyongyang\u2019s bargaining floor, says this analyst.",
+   "date": "2026-12-04T05:58:00+08:00",
+   "source": "CNA Asia",
+   "source_id": "cna-asia",
+   "cat": "general",
+   "topic": "Southeast Asia",
+   "key": "30226a34b62466be"
+  },
+  {
+   "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+   "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+   "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+   "date": "2026-12-03T21:38:30+00:00",
+   "source": "Ars Technica",
+   "source_id": "ars",
+   "cat": "general",
+   "topic": "Tech/AI",
+   "key": "179f3baca03445f7"
   },
   {
    "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
@@ -45,17 +1475,6 @@
    "cat": "general",
    "topic": "Markets",
    "key": "725b0fa365c90975"
-  },
-  {
-   "title": "Stocks rise, bitcoin tumbles on encryption worries",
-   "link": "https://www.channelnewsasia.com/business/stocks-rise-bitcoin-tumbles-encryption-worries-6600866",
-   "summary": "",
-   "date": "2026-12-04T05:17:34+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "4cadd54f4ae7daca"
   },
   {
    "title": "Singapore is now a key player in the global chip industry. What\u2019s next for the sector?",
@@ -102,28 +1521,6 @@
    "key": "1583cf6bbc8b69ed"
   },
   {
-   "title": "AI startup Cognition valued at $78 billion in $3 billion funding round",
-   "link": "https://www.channelnewsasia.com/business/ai-startup-cognition-valued-78-billion-in-3-billion-funding-round-6603351",
-   "summary": "",
-   "date": "2026-12-04T04:13:17+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "20841b7fb407f9b1"
-  },
-  {
-   "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-   "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-   "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-   "date": "2026-12-03T20:08:37+00:00",
-   "source": "BBC World",
-   "source_id": "bbc-world",
-   "cat": "global",
-   "topic": "Global event",
-   "key": "7dac2d359bf9ee9f"
-  },
-  {
    "title": "Google gives Googlebook OS some much-needed attention in big December update",
    "link": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
    "summary": "Google is addressing several notable pain points in its new laptop OS.",
@@ -166,17 +1563,6 @@
    "cat": "general",
    "topic": "Tech/AI",
    "key": "8a75a1e1860bbc93"
-  },
-  {
-   "title": "ASML to cut 441 jobs Dutch tech unit, not 1,300 as was earlier announced",
-   "link": "https://www.channelnewsasia.com/business/asml-cut-441-jobs-dutch-tech-unit-not-1300-was-earlier-announced-6603311",
-   "summary": "",
-   "date": "2026-12-04T03:25:37+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "dc284ae87d7a4743"
   },
   {
    "title": "Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans",
@@ -256,7 +1642,18 @@
    "key": "a2402cbd719b3d56"
   },
   {
-   "title": "'There's nothing tangible in this budget - it's performative empathy'",
+   "title": "How El Ni\u00f1o is impacting global weather",
+   "link": "https://www.bbc.co.uk/news/videos/crz6qygx4n65o?at_medium=RSS&at_campaign=rss",
+   "summary": "The climate phenomenon will bring more floods and extreme heat, according to the UN's weather and climate body.",
+   "date": "2026-12-03T18:02:08+00:00",
+   "source": "BBC World",
+   "source_id": "bbc-world",
+   "cat": "global",
+   "topic": "Global event",
+   "key": "ed481249cd6a2415"
+  },
+  {
+   "title": "'There's nothing tangible in this Budget - it's performative empathy'",
    "link": "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o?at_medium=RSS&at_campaign=rss",
    "summary": "Scots on a range of incomes react to the Scottish Budget and how it will affect them",
    "date": "2026-12-03T18:00:36+00:00",
@@ -265,17 +1662,6 @@
    "cat": "general",
    "topic": "Markets",
    "key": "8cc34b780545751a"
-  },
-  {
-   "title": "Faxes and analogue phones: Europe's largest fund manager readies for cyber risks",
-   "link": "https://www.channelnewsasia.com/business/faxes-and-analogue-phones-europes-largest-fund-manager-readies-cyber-risks-6603156",
-   "summary": "",
-   "date": "2026-12-04T01:50:50+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "2aa9a8e6cef2c582"
   },
   {
    "title": "Electricity grid operator boss resigns as government backs fresh leadership",
@@ -300,17 +1686,6 @@
    "key": "0a59e3f2e7740791"
   },
   {
-   "title": "Anthropic hits record high as post-IPO slump fades",
-   "link": "https://www.channelnewsasia.com/business/anthropic-hits-record-high-post-ipo-slump-fades-6603016",
-   "summary": "",
-   "date": "2026-12-04T00:48:09+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "3cbf42850c5e9617"
-  },
-  {
    "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
    "link": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
    "summary": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
@@ -320,17 +1695,6 @@
    "cat": "global",
    "topic": "Global event",
    "key": "19af242b35b6e9a5"
-  },
-  {
-   "title": "Explainer-Why the race is on to protect encryption from AI and quantum computers",
-   "link": "https://www.channelnewsasia.com/business/explainer-why-race-protect-encryption-ai-and-quantum-computers-6602986",
-   "summary": "",
-   "date": "2026-12-04T00:28:15+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "1ce9cf0716de7e4d"
   },
   {
    "title": "What we know about the Senegal migrant boat tragedy",
@@ -344,39 +1708,6 @@
    "key": "f51ba529299efe0a"
   },
   {
-   "title": "Senator Warren calls Trump ownership of Nvidia stock 'huge corruption scandal'",
-   "link": "https://www.channelnewsasia.com/business/senator-warren-calls-trump-ownership-nvidia-stock-huge-corruption-scandal-6602961",
-   "summary": "",
-   "date": "2026-12-04T00:03:43+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "eadf5b6f82033598"
-  },
-  {
-   "title": "Dollar climbs on Fed rate hike expectations, safe-haven boost",
-   "link": "https://www.channelnewsasia.com/business/dollar-climbs-fed-rate-hike-expectations-safe-haven-boost-6600766",
-   "summary": "",
-   "date": "2026-12-04T00:02:23+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "5db3c872f4676e96"
-  },
-  {
-   "title": "Tesla, SpaceX yet to reach agreement on mega merger",
-   "link": "https://www.channelnewsasia.com/business/tesla-spacex-yet-reach-agreement-mega-merger-6602941",
-   "summary": "",
-   "date": "2026-12-04T00:02:20+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "8fcdc27e2c1610b2"
-  },
-  {
    "title": "3 taken to hospital after fire breaks out in sauna room at Bishan condo",
    "link": "https://www.straitstimes.com/singapore/3-taken-to-hospital-after-fire-breaks-out-in-sauna-room-of-bishan-condo",
    "summary": "The fire involved the contents of a sauna room on the first floor of Rafflesia Condominium.",
@@ -388,7 +1719,7 @@
    "key": "6481b2b0bac48368"
   },
   {
-   "title": "Mobile service provider Zero1 reports data breach involving personal information",
+   "title": "Telco Zero1 reports data breach involving customers\u2019 personal details; PDPC investigating",
    "link": "https://www.straitstimes.com/singapore/mobile-service-operator-zero1-reports-data-breach-personal-information-affected",
    "summary": "Payment card details, banking information and account passwords were not compromised.",
    "date": "2026-12-03T23:40:00+08:00",
@@ -397,17 +1728,6 @@
    "cat": "general",
    "topic": "Singapore",
    "key": "08adcdf141762b1b"
-  },
-  {
-   "title": "Governments, central banks push for encryption upgrade plans as AI risks mount",
-   "link": "https://www.channelnewsasia.com/business/governments-central-banks-push-encryption-upgrade-plans-ai-risks-mount-6602886",
-   "summary": "",
-   "date": "2026-12-03T23:33:29+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "68fbe20b41326ae1"
   },
   {
    "title": "Norway ousts Nobel Peace Prize chair in rare move",
@@ -452,17 +1772,6 @@
    "cat": "general",
    "topic": "Markets",
    "key": "4da9c1d3a5370c16"
-  },
-  {
-   "title": "Meta starts selling $299 Muse Charm AI device",
-   "link": "https://www.channelnewsasia.com/business/meta-starts-selling-299-muse-charm-ai-device-6602816",
-   "summary": "",
-   "date": "2026-12-03T23:01:16+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "aa1ad7ce0c4478d9"
   },
   {
    "title": "Ford issues massive recall after exhaust leaks kill two",
@@ -520,17 +1829,6 @@
    "key": "fea0d78ec0b51ae4"
   },
   {
-   "title": "Exclusive-Struggling Trump-linked crypto venture files share consolidation plans under threat of delisting",
-   "link": "https://www.channelnewsasia.com/business/exclusive-struggling-trump-linked-crypto-venture-files-share-consolidation-plans-under-threat-delisting-6602751",
-   "summary": "",
-   "date": "2026-12-03T22:33:06+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "b3039476a2c4b910"
-  },
-  {
    "title": "From Batam to China and Vietnam: How Sembcorp took Singapore\u2019s industrial park playbook abroad",
    "link": "https://www.straitstimes.com/business/from-batam-to-china-and-vietnam-how-sembcorp-took-singapores-industrial-park-playbook-abroad",
    "summary": "The story of Singapore\u2019s overseas industrial parks began on the Indonesian island of Batam.",
@@ -553,28 +1851,6 @@
    "key": "8833dd89fe64a711"
   },
   {
-   "title": "Scientists break the code of a bird eggshell's biomechanics",
-   "link": "https://www.channelnewsasia.com/business/scientists-break-code-bird-eggshells-biomechanics-6602686",
-   "summary": "",
-   "date": "2026-12-03T22:04:26+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "eecf1dfd97027823"
-  },
-  {
-   "title": "Mistral unveils new AI model for car crash simulation",
-   "link": "https://www.channelnewsasia.com/business/mistral-unveils-new-ai-model-car-crash-simulation-6602671",
-   "summary": "",
-   "date": "2026-12-03T22:03:06+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "28f802ddbc9e4b77"
-  },
-  {
    "title": "Cheaper, better, more efficient? Ford\u2019s next hands-free assist.",
    "link": "https://arstechnica.com/cars/2026/12/cheaper-better-more-efficient-fords-next-hands-free-assist/",
    "summary": "It will show up first in the sub-$30,000 Fathom, then other gas and electric models.",
@@ -584,17 +1860,6 @@
    "cat": "general",
    "topic": "Tech/AI",
    "key": "1ed0ce0ebf9e0aca"
-  },
-  {
-   "title": "Senegal families mourn after more than 100 dead in migrant boat tragedy",
-   "link": "https://www.bbc.co.uk/news/videos/cqx2wgrjzeejo?at_medium=RSS&at_campaign=rss",
-   "summary": "Families in Senegal tell the BBC of their grief after the overcrowded boat carrying migrants ran aground off the coast of Mauritania.",
-   "date": "2026-12-03T13:58:20+00:00",
-   "source": "BBC World",
-   "source_id": "bbc-world",
-   "cat": "global",
-   "topic": "Global event",
-   "key": "0becb8d879ac67f9"
   },
   {
    "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
@@ -619,28 +1884,6 @@
    "key": "046886f48b1beaec"
   },
   {
-   "title": "UOB Kay Hian, Azalea customers' assets safe following cybersecurity incidents: MAS",
-   "link": "https://www.channelnewsasia.com/singapore/mas-uob-kay-hian-azalea-cybersecurity-financial-institution-6602616",
-   "summary": "MAS said that both Azalea and UOBKH had confirmed that their customers' assets were safe and their operations were continuing normally.",
-   "date": "2026-12-03T21:47:00+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "18556d6e1ad3ea71"
-  },
-  {
-   "title": "Salesforce tumbles on gloomy outlook, drags down software stocks",
-   "link": "https://www.channelnewsasia.com/business/salesforce-tumbles-gloomy-outlook-drags-down-software-stocks-6602596",
-   "summary": "",
-   "date": "2026-12-03T21:24:23+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "90dde36dc6c04af0"
-  },
-  {
    "title": "Singapore-Vietnam cooperation on industrial parks a \u2018win-win partnership\u2019: PM Wong",
    "link": "https://www.straitstimes.com/singapore/politics/singapore-vietnam-cooperation-on-industrial-parks-a-win-win-partnership-pm-wong",
    "summary": "There are currently more than 30 Vietnam-Singapore Industrial Park projects across 19 provinces.",
@@ -652,28 +1895,6 @@
    "key": "62520e337d33ffc8"
   },
   {
-   "title": "Singapore-Vietnam industrial park cooperation a \u2018win-win partnership\u2019: PM Wong",
-   "link": "https://www.channelnewsasia.com/singapore/singapore-vietnam-industrial-park-vsip-2-pm-lawrence-wong-6602486",
-   "summary": "The next phase of the two countries' collaboration will look to capture new opportunities in advanced manufacturing and the digital economy, says Prime Minister Lawrence Wong.",
-   "date": "2026-12-03T21:08:00+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "6c35a41c80c5352a"
-  },
-  {
-   "title": "Swiss financial regulator urges action on quantum-safe encryption",
-   "link": "https://www.channelnewsasia.com/business/swiss-financial-regulator-urges-action-quantum-safe-encryption-6602521",
-   "summary": "",
-   "date": "2026-12-03T20:47:11+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "bfae6b711053f2ca"
-  },
-  {
    "title": "Bolivian ex-army chief found guilty of armed uprising in 2024",
    "link": "https://www.bbc.co.uk/news/articles/cmzxv1dq970ro?at_medium=RSS&at_campaign=rss",
    "summary": "Gen Juan Jos\u00e9 Z\u00fa\u00f1iga has been sentenced to 15 years in prison for what the court says was an uprising in June 2024.",
@@ -683,17 +1904,6 @@
    "cat": "global",
    "topic": "Global event",
    "key": "5d84079bc26acfbe"
-  },
-  {
-   "title": "Britain urges firms to take action on AI encryption threat",
-   "link": "https://www.channelnewsasia.com/business/britain-urges-firms-take-action-ai-encryption-threat-6602501",
-   "summary": "",
-   "date": "2026-12-03T20:43:26+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "3f4d0b6117d6a8cb"
   },
   {
    "title": "'Christmas arrives' for Alstom with \u00a31.7bn rail deal",
@@ -718,17 +1928,6 @@
    "key": "0b7c28ce4d0d17b2"
   },
   {
-   "title": "Anthropic to launch applied frontier AI lab in India in early 2027",
-   "link": "https://www.channelnewsasia.com/business/anthropic-launch-applied-frontier-ai-lab-in-india-in-early-2027-6602441",
-   "summary": "",
-   "date": "2026-12-03T20:16:04+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "d15c2a18f1d50bf9"
-  },
-  {
    "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
    "link": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
    "summary": "New chip models match old variants, with 100 MHz trimmed off the clock speed.",
@@ -738,17 +1937,6 @@
    "cat": "general",
    "topic": "Tech/AI",
    "key": "a2cd7eb7419d7b84"
-  },
-  {
-   "title": "Spain, Portugal eye quantum-proof encryption to protect payments",
-   "link": "https://www.channelnewsasia.com/business/spain-portugal-eye-quantum-proof-encryption-protect-payments-6602411",
-   "summary": "",
-   "date": "2026-12-03T20:03:43+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "2e36834721020611"
   },
   {
    "title": "Singapore adds 9 billionaires in 2026 as global tally crosses 3,000 for first time: UBS",
@@ -793,17 +1981,6 @@
    "cat": "general",
    "topic": "Singapore",
    "key": "11688270284b1b29"
-  },
-  {
-   "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
-   "link": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
-   "summary": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
-   "date": "2026-12-03T11:04:20+00:00",
-   "source": "BBC World",
-   "source_id": "bbc-world",
-   "cat": "global",
-   "topic": "Global event",
-   "key": "aeca3f27ceb61b1a"
   },
   {
    "title": "Oxley\u2019s Ching family-Teambuild tie-up tops five bids for East Coast/Siglap site",
@@ -887,10 +2064,10 @@
    "link": "https://www.channelnewsasia.com/singapore/malaysia-leaders-retreat-lawrence-wong-anwar-ibrahim-ipoh-6595446",
    "summary": "At the meeting, the two countries will exchange agreements on maritime boundary coordinates as well as science and technology.",
    "date": "2026-12-03T18:00:00+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
+   "source": "CNA Asia",
+   "source_id": "cna-asia",
    "cat": "general",
-   "topic": "Singapore",
+   "topic": "Southeast Asia",
    "key": "d4f369984751efd5"
   },
   {
@@ -903,28 +2080,6 @@
    "cat": "global",
    "topic": "Global event",
    "key": "0e6c4eafa4137c01"
-  },
-  {
-   "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
-   "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-   "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
-   "date": "2026-12-03T09:48:56+00:00",
-   "source": "BBC Business",
-   "source_id": "bbc-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "ad1c1e1c2f9937bc"
-  },
-  {
-   "title": "One person taken to hospital after power bank fire on train near Caldecott MRT station",
-   "link": "https://www.channelnewsasia.com/singapore/power-bank-fire-caldecott-mrt-6601866",
-   "summary": "SMRT said the train was taken out of service for further checks.",
-   "date": "2026-12-03T17:46:00+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "45e90c8e4a12563b"
   },
   {
    "title": "Hong Kong logs hottest December day on record",
@@ -993,17 +2148,6 @@
    "key": "87aea3f94aa51160"
   },
   {
-   "title": "CNA Explains: What\u2019s an AI agent and should you let it pay your bills?",
-   "link": "https://www.channelnewsasia.com/singapore/personal-ai-agents-assistants-risks-household-chores-6601856",
-   "summary": "Personal AI agents are designed to make life easier, from booking appointments to managing grocery lists. But experts say giving them access to accounts and apps comes with risks.",
-   "date": "2026-12-03T17:13:48+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "5f30cd9d63868157"
-  },
-  {
    "title": "Overseas use of MediSave to be expanded to diagnostic scans in Malaysia by mid-2027",
    "link": "https://www.straitstimes.com/singapore/health/overseas-use-of-medisave-to-be-expanded-to-diagnostic-scans-by-mid-2027",
    "summary": "Dental treatments might follow suit in future.",
@@ -1015,7 +2159,7 @@
    "key": "d3b43579cda15be8"
   },
   {
-   "title": "Data breach at Azalea Investment Management, UOB Kay Hian affects about 172,000 users",
+   "title": "About 172,000 users affected by separate data breaches at Azalea Investment Management, UOB Kay Hian",
    "link": "https://www.straitstimes.com/singapore/azalea-investment-management-hit-by-cybersecurity-incident-about-87000-users-data-affected",
    "summary": "MAS said that both incidents follow a global rise in cyber breaches.",
    "date": "2026-12-03T17:00:00+08:00",
@@ -1024,17 +2168,6 @@
    "cat": "general",
    "topic": "Singapore",
    "key": "d5797fa4d4e3b97f"
-  },
-  {
-   "title": "MediSave use to expand to diagnostic scans in Malaysia from mid-2027, beyond day surgeries and inpatient stays",
-   "link": "https://www.channelnewsasia.com/singapore/overseas-medisave-scheme-ong-ye-kung-malaysia-rts-6601071",
-   "summary": "The expanded overseas MediSave scheme will also aim to bring more hospitals on board, beyond the two currently participating.",
-   "date": "2026-12-03T17:00:00+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "596273dc4e8f7359"
   },
   {
    "title": "Pre-school in Tai Seng shuts abruptly after licence lapses; MOM probing possible unpaid salaries",
@@ -1048,61 +2181,6 @@
    "key": "184c4c998dc5b181"
   },
   {
-   "title": "Mediacorp signs MOUs with South Korean VFX company and studio behind The Penthouse and Taxi Driver",
-   "link": "https://www.channelnewsasia.com/lifestyle/entertainment/mediacorp-mou-studio-s-westworld-story-6601051",
-   "summary": "On Thursday (Dec 3), Mediacorp announced that it has signed two Memoranda of Understanding (MOUs) with South Korean production companies Studio S and Westworld Story at the Asia TV Forum & Market 2026.",
-   "date": "2026-12-03T16:41:46+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "f105dda59b7f5548"
-  },
-  {
-   "title": "Singapore International Marathon organisers seek to avoid repeat of 2019 traffic chaos with fewer road closures",
-   "link": "https://www.channelnewsasia.com/singapore/byd-singapore-international-marathon-evening-race-10km-5km-6601291",
-   "summary": "The return of evening races this year brings back memories of the severe traffic gridlock in 2019, though organisers are banking on later flag-off times and fewer road closures to prevent massive jams.",
-   "date": "2026-12-03T16:38:30+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "e4e13de4beada220"
-  },
-  {
-   "title": "Murdoch nephew resigns from board roles after Australia child sex abuse survivor comments",
-   "link": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
-   "summary": "Matt Handbury admitted saying Grace Tame \"must be looking to be raped again\" because of the way she was dressed.",
-   "date": "2026-12-03T08:10:06+00:00",
-   "source": "BBC World",
-   "source_id": "bbc-world",
-   "cat": "global",
-   "topic": "Global event",
-   "key": "e0bf8409265a5a65"
-  },
-  {
-   "title": "Former hospital executive misused computer system to search for patient data over 2,300 times, gets jail",
-   "link": "https://www.channelnewsasia.com/singapore/hospital-exec-search-patient-data-2300-times-jail-6601771",
-   "summary": "He searched for information on friends, former colleagues, family members and even a person he read about in the news who was stung by a hornet.",
-   "date": "2026-12-03T15:59:02+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "2ae0f125fde01a86"
-  },
-  {
-   "title": "Sheikh Hasina will no longer reveal Bangladesh return date over \u2018sabotage\u2019 fears",
-   "link": "https://www.channelnewsasia.com/asia/bangladesh-sheikh-hasina-disclose-return-date-sabotage-fears-6601181",
-   "summary": "Former prime minister Sheikh Hasina, who has been living in exile in India since her ouster in 2024, had planned to return to Bangladesh on Dec 16.",
-   "date": "2026-12-03T15:58:18+08:00",
-   "source": "CNA Asia",
-   "source_id": "cna-asia",
-   "cat": "general",
-   "topic": "Southeast Asia",
-   "key": "c5330ec021ae491a"
-  },
-  {
    "title": "13-year-old among 257 assisting with scam probes; victims lost $3.8 million",
    "link": "https://www.straitstimes.com/singapore/13-year-old-among-257-assisting-with-scam-probes-victims-lost-over-3-8-million",
    "summary": "Preliminary investigations reveal the suspects are linked to more than 644 scam cases.",
@@ -1114,50 +2192,6 @@
    "key": "a8798356086459ea"
   },
   {
-   "title": "How a Singapore-backed industrial park set the standard for Vietnam's manufacturing rise",
-   "link": "https://www.channelnewsasia.com/asia/vietnam-singapore-industrial-park-vsip-factory-manufacturing-6601731",
-   "summary": "From a single industrial park in 1996 to more than 30 projects across Vietnam today, the Vietnam-Singapore Industrial Park network has attracted over US$32 billion in investments.",
-   "date": "2026-12-03T15:30:14+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "2522757241bdf6cc"
-  },
-  {
-   "title": "Mumbai steps up fight against plastic pollution with plans for more waste interceptors",
-   "link": "https://www.channelnewsasia.com/asia/mumbai-fight-plastic-pollution-plans-waste-interceptors-6601656",
-   "summary": "Around 5,000 tonnes of plastic waste flow from Mumbai into the sea each year, according to environmental group The Ocean Cleanup.",
-   "date": "2026-12-03T15:28:20+08:00",
-   "source": "CNA Asia",
-   "source_id": "cna-asia",
-   "cat": "general",
-   "topic": "Southeast Asia",
-   "key": "881f04b7b269b85e"
-  },
-  {
-   "title": "Man jailed after using AI to generate image of crocodile, sparking search at Pandan Reservoir",
-   "link": "https://www.channelnewsasia.com/singapore/man-jail-ai-generate-crocodile-6601716",
-   "summary": "He said he created the image for his own amusement and did not know it would cause so much trouble.",
-   "date": "2026-12-03T15:18:00+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "a0d5378aef1ec99e"
-  },
-  {
-   "title": "Bollywood Farms, Gan Aquarium offered one-year extensions amid Lim Chu Kang land-use changes",
-   "link": "https://www.channelnewsasia.com/singapore/bollywood-farms-gan-aquarium-tenancy-renewal-kranji-sanctuary-resort-6601686",
-   "summary": "Kranji Sanctuary Resort, formerly known as Gallop Kranji Farm Resort, will see its lease expire on Mar 20, 2027, with no further extension.",
-   "date": "2026-12-03T15:18:00+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "689f56328b2c51f6"
-  },
-  {
    "title": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
    "link": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o?at_medium=RSS&at_campaign=rss",
    "summary": "Authorities say they have already removed half a million microdramas deemed crass or formulaic.",
@@ -1167,17 +2201,6 @@
    "cat": "global",
    "topic": "Global event",
    "key": "e50affc235073228"
-  },
-  {
-   "title": "Malaysia's ex-PM Muhyiddin acquitted of sedition charge, lawyer says",
-   "link": "https://www.channelnewsasia.com/asia/malaysia-former-pm-muhyiddin-yassin-acquitted-sedition-charge-6601671",
-   "summary": "A Kuala Lumpur court acquitted former prime minister Muhyiddin Yassin of a sedition charge after former king Al-Sultan Abdullah granted clemency.",
-   "date": "2026-12-03T15:13:00+08:00",
-   "source": "CNA Asia",
-   "source_id": "cna-asia",
-   "cat": "general",
-   "topic": "Southeast Asia",
-   "key": "8f333c9dcee2eec3"
   },
   {
    "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
@@ -1213,28 +2236,6 @@
    "key": "2c8cd6a2fc52f0a6"
   },
   {
-   "title": "'Father of Singapore Malay television' Hamed Ismail and visual artist Ming Wong receive Cultural Medallion",
-   "link": "https://www.channelnewsasia.com/lifestyle/living/cultural-medallion-2026-hamed-ismail-ming-wong-young-artist-award-6601401",
-   "summary": "Hamed Ismail has shaped Singapore Malay literature and television for more than six decades, while Wong Hon Ming's artworks are held in institutions including Tate Modern and New York's Museum of Modern Art. Four other artists also received the Young Artist Award.",
-   "date": "2026-12-03T15:05:48+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "7b7a3ea07861369f"
-  },
-  {
-   "title": "The US-China power gap is narrowing in Asia, but Beijing may not be the winner",
-   "link": "https://www.channelnewsasia.com/east-asia/china-us-rivalry-lowy-asia-power-index-2026-6595961",
-   "summary": "The Lowy Institute\u2019s 2026 Asia Power Index shows the US lead over China at its narrowest on record, but analysts say Washington\u2019s declining influence is not necessarily translating into gains for Beijing.",
-   "date": "2026-12-03T15:02:03+08:00",
-   "source": "CNA Asia",
-   "source_id": "cna-asia",
-   "cat": "general",
-   "topic": "Southeast Asia",
-   "key": "a73421c51ed14ee2"
-  },
-  {
    "title": "Hotter weather, fire risks in South-east Asia with El Nino set to last through March 2027",
    "link": "https://www.straitstimes.com/singapore/environment/el-nino-set-to-last-through-march-2027-fuelling-heat-and-fire-risks-in-south-east-asia",
    "summary": "El Nino conditions could potentially stretch into the March to May period, said the WMO.",
@@ -1257,17 +2258,6 @@
    "key": "05f1f74fb0add0a3"
   },
   {
-   "title": "South Korea says China has not accepted North Korea as nuclear weapons state: Report",
-   "link": "https://www.channelnewsasia.com/east-asia/south-korea-china-pyongyang-nuclear-weapons-state-6601061",
-   "summary": "Analysts and South Korean media have raised concerns that the omission could signal Chinese acquiescence to North Korea's nuclear status.",
-   "date": "2026-12-03T14:02:43+08:00",
-   "source": "CNA Asia",
-   "source_id": "cna-asia",
-   "cat": "general",
-   "topic": "Southeast Asia",
-   "key": "880632f78992f959"
-  },
-  {
    "title": "Indian payments firm Razorpay files updated draft papers for $375 million IPO",
    "link": "https://www.straitstimes.com/business/companies-markets/india-payments-firm-razorpay-files-updated-draft-papers-for-375-million-ipo",
    "summary": "",
@@ -1277,28 +2267,6 @@
    "cat": "general",
    "topic": "Markets",
    "key": "06dcf9172cad07e2"
-  },
-  {
-   "title": "\u2018Betrayal against country\u2019: Malaysia education minister condemns exam paper leak affecting over 420,000 students",
-   "link": "https://www.channelnewsasia.com/asia/malaysia-exam-paper-leak-students-retake-6601281",
-   "summary": "Affected students will have to retake five national examination papers in January next year.",
-   "date": "2026-12-03T13:39:00+08:00",
-   "source": "CNA Asia",
-   "source_id": "cna-asia",
-   "cat": "general",
-   "topic": "Southeast Asia",
-   "key": "9d0c9c17623605cf"
-  },
-  {
-   "title": "Pokemon card reseller admits cheating buyers and seller of over S$450,000",
-   "link": "https://www.channelnewsasia.com/singapore/pokemon-card-reseller-cheat-450000-6601396",
-   "summary": "Toh Wei Yang originally ran a legitimate business reselling Pokemon cards on Carousell, but began cheating buyers after running into financial problems.",
-   "date": "2026-12-03T13:38:00+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "2bea4fdf6c3a7b01"
   },
   {
    "title": "Motorcyclist dies, another injured after accident with prime mover on AYE",
@@ -1312,28 +2280,6 @@
    "key": "f540eded4bac4ac9"
   },
   {
-   "title": "Watch: Moment drone strike hits near Kyiv Opera House",
-   "link": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&at_campaign=rss",
-   "summary": "Dashcam footage captured the moment a Russian drone struck central Kyiv.",
-   "date": "2026-12-03T05:11:47+00:00",
-   "source": "BBC World",
-   "source_id": "bbc-world",
-   "cat": "global",
-   "topic": "Global event",
-   "key": "3e722a9b33f718c1"
-  },
-  {
-   "title": "BTS arrive in Bangkok ahead of 3 sold-out Arirang concerts, share glimpses of their time in Thailand",
-   "link": "https://www.channelnewsasia.com/lifestyle/entertainment/bts-bangkok-arirang-jhope-v-thailand-2026-6601306",
-   "summary": "J-Hope and V posted about their time in Thailand ahead of BTS' three sold-out concerts on Dec 3, 5 and 6.",
-   "date": "2026-12-03T13:06:00+08:00",
-   "source": "CNA Asia",
-   "source_id": "cna-asia",
-   "cat": "general",
-   "topic": "Southeast Asia",
-   "key": "1535c5ebb9bfac17"
-  },
-  {
    "title": "Bag-Valve-Mask Resuscitator Recall: Compact Medical Removes and Updates Use Instructions for ButterflyBVM Bag-Valve-Mask Resuscitators",
    "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/bag-valve-mask-resuscitator-recall-compact-medical-removes-and-updates-use-instructions-butterflybvm",
    "summary": "Compact Medical removes and updates use instructions for certain ButterflyBVM devices due to development of holes in bellows.",
@@ -1343,6 +2289,17 @@
    "cat": "safety",
    "topic": "General medicine",
    "key": "f7f834f5de4a93eb"
+  },
+  {
+   "title": "Early Alert: Outset Medical Issues Correction for Tablo Hemodialysis System Console",
+   "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-outset-medical-issues-correction-tablo-hemodialysis-system-console",
+   "summary": "Outset Medical is making three corrections to the Tablo Hemodialysis System due to risk of infection, delayed/missed treatment, and slip hazard.",
+   "date": "2026-12-03T00:00:00-05:00",
+   "source": "FDA MedWatch safety alerts",
+   "source_id": "fda-medwatch",
+   "cat": "safety",
+   "topic": "General medicine",
+   "key": "58efc5be4c7a3bdb"
   },
   {
    "title": "Ex-Ng Teng Fong hospital employee jailed over 2,341 unauthorised computer searches for patients\u2019 info",
@@ -1356,28 +2313,6 @@
    "key": "8f2d9d66f24e5ff9"
   },
   {
-   "title": "Nepal death toll jumps to 3,915 from August flood: Disaster authority",
-   "link": "https://www.channelnewsasia.com/asia/nepal-tibet-floods-death-toll-jumps-thousands-missing-6601231",
-   "summary": "The absence of death certificates has left many families unable to claim compensation, transfer property or settle other legal matters.",
-   "date": "2026-12-03T12:55:00+08:00",
-   "source": "CNA Asia",
-   "source_id": "cna-asia",
-   "cat": "general",
-   "topic": "Southeast Asia",
-   "key": "718c23b849d5c519"
-  },
-  {
-   "title": "\u2018These boys are like sons\u2019: The women who really run Japan\u2019s sumo finally speak",
-   "link": "https://www.channelnewsasia.com/asia/japan-sumo-wrestlers-okamisan-women-stables-tradition-6601201",
-   "summary": "In a series of rare interviews, several okamisan and the wrestlers they have looked after lift the veil on Japan's scandal-hit traditional sport's painful adaptation to modernity.",
-   "date": "2026-12-03T12:26:06+08:00",
-   "source": "CNA Asia",
-   "source_id": "cna-asia",
-   "cat": "general",
-   "topic": "Southeast Asia",
-   "key": "9974348174518d97"
-  },
-  {
    "title": "WP calls proposed US tariffs \u2018unjustified\u2019, supports decision to contest new levy in January",
    "link": "https://www.straitstimes.com/singapore/politics/wp-calls-proposed-us-tariffs-unjustified-supports-decision-to-contest-new-levy-in-january",
    "summary": "The opposition party added that any deal struck should be scrutinised in Parliament.",
@@ -1387,17 +2322,6 @@
    "cat": "general",
    "topic": "Singapore",
    "key": "69027e76b9f71efb"
-  },
-  {
-   "title": "Singapore falls behind on disability inclusion targets in healthcare, point-to-point transport: MSF report",
-   "link": "https://www.channelnewsasia.com/singapore/singapore-disability-enabling-masterplan-trends-report-healthcare-satisfaction-6601011",
-   "summary": "The report is meant to provide a \"comprehensive picture of progress\" towards a more inclusive Singapore and is released at the midpoint of the government\u2019s Enabling Masterplan 2030, says MSF.",
-   "date": "2026-12-03T12:01:00+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "e90ebba8be073a47"
   },
   {
    "title": "Higher pay for persons with disabilities in Singapore, but public attitudes largely unchanged",
@@ -1444,17 +2368,6 @@
    "key": "e261e08f7ebb237e"
   },
   {
-   "title": "Trump condemns decision to strip John Wayne's name from California airport",
-   "link": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
-   "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
-   "date": "2026-12-03T03:46:06+00:00",
-   "source": "BBC World",
-   "source_id": "bbc-world",
-   "cat": "global",
-   "topic": "Global event",
-   "key": "3290a6c3b12f2138"
-  },
-  {
    "title": "Afghans face deportation from US despite fears for their safety",
    "link": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss",
    "summary": "Some Afghan nationals, including those who served under the US-backed government, face deportation and fear reprisals if returned home.",
@@ -1477,28 +2390,6 @@
    "key": "b82a7ce763bbba8f"
   },
   {
-   "title": "Workers' Party 'strongly disagrees' with proposed US tariffs, says CPF scheme for Singaporeans to decide",
-   "link": "https://www.channelnewsasia.com/singapore/workers-party-us-tariffs-reject-disagrees-cpf-6601046",
-   "summary": "The opposition party said the proposed tariffs by the US were \"unjustified\" and that they harm ties between both countries.",
-   "date": "2026-12-03T11:26:00+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "3884e5b7d85990e4"
-  },
-  {
-   "title": "Man gets jail for conspiring to help Lim Tean leave Singapore to avoid imprisonment",
-   "link": "https://www.channelnewsasia.com/singapore/man-admit-conspire-lim-tean-abscond-leave-singapore-6601026",
-   "summary": "Lim Tean told an accomplice that he did not wish to serve his jail sentence or face the additional charges against him.",
-   "date": "2026-12-03T11:26:00+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "ea66e4f6351d2229"
-  },
-  {
    "title": "Japan official vows to maintain coordination with US on yen",
    "link": "https://www.straitstimes.com/business/japan-official-vows-to-maintain-coordination-with-us-on-yen",
    "summary": "The yen has breached the key psychological level of 160 against the dollar.",
@@ -1508,28 +2399,6 @@
    "cat": "general",
    "topic": "Markets",
    "key": "38440a5e64ed80db"
-  },
-  {
-   "title": "North Korea's Kim tours Tianjin, takes cruise before ending China state visit",
-   "link": "https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-tour-tianjin-china-visit-6600351",
-   "summary": "Analysts said Kim Jong Un\u2019s Tianjin itinerary suggests he is interested not only in industrial development but also in urban planning, improving living standards and potentially expanding North Korea's tourism sector",
-   "date": "2026-12-03T11:01:00+08:00",
-   "source": "CNA Asia",
-   "source_id": "cna-asia",
-   "cat": "general",
-   "topic": "Southeast Asia",
-   "key": "09917ca5e9dda970"
-  },
-  {
-   "title": "Harry Potter pop-up opens at Jewel Changi Airport with collectibles and photo opportunities",
-   "link": "https://www.channelnewsasia.com/lifestyle/living/harry-potter-pop-up-jewel-mahou-dokoro-6600066",
-   "summary": "Japanese specialty store Mahou Dokoro makes its Singapore debut with Harry Potter and Fantastic Beasts merchandise and a Platform 9\u00be photo spot. It'll be up until Feb 28, 2027,",
-   "date": "2026-12-03T10:29:00+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "0273121d99750e48"
   },
   {
    "title": "Fertility giant Monash IVF halts trading over \u2018unauthorised data access\u2019",
@@ -1576,39 +2445,6 @@
    "key": "fc016f1b5f1eedee"
   },
   {
-   "title": "New scanning tech, more fittings: Home Improvement Programme 2 to target HDB flats around 60 to 70 years old",
-   "link": "https://www.channelnewsasia.com/singapore/home-improvement-programme-hip-2-older-hdb-flats-6596141",
-   "summary": "Essential improvements for Singaporean households will be fully paid for, while optional improvements will be subsidised.",
-   "date": "2026-12-03T10:00:00+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "98f32598a52ff1fc"
-  },
-  {
-   "title": "Why some cancer patients are turning to TCM to manage treatment side effects",
-   "link": "https://www.channelnewsasia.com/singapore/cancer-patients-oncology-tcm-treatment-side-effects-nccs-6598831",
-   "summary": "More than 4,000 cancer patients could benefit from a new NCCS initiative that brings TCM physicians and oncologists together to help manage cancer treatment side effects.",
-   "date": "2026-12-03T09:59:06+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "12d341012fe4cb37"
-  },
-  {
-   "title": "Chinese cuisine gains landmark UNESCO recognition",
-   "link": "https://www.channelnewsasia.com/asia/chinese-cuisine-unesco-recognition-6600821",
-   "summary": "From hand-pulled noodles to Sichuan flavours and Lunar New Year feasts, China\u2019s vast culinary traditions have won UNESCO recognition.",
-   "date": "2026-12-03T09:32:00+08:00",
-   "source": "CNA Asia",
-   "source_id": "cna-asia",
-   "cat": "general",
-   "topic": "Southeast Asia",
-   "key": "6e68f9bd01042892"
-  },
-  {
    "title": "Fitch revises Malaysia\u2019s outlook to positive, affirms BBB+ rating",
    "link": "https://www.straitstimes.com/business/fitch-revises-malaysias-outlook-to-positive-affirms-bbb-rating",
    "summary": "Fitch expects Malaysia\u2019s economy to grow by 5.3% in 2026, well above the \u201cBBB\u201c median of 2.1%.",
@@ -1618,17 +2454,6 @@
    "cat": "general",
    "topic": "Markets",
    "key": "e49035afaae19268"
-  },
-  {
-   "title": "Prabowo urges civilian protection after clashes in Papua region leave at least 10 dead",
-   "link": "https://www.channelnewsasia.com/asia/prabowo-papua-unrest-violence-10-dead-6599501",
-   "summary": "Violence swept across Indonesia\u2019s Papua region, with angry mobs burning homes, shops and vehicles amid heightened tensions surrounding the anniversary of Papua\u2019s independence declaration.",
-   "date": "2026-12-03T09:22:00+08:00",
-   "source": "CNA Asia",
-   "source_id": "cna-asia",
-   "cat": "general",
-   "topic": "Southeast Asia",
-   "key": "dc100cac23f9be9b"
   },
   {
    "title": "That online Isetan deal is a literal steal: Retailer warns of fake page posing as store",
@@ -1642,17 +2467,6 @@
    "key": "8f061ea5b07d9afb"
   },
   {
-   "title": "Delta Air Lines to launch Singapore-Seattle direct flight in fourth quarter of 2027",
-   "link": "https://www.straitstimes.com/singapore/transport/delta-air-lines-to-launch-singapore-seattle-direct-flight-in-fourth-quarter-of-2027",
-   "summary": "The airline will fly the Airbus A350-900 aircraft on the route.",
-   "date": "2026-12-03T09:00:00+08:00",
-   "source": "Straits Times Singapore",
-   "source_id": "st-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "2d1d73fe57219e7d"
-  },
-  {
    "title": "Oil rises for third day on report of intensified Hormuz clashes",
    "link": "https://www.straitstimes.com/business/oil-rises-for-third-day-on-report-of-intensified-hormuz-clashes",
    "summary": "Fighting between Washington and Tehran over Hormuz is at its highest intensity since the summer of 2026.",
@@ -1662,17 +2476,6 @@
    "cat": "general",
    "topic": "Markets",
    "key": "b9768e3b17abff88"
-  },
-  {
-   "title": "China\u2019s military says it conducted combat readiness air patrols over East China Sea",
-   "link": "https://www.channelnewsasia.com/east-asia/china-military-patrol-east-china-sea-japan-taiwan-6600796",
-   "summary": "The Chinese military statement called the patrols \u201ca necessary response to the recent illegitimate and provocative acts by the Japanese side\u201d, but gave no further details.",
-   "date": "2026-12-03T08:59:18+08:00",
-   "source": "CNA Asia",
-   "source_id": "cna-asia",
-   "cat": "general",
-   "topic": "Southeast Asia",
-   "key": "5682dc8a3078abde"
   },
   {
    "title": "Here's what we know about China's recent test of a space weapon",
@@ -1785,532 +2588,59 @@
    "key": "c3dd88648864ceeb"
   },
   {
-   "title": "Rubio warns Ukraine war risks spreading into other countries",
-   "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-   "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
-   "date": "2026-12-02T23:41:16+00:00",
-   "source": "BBC World",
-   "source_id": "bbc-world",
-   "cat": "global",
-   "topic": "Global event",
-   "key": "c62347ff0ec8cd7e"
+   "title": "4 December 2026 4 December 2026 CI Labs Eczema Relief Cream Audiences Healthcare professional Industry member Product-type Traditional medicines Consumer-level recall of all batches of CI Labs Eczema Relief Cream due to clobetasol propionate, ketoconazole, miconazole, terbinafine and paracetamol detected. Product Recalls",
+   "link": "https://www.hsa.gov.sg/announcements/ci-labs-eczema-relief-cream/",
+   "summary": "",
+   "date": null,
+   "source": "HSA announcements",
+   "source_id": "hsa",
+   "cat": "sg-health",
+   "topic": "Singapore health",
+   "key": "365ea85360145b72"
   },
   {
-   "title": "Malaysia\u2019s first female K-pop idol Lingling and her Kiiras bandmates have big dreams \u2013 and do things their way",
-   "link": "https://www.channelnewsasia.com/lifestyle/entertainment/kiiras-lingling-malaysia-first-female-kpop-idol-6598106",
-   "summary": "CNA Lifestyle recently spoke with K-pop girl group Kiiras in Singapore, ahead of the release of their new digital single Over U.",
-   "date": "2026-12-03T07:29:00+08:00",
-   "source": "CNA Asia",
-   "source_id": "cna-asia",
-   "cat": "general",
-   "topic": "Southeast Asia",
-   "key": "0bd01b7aeb28401f"
+   "title": "4 December 2026 4 December 2026 HSA Warns Against \u201cCI Labs Eczema Relief Cream\u201d: Found to Contain a Potent Steroid and Four Other Undeclared Medicinal Ingredients Audiences Consumer Healthcare professional Industry member Product-type Others Press Releases",
+   "link": "https://www.hsa.gov.sg/announcements/hsa-warns-against-ci-labs-eczema-relief-cream/",
+   "summary": "",
+   "date": null,
+   "source": "HSA announcements",
+   "source_id": "hsa",
+   "cat": "sg-health",
+   "topic": "Singapore health",
+   "key": "869fa273590b9f24"
   },
   {
-   "title": "Decision on Rosebank oil field likely to be pushed into next year",
-   "link": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
-   "summary": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
-   "date": "2026-12-02T22:37:03+00:00",
-   "source": "BBC Business",
-   "source_id": "bbc-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "f4daa764d53d13f4"
+   "title": "4 December 2026 4 December 2026 Speech by Adj Prof (Dr) Raymond Chua, Chief Executive Officer, Health Sciences Authority at Bloodbank@Woodlands 15th Anniversary Celebration Audiences Consumer Speeches",
+   "link": "https://www.hsa.gov.sg/announcements/speech-by-adj-prof--dr--raymond-chua---chief-executive-officer--health-sciences-authority-at-bloodbank-woodlands-15th-anniversary-celebration/",
+   "summary": "",
+   "date": null,
+   "source": "HSA announcements",
+   "source_id": "hsa",
+   "cat": "sg-health",
+   "topic": "Singapore health",
+   "key": "1beb9a338fc45e40"
   },
   {
-   "title": "Wall Street ends mixed; Nvidia weighs on Nasdaq",
-   "link": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-mixed-nvidia-weighs-on-nasdaq",
-   "summary": "The Dow Jones Industrial Average rose 0.63% to 51,257.32 points.",
-   "date": "2026-12-03T06:03:43+08:00",
-   "source": "Straits Times Business",
-   "source_id": "st-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "d89054e0b4935d81"
+   "title": "4 December 2026 4 December 2026 Health Sciences Authority, Singapore Red Cross and Lifestyle Partners Bring Blood Donation into Everyday Life Audiences Consumer Press Releases",
+   "link": "https://www.hsa.gov.sg/announcements/health-sciences-authority--singapore-red-cross-and-lifestyle-partners-bring-blood-donation-into-everyday-life/",
+   "summary": "",
+   "date": null,
+   "source": "HSA announcements",
+   "source_id": "hsa",
+   "cat": "sg-health",
+   "topic": "Singapore health",
+   "key": "5fc2322a53df823b"
   },
   {
-   "title": "Our 24 favorite Michael Caine performances",
-   "link": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
-   "summary": "The beloved actor and two-time Oscar winner died at the age of 93.",
-   "date": "2026-12-02T21:59:12+00:00",
-   "source": "Ars Technica",
-   "source_id": "ars",
-   "cat": "general",
-   "topic": "Tech/AI",
-   "key": "ece1909f31b8bac6"
-  },
-  {
-   "title": "Independent testing shows Army detonation didn\u2019t spread lead through Iowa",
-   "link": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/",
-   "summary": "The EPA said all of its data also shows no evidence of lead deposition.",
-   "date": "2026-12-02T21:41:40+00:00",
-   "source": "Ars Technica",
-   "source_id": "ars",
-   "cat": "general",
-   "topic": "Tech/AI",
-   "key": "5e47e844f4ba196f"
-  },
-  {
-   "title": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
-   "link": "https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss",
-   "summary": "Ford said owners \"can continue to drive their vehicles\" however urged people to stay alert for issues including the smell of exhaust fumes.",
-   "date": "2026-12-02T21:35:09+00:00",
-   "source": "BBC Business",
-   "source_id": "bbc-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "16cad8012ae6af91"
-  },
-  {
-   "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
-   "link": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
-   "summary": "NYC residents ages 18 to 20 reportedly lost about $9 million on Kalshi this year.",
-   "date": "2026-12-02T20:35:19+00:00",
-   "source": "Ars Technica",
-   "source_id": "ars",
-   "cat": "general",
-   "topic": "Tech/AI",
-   "key": "326b0609125cae7a"
-  },
-  {
-   "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-   "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-   "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
-   "date": "2026-12-02T19:21:36+00:00",
-   "source": "Ars Technica",
-   "source_id": "ars",
-   "cat": "general",
-   "topic": "Tech/AI",
-   "key": "291160505e8d71b9"
-  },
-  {
-   "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
-   "link": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
-   "summary": "Leticia Ocampos, wife of jailed former President Santiago Pe\u00f1a, denies being a co-perpetrator in the collapse which triggered a financial crisis.",
-   "date": "2026-12-02T17:17:36+00:00",
-   "source": "BBC World",
-   "source_id": "bbc-world",
-   "cat": "global",
-   "topic": "Global event",
-   "key": "e904ab63c17dfe78"
-  },
-  {
-   "title": "How new materials can beat copper for internal chip wiring",
-   "link": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
-   "summary": "Wiring connections between transistors is a major bottleneck on chip performance.",
-   "date": "2026-12-02T17:05:18+00:00",
-   "source": "Ars Technica",
-   "source_id": "ars",
-   "cat": "general",
-   "topic": "Tech/AI",
-   "key": "3aa799c8f886ba7c"
-  },
-  {
-   "title": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
-   "link": "https://www.bbc.co.uk/news/articles/cqkg7dpwe4dgo?at_medium=RSS&at_campaign=rss",
-   "summary": "Police had accused the long-distance runners of trespassing at the archaeological area in the Atacama desert.",
-   "date": "2026-12-02T16:57:18+00:00",
-   "source": "BBC World",
-   "source_id": "bbc-world",
-   "cat": "global",
-   "topic": "Global event",
-   "key": "31e44345bcb24792"
-  },
-  {
-   "title": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
-   "link": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/",
-   "summary": "State spent years digging through Amazon's trash to prevent pollution.",
-   "date": "2026-12-02T16:32:33+00:00",
-   "source": "Ars Technica",
-   "source_id": "ars",
-   "cat": "general",
-   "topic": "Tech/AI",
-   "key": "1cb488291f0b2914"
-  },
-  {
-   "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-   "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-   "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday.",
-   "date": "2026-12-02T16:12:07+00:00",
-   "source": "BBC Business",
-   "source_id": "bbc-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "11c5749e6a29858d"
-  },
-  {
-   "title": "Two children and police officer killed by man in New Jersey",
-   "link": "https://www.bbc.co.uk/news/articles/c8qlqkpr4n0wo?at_medium=RSS&at_campaign=rss",
-   "summary": "The suspect, Landy Acevedo-Rodriguez, was later killed after he fired at police, the authorities say.",
-   "date": "2026-12-02T16:11:27+00:00",
-   "source": "BBC World",
-   "source_id": "bbc-world",
-   "cat": "global",
-   "topic": "Global event",
-   "key": "f78a06077f5e82d6"
-  },
-  {
-   "title": "Inside billionaire Buffett's frugal lifestyle - from McDonald's breakfasts to modest cars",
-   "link": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
-   "summary": "Buffett's plainspoken approach to life and business set him apart from his peers - both in the world of finance and among the super-rich.",
-   "date": "2026-12-02T15:15:51+00:00",
-   "source": "BBC Business",
-   "source_id": "bbc-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "cf4a57f209f1b70c"
-  },
-  {
-   "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
-   "link": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
-   "summary": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
-   "date": "2026-12-02T14:53:53+00:00",
-   "source": "BBC World",
-   "source_id": "bbc-world",
-   "cat": "global",
-   "topic": "Global event",
-   "key": "254856ba56635362"
-  },
-  {
-   "title": "Open second bank account in case of cyber shutdown, Britons told",
-   "link": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
-   "summary": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
-   "date": "2026-12-02T14:48:03+00:00",
-   "source": "BBC Business",
-   "source_id": "bbc-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "6db1e2d519ebb4e1"
-  },
-  {
-   "title": "Business Insider to cut around 25% of staff as AI upends web traffic",
-   "link": "https://www.straitstimes.com/business/business-insider-to-cut-25-of-staff-as-ai-reshapes-web-traffic",
-   "summary": "It will shift to a \u201cfranchise\u201d model centred on prominent journalists and specialised topics.",
-   "date": "2026-12-02T22:28:00+08:00",
-   "source": "Straits Times Business",
-   "source_id": "st-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "95e8efde14edb78c"
-  },
-  {
-   "title": "What the 2026 haze teaches us about sustainable cities and how youths can respond",
-   "link": "https://www.straitstimes.com/singapore/what-the-2026-haze-teaches-us-about-sustainable-cities-and-how-youths-can-respond",
-   "summary": "The 2026 haze has lessons for us about sustainable cities - from minimising disruption to working with neighbours",
-   "date": "2026-12-02T22:08:00+08:00",
-   "source": "Straits Times Singapore",
-   "source_id": "st-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "73c38933552fe90a"
-  },
-  {
-   "title": "Professor says West Point fired him for challenging climate science censorship",
-   "link": "https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/",
-   "summary": "His lawsuit claims the academy censored climate science and violated his speech rights.",
-   "date": "2026-12-02T14:01:21+00:00",
-   "source": "Ars Technica",
-   "source_id": "ars",
-   "cat": "general",
-   "topic": "Tech/AI",
-   "key": "b938e2038c53880f"
-  },
-  {
-   "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
-   "link": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
-   "summary": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
-   "date": "2026-12-02T13:50:57+00:00",
-   "source": "BBC World",
-   "source_id": "bbc-world",
-   "cat": "global",
-   "topic": "Global event",
-   "key": "b30e78bcaf8547a4"
-  },
-  {
-   "title": "Where will Warren Buffett's billions go?",
-   "link": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
-   "summary": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.",
-   "date": "2026-12-02T13:11:25+00:00",
-   "source": "BBC World",
-   "source_id": "bbc-world",
-   "cat": "global",
-   "topic": "Global event",
-   "key": "985d1792a2fc102e"
-  },
-  {
-   "title": "Singapore and Malaysian armies complete combined battalion exercise in Johor",
-   "link": "https://www.straitstimes.com/singapore/singapore-and-malaysian-armies-complete-combined-battalion-exercise-in-johor",
-   "summary": "About 225 soldiers took part in the 30th edition of Exercise Semangat Bersatu from Nov 25 to Dec 2.",
-   "date": "2026-12-02T21:05:00+08:00",
-   "source": "Straits Times Singapore",
-   "source_id": "st-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "25d2d7864d099e19"
-  },
-  {
-   "title": "Singapore factory activity rises in November as manufacturers push to fulfil higher orders",
-   "link": "https://www.straitstimes.com/business/spore-factory-activity-rises-in-november-as-manufacturers-push-to-fulfil-higher-orders",
-   "summary": "Singapore's purchasing managers\u2019 index edged up to 51.5 points in November.",
-   "date": "2026-12-02T21:00:00+08:00",
-   "source": "Straits Times Business",
-   "source_id": "st-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "9491befa98ce9739"
-  },
-  {
-   "title": "Trampoline fitness instructor ordered to pay $30k for passing off classes under ex-employer\u2019s brand",
-   "link": "https://www.straitstimes.com/singapore/courts-crime/former-trampoline-fitness-instructor-ordered-to-pay-30000-for-passing-off-classes-as-a-rivals",
-   "summary": "She was also ordered to pay $20,000 in costs, as well as interest on the damages.",
-   "date": "2026-12-02T20:30:00+08:00",
-   "source": "Straits Times Singapore",
-   "source_id": "st-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "278f44a5180f0bd2"
-  },
-  {
-   "title": "Boss asks you to buy gift cards? Check first if it\u2019s a business e-mail compromise scam, say police",
-   "link": "https://www.straitstimes.com/singapore/boss-asks-you-to-buy-gift-cards-check-first-if-its-a-business-e-mail-compromise-scam-say-police",
-   "summary": "Scammers may impersonate colleagues or business partners to scam victims into making payments.",
-   "date": "2026-12-02T20:25:00+08:00",
-   "source": "Straits Times Singapore",
-   "source_id": "st-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "7217916314642d67"
-  },
-  {
-   "title": "Hearing healthcare group WSA opens Tai Seng lab to tailor devices for Asia",
-   "link": "https://www.straitstimes.com/business/hearing-healthcare-group-wsa-opens-tai-seng-lab-to-tailor-devices-for-asia",
-   "summary": "The lab will be used to study nuances of tonal Asian languages and how to preserve pitch and intonation for hearing aids.",
-   "date": "2026-12-02T20:10:00+08:00",
-   "source": "Straits Times Business",
-   "source_id": "st-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "5a4e17afbb84a5c0"
-  },
-  {
-   "title": "Found: 18-year-old girl last seen in Toa Payoh on Dec 2",
-   "link": "https://www.straitstimes.com/singapore/missing-18-year-old-girl-last-seen-in-toa-payoh-on-dec-2",
-   "summary": "Putri Norhannie Syah Mohd Yazid was wearing a green T-shirt and light blue jeans.",
-   "date": "2026-12-02T19:00:00+08:00",
-   "source": "Straits Times Singapore",
-   "source_id": "st-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "ffe93c903fdedaeb"
-  },
-  {
-   "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
-   "link": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
-   "summary": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
-   "date": "2026-12-02T10:18:44+00:00",
-   "source": "BBC World",
-   "source_id": "bbc-world",
-   "cat": "global",
-   "topic": "Global event",
-   "key": "2f631b0c917194ad"
-  },
-  {
-   "title": "Iris Koh loses lawsuit against marketing firm that terminated her contract as sales rep",
-   "link": "https://www.straitstimes.com/singapore/courts-crime/iris-koh-loses-lawsuit-against-marketing-firm-that-terminated-her-contract-as-sales-rep",
-   "summary": "The company cited two incidents to show that she violated the terms of the contract.",
-   "date": "2026-12-02T18:15:00+08:00",
-   "source": "Straits Times Singapore",
-   "source_id": "st-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "aedf2171d0e2a8aa"
-  },
-  {
-   "title": "VietJet passenger who stole man\u2019s debit cards on Singapore-bound flight gets 6 months\u2019 jail",
-   "link": "https://www.straitstimes.com/singapore/courts-crime/vietjet-passenger-who-stole-mans-debit-cards-on-singapore-bound-flight-gets-6-months-jail",
-   "summary": "Shu Zaijun committed the offence on board a flight from Vietnam in October.",
-   "date": "2026-12-02T18:14:41+08:00",
-   "source": "Straits Times Singapore",
-   "source_id": "st-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "a5d2116f5fad68e9"
-  },
-  {
-   "title": "\u2018He changed our lives\u2019: Singapore investors recall Warren Buffett\u2019s legacy and final AGM",
-   "link": "https://www.straitstimes.com/business/companies-markets/he-changed-our-lives-singapore-investors-recall-warren-buffetts-legacy-and-final-agm",
-   "summary": "US billionaire's advice was invaluable in shaping many careers and investment journeys.",
-   "date": "2026-12-02T18:10:00+08:00",
-   "source": "Straits Times Business",
-   "source_id": "st-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "24e358f997a64d5e"
-  },
-  {
-   "title": "Comprehensive Cancer Pain Management",
-   "link": "https://www.nejm.org/doi/full/10.1056/NEJMra2514107?af=R&rss=currentIssue",
-   "summary": "New England Journal of Medicine, Volume 395, Issue 22, Page 2240-2254, December 3, 2026.",
-   "date": "2026-12-02T10:00:02+00:00",
-   "source": "NEJM",
-   "source_id": "nejm",
-   "cat": "medical",
-   "topic": "General medicine",
-   "key": "d8ab404574fe4af5"
-  },
-  {
-   "title": "IVUS or Angiography to Guide Complex High-Risk PCI",
-   "link": "https://www.nejm.org/doi/full/10.1056/NEJMc2609390?af=R&rss=currentIssue",
-   "summary": "New England Journal of Medicine, Volume 395, Issue 22, Page 2276-2279, December 3, 2026.",
-   "date": "2026-12-02T10:00:02+00:00",
-   "source": "NEJM",
-   "source_id": "nejm",
-   "cat": "medical",
-   "topic": "General medicine",
-   "key": "35f092aea7864efe"
-  },
-  {
-   "title": "Talquetamab\u2013Daratumumab in Relapsed or Refractory Myeloma",
-   "link": "https://www.nejm.org/doi/full/10.1056/NEJMc2612091?af=R&rss=currentIssue",
-   "summary": "New England Journal of Medicine, Volume 395, Issue 22, Page 2281-2282, December 3, 2026.",
-   "date": "2026-12-02T10:00:02+00:00",
-   "source": "NEJM",
-   "source_id": "nejm",
-   "cat": "medical",
-   "topic": "General medicine",
-   "key": "84af0024c181f090"
-  },
-  {
-   "title": "Daraxonrasib for RAS-Mutant Non\u2013Small-Cell Lung Cancer",
-   "link": "https://www.nejm.org/doi/full/10.1056/NEJMc2612934?af=R&rss=currentIssue",
-   "summary": "New England Journal of Medicine, Volume 395, Issue 22, Page 2279-2280, December 3, 2026.",
-   "date": "2026-12-02T10:00:02+00:00",
-   "source": "NEJM",
-   "source_id": "nejm",
-   "cat": "medical",
-   "topic": "General medicine",
-   "key": "eaad934d0e59b947"
-  },
-  {
-   "title": "Treatment Decisions in Multiple Myeloma",
-   "link": "https://www.nejm.org/doi/full/10.1056/NEJMc2613249?af=R&rss=currentIssue",
-   "summary": "New England Journal of Medicine, Volume 395, Issue 22, Page 2282-2283, December 3, 2026.",
-   "date": "2026-12-02T10:00:02+00:00",
-   "source": "NEJM",
-   "source_id": "nejm",
-   "cat": "medical",
-   "topic": "General medicine",
-   "key": "f53ef4e72a939bd6"
-  },
-  {
-   "title": "Fatal Anaphylaxis from Occult Alpha-Gal Allergy",
-   "link": "https://www.nejm.org/doi/full/10.1056/NEJMc2611002?af=R&rss=currentIssue",
-   "summary": "New England Journal of Medicine, Volume 395, Issue 22, Page 2275-2276, December 3, 2026.",
-   "date": "2026-12-02T10:00:02+00:00",
-   "source": "NEJM",
-   "source_id": "nejm",
-   "cat": "medical",
-   "topic": "General medicine",
-   "key": "992da596bd754a4b"
-  },
-  {
-   "title": "The Case for Shorter Antibiotic Therapy in Orthopedic Infections",
-   "link": "https://www.nejm.org/doi/full/10.1056/NEJMe2614319?af=R&rss=currentIssue",
-   "summary": "New England Journal of Medicine, Volume 395, Issue 22, Page 2266-2267, December 3, 2026.",
-   "date": "2026-12-02T10:00:02+00:00",
-   "source": "NEJM",
-   "source_id": "nejm",
-   "cat": "medical",
-   "topic": "General medicine",
-   "key": "2208c79ec70bfdb9"
-  },
-  {
-   "title": "Collateral Damage",
-   "link": "https://www.nejm.org/doi/full/10.1056/NEJMcps2516646?af=R&rss=currentIssue",
-   "summary": "New England Journal of Medicine, Volume 395, Issue 22, Page 2256-2262, December 3, 2026.",
-   "date": "2026-12-02T10:00:02+00:00",
-   "source": "NEJM",
-   "source_id": "nejm",
-   "cat": "medical",
-   "topic": "General medicine",
-   "key": "a7830cdd47faea56"
-  },
-  {
-   "title": "Acute Retinal Necrosis Due to Varicella\u2013Zoster Virus",
-   "link": "https://www.nejm.org/doi/full/10.1056/NEJMicm2610150?af=R&rss=currentIssue",
-   "summary": "New England Journal of Medicine, Volume 395, Issue 22, December 3, 2026.",
-   "date": "2026-12-02T10:00:02+00:00",
-   "source": "NEJM",
-   "source_id": "nejm",
-   "cat": "medical",
-   "topic": "General medicine",
-   "key": "230d04b436913031"
-  },
-  {
-   "title": "At the Heart of the Matter",
-   "link": "https://www.nejm.org/doi/full/10.1056/NEJMimc2603116?af=R&rss=currentIssue",
-   "summary": "New England Journal of Medicine, Volume 395, Issue 22, December 3, 2026.",
-   "date": "2026-12-02T10:00:02+00:00",
-   "source": "NEJM",
-   "source_id": "nejm",
-   "cat": "medical",
-   "topic": "General medicine",
-   "key": "bac67aba4b6d53c7"
-  },
-  {
-   "title": "Restrict Calories or Time? Choosing an Initial Dietary Strategy for Weight Loss",
-   "link": "https://www.nejm.org/doi/full/10.1056/NEJMclde2600661?af=R&rss=currentIssue",
-   "summary": "New England Journal of Medicine, Volume 395, Issue 22, Page 2268-2271, December 3, 2026.",
-   "date": "2026-12-02T10:00:02+00:00",
-   "source": "NEJM",
-   "source_id": "nejm",
-   "cat": "medical",
-   "topic": "General medicine",
-   "key": "f3faadd3d8f83366"
-  },
-  {
-   "title": "Fatal Cerebral Edema after Blood\u2013Brain Barrier\u2013Targeted Gene Therapy",
-   "link": "https://www.nejm.org/doi/full/10.1056/NEJMc2613054?af=R&rss=currentIssue",
-   "summary": "New England Journal of Medicine, Ahead of Print.",
-   "date": "2026-12-02T10:00:00+00:00",
-   "source": "NEJM",
-   "source_id": "nejm",
-   "cat": "medical",
-   "topic": "General medicine",
-   "key": "a9c9d8e805507145"
-  },
-  {
-   "title": "Ringgit falls to one-year low against Singdollar, expected to weaken further",
-   "link": "https://www.straitstimes.com/business/companies-markets/ringgit-falls-to-one-year-low-against-singdollar-expected-to-weaken-further",
-   "summary": "The ringgit has weakened about 2% against the Singdollar since the start of 2026.",
-   "date": "2026-12-02T18:00:00+08:00",
-   "source": "Straits Times Business",
-   "source_id": "st-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "3ff0064098a9e146"
-  },
-  {
-   "title": "Land supply for private housing steady \u2018at a high level\u2019 in first half of 2027: MND",
-   "link": "https://www.straitstimes.com/singapore/housing/land-supply-for-private-housing-steady-at-a-high-level-in-first-half-2027-mnd",
-   "summary": "Total pipeline supply of private housing to be completed over the next four to five years will rise to around 63,000 units.",
-   "date": "2026-12-02T17:48:00+08:00",
-   "source": "Straits Times Singapore",
-   "source_id": "st-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "f24a68878aaa6c9c"
-  },
-  {
-   "title": "3 December 2026 3 December 2026 REMARKS BY MR ONG YE KUNG, MINISTER FOR HEALTH AND COORDINATING MINISTER FOR SOCIAL POLICIES, AT THE DOORSTOP INTERVIEW ON THE RELAUNCH OF THE OVERSEAS MEDISAVE SCHEME Speeches",
-   "link": "https://www.moh.gov.sg/newsroom/remarks-by-mr-ong-ye-kung--minister-for-health-and-coordinating-minister-for-social-policies--at-the-doorstop-interview-on-the-relaunch-of-the-overseas-medisave-scheme/",
+   "title": "4 December 2026 4 December 2026 SPEECH BY MR TAN KIAT HOW, SENIOR MINISTER OF STATE, MINISTRY OF DIGITAL DEVELOPMENT AND INFORMATION & MINISTRY OF HEALTH, AT THE 2ND INTERNATIONAL AI IN MEDICINE CONFERENCE, 4 DECEMBER 2026 Speeches",
+   "link": "https://www.moh.gov.sg/newsroom/speech-by-mr-tan-kiat-how--senior-minister-of-state--ministry-of-digital-development-and-information---ministry-of-health--at-the-2nd-international-ai-in-medicine-conference--4-december-2026/",
    "summary": "",
    "date": null,
    "source": "MOH press room",
    "source_id": "moh",
    "cat": "sg-health",
    "topic": "Singapore health",
-   "key": "cb4681ddd932e0ed"
+   "key": "f5676084af1f0525"
   }
  ]
 }
