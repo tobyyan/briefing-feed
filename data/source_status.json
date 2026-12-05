@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T11:07:39.507601+00:00",
+ "generated": "2026-12-05T03:42:32.034592+00:00",
  "failed": 1,
  "total": 19,
  "sources": [
@@ -41,8 +41,8 @@
    "id": "bja",
    "name": "British Journal of Anaesthesia",
    "ok": true,
-   "fetched": 165,
-   "new": 4
+   "fetched": 170,
+   "new": 5
   },
   {
    "id": "anaesthesia",
@@ -56,21 +56,21 @@
    "name": "Anesthesiology (via PubMed)",
    "ok": true,
    "fetched": 50,
-   "new": 0
+   "new": 3
   },
   {
    "id": "fda-medwatch",
    "name": "FDA MedWatch safety alerts",
    "ok": true,
    "fetched": 20,
-   "new": 2
+   "new": 0
   },
   {
    "id": "hsa",
    "name": "HSA announcements",
    "ok": true,
    "fetched": 16,
-   "new": 4
+   "new": 1
   },
   {
    "id": "moh",
@@ -84,14 +84,14 @@
    "name": "Straits Times Singapore",
    "ok": true,
    "fetched": 50,
-   "new": 50
+   "new": 45
   },
   {
    "id": "st-biz",
    "name": "Straits Times Business",
    "ok": true,
-   "fetched": 39,
-   "new": 35
+   "fetched": 37,
+   "new": 25
   },
   {
    "id": "cna-sg",
@@ -118,14 +118,14 @@
    "id": "bbc-world",
    "name": "BBC World",
    "ok": true,
-   "fetched": 38,
-   "new": 38
+   "fetched": 37,
+   "new": 33
   },
   {
    "id": "bbc-biz",
    "name": "BBC Business",
    "ok": true,
-   "fetched": 52,
+   "fetched": 54,
    "new": 24
   },
   {
@@ -133,7 +133,7 @@
    "name": "Ars Technica",
    "ok": true,
    "fetched": 20,
-   "new": 16
+   "new": 20
   }
  ]
 }
