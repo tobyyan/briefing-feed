@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T10:33:05.573718+00:00",
+ "generated": "2026-12-11T11:38:22.739383+00:00",
  "failed": 1,
  "total": 19,
  "sources": [
@@ -8,14 +8,14 @@
    "name": "NEJM",
    "ok": true,
    "fetched": 49,
-   "new": 12
+   "new": 0
   },
   {
    "id": "lancet",
    "name": "The Lancet",
    "ok": true,
-   "fetched": 27,
-   "new": 0
+   "fetched": 29,
+   "new": 21
   },
   {
    "id": "jama",
@@ -41,22 +41,22 @@
    "id": "bja",
    "name": "British Journal of Anaesthesia",
    "ok": true,
-   "fetched": 186,
-   "new": 5
+   "fetched": 190,
+   "new": 4
   },
   {
    "id": "anaesthesia",
    "name": "Anaesthesia",
    "ok": true,
    "fetched": 91,
-   "new": 0
+   "new": 2
   },
   {
    "id": "anesthesiology",
    "name": "Anesthesiology (via PubMed)",
    "ok": true,
    "fetched": 50,
-   "new": 9
+   "new": 1
   },
   {
    "id": "fda-medwatch",
@@ -83,15 +83,15 @@
    "id": "st-sg",
    "name": "Straits Times Singapore",
    "ok": true,
-   "fetched": 41,
-   "new": 29
+   "fetched": 32,
+   "new": 32
   },
   {
    "id": "st-biz",
    "name": "Straits Times Business",
    "ok": true,
    "fetched": 39,
-   "new": 36
+   "new": 27
   },
   {
    "id": "cna-sg",
@@ -118,22 +118,22 @@
    "id": "bbc-world",
    "name": "BBC World",
    "ok": true,
-   "fetched": 37,
-   "new": 30
+   "fetched": 32,
+   "new": 32
   },
   {
    "id": "bbc-biz",
    "name": "BBC Business",
    "ok": true,
    "fetched": 51,
-   "new": 24
+   "new": 26
   },
   {
    "id": "ars",
    "name": "Ars Technica",
    "ok": true,
    "fetched": 20,
-   "new": 16
+   "new": 10
   }
  ]
 }
