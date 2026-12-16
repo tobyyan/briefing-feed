@@ -1,7 +1,1195 @@
 {
- "generated": "2026-12-15T16:06:33.060078+00:00",
+ "generated": "2026-12-16T09:54:25.001239+00:00",
  "since_hours": 36,
  "items": [
+  {
+   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+   "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+   "date": "2026-12-16T09:49:23+00:00",
+   "source": "BBC World",
+   "source_id": "bbc-world",
+   "cat": "global",
+   "topic": "Global event",
+   "key": "ebfee5e362f47169"
+  },
+  {
+   "title": "AvePoint, Foundation Healthcare shares rebound after rocky start on SGX",
+   "link": "https://www.straitstimes.com/business/avepoint-foundation-healthcare-shares-rebound-after-rocky-start-on-sgx",
+   "summary": "",
+   "date": "2026-12-16T17:45:00+08:00",
+   "source": "Straits Times Business",
+   "source_id": "st-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "2177699d87e20aeb"
+  },
+  {
+   "title": "Dollar scales fresh highs on Fed rate hike bets; Swedish crown slides",
+   "link": "https://www.channelnewsasia.com/business/dollar-scales-fresh-highs-fed-rate-hike-bets-swedish-crown-slides-6719186",
+   "summary": "",
+   "date": "2026-12-16T17:36:34+08:00",
+   "source": "CNA Business",
+   "source_id": "cna-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "be6176363c7bad8f"
+  },
+  {
+   "title": "Britain's Tesco to trial grocery deliveries by drone",
+   "link": "https://www.channelnewsasia.com/business/britains-tesco-trial-grocery-deliveries-drone-6720126",
+   "summary": "",
+   "date": "2026-12-16T17:27:30+08:00",
+   "source": "CNA Business",
+   "source_id": "cna-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "75c614a8fbb51b20"
+  },
+  {
+   "title": "ACRES animal rescues hit record high of nearly 4,000 in 2026",
+   "link": "https://www.channelnewsasia.com/singapore/animal-rescue-acres-white-bellied-sea-eagle-bird-6720051",
+   "summary": "The wildlife rescue charity is seeing more animals accustomed to human contact, making it harder to return them to the wild.",
+   "date": "2026-12-16T17:25:08+08:00",
+   "source": "CNA Singapore",
+   "source_id": "cna-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "7ee4637a1534525b"
+  },
+  {
+   "title": "From upcycled Christmas trees to festive street lights: Residents spread cheer in their neighbourhoods",
+   "link": "https://www.channelnewsasia.com/singapore/upcycled-christmas-trees-festive-street-lights-neighbourhoods-6719811",
+   "summary": "Residents in Bedok Reservoir and Seletar Hills are finding ways to bring their communities closer together this festive season.",
+   "date": "2026-12-16T17:14:32+08:00",
+   "source": "CNA Singapore",
+   "source_id": "cna-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "7aaafd581e1bd6d7"
+  },
+  {
+   "title": "Woman assisting with police probe after berating MRT riders over outfits, hitting alarm",
+   "link": "https://www.straitstimes.com/singapore/woman-63-assisting-with-police-probe-after-berating-mrt-riders-over-outfits-hitting-alarm",
+   "summary": "Woman accuses two other female passengers of \"creating rapists\" with their attire.",
+   "date": "2026-12-16T17:14:09+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "3dcb6c3ae89ed6ba"
+  },
+  {
+   "title": "UK inflation rate remains at 3.6%",
+   "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+   "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+   "date": "2026-12-16T09:11:30+00:00",
+   "source": "BBC Business",
+   "source_id": "bbc-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "cd62463176ce97ed"
+  },
+  {
+   "title": "New private home sales rise 19.4% in November despite no new launches",
+   "link": "https://www.channelnewsasia.com/singapore/new-private-home-sales-rise-194-in-november-despite-no-new-launches-6719686",
+   "summary": "More new private homes are expected to be sold than launched in 2026, marking the first time this has happened since 2022.",
+   "date": "2026-12-16T17:09:57+08:00",
+   "source": "CNA Singapore",
+   "source_id": "cna-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "cc084157cdcedc3c"
+  },
+  {
+   "title": "Government to propose \u00a3150 fee on all households to fund BBC",
+   "link": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
+   "summary": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from \u00a3180.",
+   "date": "2026-12-16T09:09:25+00:00",
+   "source": "BBC Business",
+   "source_id": "bbc-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "a240c7fd0f8ba43c"
+  },
+  {
+   "title": "Malay/Muslim community can progress further by ensuring broader access to opportunities: Zaqy",
+   "link": "https://www.straitstimes.com/singapore/politics/malaymuslim-community-can-progress-further-by-ensuring-broader-access-to-opportunities-zaqy",
+   "summary": "Zaqy wants to change the perception that the Malay/Muslim community is \u201ca community always in need\u201d.",
+   "date": "2026-12-16T17:00:00+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "e93713a74626167f"
+  },
+  {
+   "title": "Singapore\u2019s religious guidance on modern challenges can be a contribution to Islamic world, says Zaqy",
+   "link": "https://www.straitstimes.com/singapore/politics/spores-religious-guidance-on-modern-challenges-can-be-a-contribution-to-islamic-world-says-zaqy",
+   "summary": "Zaqy hopes to bring greater awareness to the different routes religious studies students can take.",
+   "date": "2026-12-16T17:00:00+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "3a1611db96bb5ebf"
+  },
+  {
+   "title": "Bank of Korea governor warns relocation from Seoul would undermine independence, credibility",
+   "link": "https://www.channelnewsasia.com/business/bank-korea-governor-warns-relocation-seoul-would-undermine-independence-credibility-6720071",
+   "summary": "",
+   "date": "2026-12-16T16:54:43+08:00",
+   "source": "CNA Business",
+   "source_id": "cna-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "0302a5b3f9c89a2d"
+  },
+  {
+   "title": "Iris Koh loses defamation suit against founder of another anti-vaccine group",
+   "link": "https://www.straitstimes.com/singapore/courts-crime/iris-koh-loses-defamation-suit-against-founder-of-another-anti-vaccine-group",
+   "summary": "The message read as an advisory to chat group administrators, said the judge.",
+   "date": "2026-12-16T16:54:00+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "e35d861c7e1a8f05"
+  },
+  {
+   "title": "Senior lawyer of 30 years struck off after client loses S$225,000 to his employee",
+   "link": "https://www.channelnewsasia.com/singapore/senior-lawyer-struck-client-loses-225k-flat-6719916",
+   "summary": "The court found that Mr Jason Peter Dendroff had given untruthful evidence, sought to shift the blame and preferred his own interests over the complainant's.",
+   "date": "2026-12-16T16:47:00+08:00",
+   "source": "CNA Singapore",
+   "source_id": "cna-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "a708ce53aaa9fe8a"
+  },
+  {
+   "title": "EU has right to vet small deals, but was too late in Nvidia case, court says",
+   "link": "https://www.channelnewsasia.com/business/eu-has-right-vet-small-deals-was-too-late-in-nvidia-case-court-says-6720041",
+   "summary": "",
+   "date": "2026-12-16T16:44:31+08:00",
+   "source": "CNA Business",
+   "source_id": "cna-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "ac89f320d50bc237"
+  },
+  {
+   "title": "Jail for SAF captain caught with nudes he solicited from minors online",
+   "link": "https://www.straitstimes.com/singapore/courts-crime/jail-for-saf-captain-caught-with-nudes-he-solicited-from-minors-online",
+   "summary": "Dylan Yoon Ker Tern, 26, told one of his victims that he had a fetish for girls in school uniform.",
+   "date": "2026-12-16T16:30:34+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "2b81ef380951a8f9"
+  },
+  {
+   "title": "How India is racing to reach workers trapped in a coal mine",
+   "link": "https://www.channelnewsasia.com/asia/how-india-racing-reach-workers-trapped-in-coal-mine-6719996",
+   "summary": "Officials say 18 people have died in the incident, adding that the chances of finding the others alive are \"very low\".",
+   "date": "2026-12-16T16:24:00+08:00",
+   "source": "CNA Asia",
+   "source_id": "cna-asia",
+   "cat": "general",
+   "topic": "Southeast Asia",
+   "key": "24822f246793cf12"
+  },
+  {
+   "title": "More wet weather expected for rest of December; a few days could get as hot as 35 deg C",
+   "link": "https://www.straitstimes.com/singapore/more-wet-weather-expected-for-rest-of-december-a-few-days-could-get-as-hot-as-35-deg-c",
+   "summary": "Daily maximum temperatures are likely to range between 32 deg C and 34 deg C on most days.",
+   "date": "2026-12-16T16:08:00+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "6b18175fed43ed5f"
+  },
+  {
+   "title": "Japan's Nidec files half-year report; auditor withholds opinion",
+   "link": "https://www.channelnewsasia.com/business/japans-nidec-files-half-year-report-auditor-withholds-opinion-6719961",
+   "summary": "",
+   "date": "2026-12-16T16:00:35+08:00",
+   "source": "CNA Business",
+   "source_id": "cna-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "777dcfed28263e37"
+  },
+  {
+   "title": "Tesco plans grocery deliveries by drone",
+   "link": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+   "summary": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
+   "date": "2026-12-16T07:44:32+00:00",
+   "source": "BBC Business",
+   "source_id": "bbc-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "bd28d21d3296b64b"
+  },
+  {
+   "title": "'December is our harvest' - the traders making hay at the busiest time of year",
+   "link": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o?at_medium=RSS&at_campaign=rss",
+   "summary": "Rising household bills have put more pressure on the cost of living, so are shoppers in Northern Ireland spending less?",
+   "date": "2026-12-16T07:41:22+00:00",
+   "source": "BBC Business",
+   "source_id": "bbc-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "ee2b762f6b300247"
+  },
+  {
+   "title": "Ex-lawyer S. K. Kumar facing charges over allegations of cheating and criminal breach of trust",
+   "link": "https://www.straitstimes.com/singapore/courts-crime/ex-lawyer-s-k-kumar-facing-charges-over-allegations-of-cheating-and-criminal-breach-of-trust",
+   "summary": "The 66-year-old, who was struck off the rolls in 2017, faces 13 charges in total.",
+   "date": "2026-12-16T15:28:47+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "ac15e5b13d15357f"
+  },
+  {
+   "title": "China enters 2027 with upper hand as US trade tensions rumble on",
+   "link": "https://www.channelnewsasia.com/east-asia/china-us-geopolitics-wrap-2027-tariffs-ai-critical-minerals-6719841",
+   "summary": "\"If this has been the 'game' of the year, then China won - everywhere,\" one analyst told Reuters.",
+   "date": "2026-12-16T14:59:39+08:00",
+   "source": "CNA Asia",
+   "source_id": "cna-asia",
+   "cat": "general",
+   "topic": "Southeast Asia",
+   "key": "3ed441c4e3552bc2"
+  },
+  {
+   "title": "No more \u2018don\u2019t cross your legs\u2019: Rottinger hip surgery method gets patients moving sooner",
+   "link": "https://www.straitstimes.com/singapore/health/no-more-dont-cross-your-legs-rottinger-hip-surgery-method-gets-patients-moving-sooner",
+   "summary": "A muscle-sparing hip surgery technique eases recovery, allowing patients to walk sooner and move more freely.",
+   "date": "2026-12-16T14:40:00+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "5a76717dc8ee9333"
+  },
+  {
+   "title": "Iris Koh loses defamation suit against vaccine injury Telegram group founder",
+   "link": "https://www.channelnewsasia.com/singapore/iris-koh-defamation-vaccine-injury-telegram-beatrice-choong-6719421",
+   "summary": "Koh, founder of anti-vaccine group Healing the Divide, argued that a message in the chat group portrayed her as a criminal under government surveillance, but the judge rejected her interpretation.",
+   "date": "2026-12-16T14:34:00+08:00",
+   "source": "CNA Singapore",
+   "source_id": "cna-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "639c97c948cf5fcf"
+  },
+  {
+   "title": "Australia's Woolworths says online shopping down until 2027 after hack",
+   "link": "https://www.channelnewsasia.com/world/australia-woolworths-online-shopping-delays-cyberattacks-6719796",
+   "summary": "Woolworths has reported a sales hit of about A$180 million, with its supermarket division bearing the brunt of the losses.",
+   "date": "2026-12-16T14:26:00+08:00",
+   "source": "CNA Business",
+   "source_id": "cna-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "ed51d385dadd34f2"
+  },
+  {
+   "title": "Father-in-law appeals against conviction in Hong Kong model Abby Choi's murder case",
+   "link": "https://www.channelnewsasia.com/asia/abby-choi-father-in-law-appeal-murder-verdict-hong-kong-6719786",
+   "summary": "Kwong Kau, who has denied murdering Choi, lodged his appeal against the verdict on Dec 14, according to a court document seen by AFP.",
+   "date": "2026-12-16T14:22:32+08:00",
+   "source": "CNA Asia",
+   "source_id": "cna-asia",
+   "cat": "general",
+   "topic": "Southeast Asia",
+   "key": "4ec6196709a2c19a"
+  },
+  {
+   "title": "CNA Explains: Which shopping bag is better for the environment?",
+   "link": "https://www.channelnewsasia.com/singapore/cna-explains-reusable-shopping-bags-environment-sustainable-6717966",
+   "summary": "Several factors determine how sustainable a shopping bag is \u2013 including the resources needed to make it, how often it is reused and how it is disposed of.",
+   "date": "2026-12-16T14:14:56+08:00",
+   "source": "CNA Singapore",
+   "source_id": "cna-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "5098f4493b26e0c0"
+  },
+  {
+   "title": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips",
+   "link": "https://www.channelnewsasia.com/business/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-chips-6719766",
+   "summary": "",
+   "date": "2026-12-16T14:08:59+08:00",
+   "source": "CNA Business",
+   "source_id": "cna-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "e8e077a4666b53cd"
+  },
+  {
+   "title": "EU's Starlink rival will offer alternative to Starshield, Eutelsat CEO says",
+   "link": "https://www.channelnewsasia.com/business/eus-starlink-rival-will-offer-alternative-starshield-eutelsat-ceo-says-6719761",
+   "summary": "",
+   "date": "2026-12-16T14:07:13+08:00",
+   "source": "CNA Business",
+   "source_id": "cna-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "9df7cdb486dcce1b"
+  },
+  {
+   "title": "M1 deal is about ending price war and building \u2018national champion\u2019, says incoming StarHub CEO",
+   "link": "https://www.straitstimes.com/business/companies-markets/m1-deal-is-about-ending-price-war-and-building-national-champion-says-incoming-starhub-ceo",
+   "summary": "Reduced costs after the merger will free up funds for tech investments and service improvements, he said.",
+   "date": "2026-12-16T14:05:00+08:00",
+   "source": "Straits Times Business",
+   "source_id": "st-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "0848502199774b3f"
+  },
+  {
+   "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+   "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+   "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
+   "date": "2026-12-16T05:55:59+00:00",
+   "source": "BBC Business",
+   "source_id": "bbc-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "eb887cb657e37891"
+  },
+  {
+   "title": "Philippine VP Duterte believes she has proved her innocence ahead of impeachment verdict, spokesperson says",
+   "link": "https://www.channelnewsasia.com/asia/sara-duterte-philippine-vice-president-impeachment-6719711",
+   "summary": "A conviction could lead to her dismissal and disqualify her from holding public office in the future, potentially ending her presidential ambitions.",
+   "date": "2026-12-16T13:50:49+08:00",
+   "source": "CNA Asia",
+   "source_id": "cna-asia",
+   "cat": "general",
+   "topic": "Southeast Asia",
+   "key": "ecdea7c05c7075e4"
+  },
+  {
+   "title": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
+   "link": "https://www.channelnewsasia.com/asia/meta-launches-muse-ai-agent-india-6719701",
+   "summary": "The AI agent, which can shop, book travel and send emails on users' behalf, is entering Meta's biggest WhatsApp market with more than 500 million users.",
+   "date": "2026-12-16T13:39:00+08:00",
+   "source": "CNA Asia",
+   "source_id": "cna-asia",
+   "cat": "general",
+   "topic": "Southeast Asia",
+   "key": "b18fc013555b44b0"
+  },
+  {
+   "title": "Personal data of about 80,000 Chan Brothers customers compromised in cybersecurity incident",
+   "link": "https://www.channelnewsasia.com/singapore/chan-brothers-80-thousand-customers-affected-data-breach-6719566",
+   "summary": "Passport details, email addresses and contact numbers may have been exposed after unauthorised access to a server operated by a third-party service provider, the Chan Brothers Group of Companies said.",
+   "date": "2026-12-16T13:25:00+08:00",
+   "source": "CNA Singapore",
+   "source_id": "cna-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "df65464e531035e5"
+  },
+  {
+   "title": "Almost half of Singapore-based business leaders reported cyber incidents in 2026: Survey",
+   "link": "https://www.channelnewsasia.com/singapore/cybersecurity-incidents-businesses-qbe-survey-6719446",
+   "summary": "The survey gathered responses from 2,500 business executives across six markets, including 250 participants in Singapore.",
+   "date": "2026-12-16T13:14:00+08:00",
+   "source": "CNA Singapore",
+   "source_id": "cna-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "0923e9c29a52c471"
+  },
+  {
+   "title": "Goldman Sachs expects Hormuz disruption to spur global energy investment",
+   "link": "https://www.channelnewsasia.com/business/goldman-sachs-expects-hormuz-disruption-spur-global-energy-investment-6719651",
+   "summary": "",
+   "date": "2026-12-16T13:13:05+08:00",
+   "source": "CNA Business",
+   "source_id": "cna-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "cc770cb945e0e02b"
+  },
+  {
+   "title": "PM Wong meets German Chancellor, UK PM at G20 summit",
+   "link": "https://www.straitstimes.com/singapore/politics/pm-wong-meets-german-chancellor-uk-pm-at-g20-summit",
+   "summary": "Singapore will cooperate more with the countries in areas such as defence and technology.",
+   "date": "2026-12-16T13:11:37+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "6a614b3348227e69"
+  },
+  {
+   "title": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
+   "link": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+   "summary": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
+   "date": "2026-12-16T04:54:22+00:00",
+   "source": "BBC World",
+   "source_id": "bbc-world",
+   "cat": "global",
+   "topic": "Global event",
+   "key": "f6d6fc2896029e53"
+  },
+  {
+   "title": "Taiwan\u2019s TSMC picks site for US$22.6 billion chipmaking plant in Texas",
+   "link": "https://www.straitstimes.com/business/taiwans-tsmc-picks-site-for-us22-6-billion-chipmaking-plant-in-texas",
+   "summary": "The state will provide grants of more than US$260 million to the Asian firm.",
+   "date": "2026-12-16T12:45:00+08:00",
+   "source": "Straits Times Business",
+   "source_id": "st-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "acb82ff6b2eebd3b"
+  },
+  {
+   "title": "Foster parents now have access to HealthHub for children's appointments; Parents Gateway to follow next year",
+   "link": "https://www.channelnewsasia.com/singapore/foster-parent-children-healthhub-parents-gateway-access-6719376",
+   "summary": "The move is aimed at making it more convenient for foster parents to access digital services needed to care for their foster children, said the Ministry of Social and Family Development.",
+   "date": "2026-12-16T12:45:00+08:00",
+   "source": "CNA Singapore",
+   "source_id": "cna-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "c09fabf2d1549fe4"
+  },
+  {
+   "title": "India coal mine blast death toll rises to 18, worst possible in two decades",
+   "link": "https://www.channelnewsasia.com/asia/india-coal-mine-blast-death-toll-rises-west-bengal-6719541",
+   "summary": "Rescuers and officials said that the chances of finding survivors are bleak, especially as toxic gas levels in several sections of the mine have exceeded permissible limits and hampered recovery efforts.",
+   "date": "2026-12-16T12:34:00+08:00",
+   "source": "CNA Asia",
+   "source_id": "cna-asia",
+   "cat": "general",
+   "topic": "Southeast Asia",
+   "key": "769b8cdb13a1cc00"
+  },
+  {
+   "title": "China, US agree to cooperate on chips in Xi-Trump talks",
+   "link": "https://www.channelnewsasia.com/east-asia/china-us-trump-xi-talks-ai-chip-cooperation-6719536",
+   "summary": "China and the US should \"remain committed to their constructive relationship of strategic stability\", President Xi Jinping was quoted by Xinhua as saying.",
+   "date": "2026-12-16T12:33:00+08:00",
+   "source": "CNA Asia",
+   "source_id": "cna-asia",
+   "cat": "general",
+   "topic": "Southeast Asia",
+   "key": "6b97e97015dd3bd1"
+  },
+  {
+   "title": "Three former NSFs handed 14-day detention order over harassment of recruits at training facility",
+   "link": "https://www.straitstimes.com/singapore/courts-crime/three-former-nsfs-handed-14-day-detention-order-over-harrassment-of-recruits-at-training-facility",
+   "summary": "The trio had a reputation for harassing other servicemen as they were trainers who were more senior.",
+   "date": "2026-12-16T12:24:39+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "533e4b0a54b59121"
+  },
+  {
+   "title": "India's Infosys tightens return-to-office mandate, raises minimum hours, memo shows",
+   "link": "https://www.channelnewsasia.com/business/indias-infosys-tightens-return-office-mandate-raises-minimum-hours-memo-shows-6719501",
+   "summary": "",
+   "date": "2026-12-16T12:16:53+08:00",
+   "source": "CNA Business",
+   "source_id": "cna-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "d29cef3f11f660b9"
+  },
+  {
+   "title": "How workers can recover unpaid salaries and CPF contributions, from employer to tribunal",
+   "link": "https://www.straitstimes.com/business/unpaid-salaries-and-cpf-arrears-what-options-are-available-for-workers-in-singapore",
+   "summary": "One tip is to act at the first sign of payment lapses, as waiting makes it harder to recover what is owed.",
+   "date": "2026-12-16T12:08:00+08:00",
+   "source": "Straits Times Business",
+   "source_id": "st-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "15ed8425e120afd6"
+  },
+  {
+   "title": "Swee Lee hit by data breach, says \u2018no indication\u2019 customers\u2019 payment details were compromised",
+   "link": "https://www.straitstimes.com/singapore/swee-lee-hit-by-data-breach-says-no-indication-customers-payment-details-were-compromised",
+   "summary": "But music retailer's customers' names, e-mail addresses and/or phone numbers were leaked.",
+   "date": "2026-12-16T12:05:37+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "05840768973ab10a"
+  },
+  {
+   "title": "Personal data of about 80,000 customers of Chan Brothers Group exposed after data breach",
+   "link": "https://www.straitstimes.com/singapore/chan-brothers-hit-by-data-breach-pdpc-probing-incident-which-potentially-exposed-customers-details",
+   "summary": "Information affected may include e-mail addresses, mobile numbers and passport details.",
+   "date": "2026-12-16T11:41:10+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "b0a6a5c220fe811a"
+  },
+  {
+   "title": "India's top court asks for Air India crash report to be submitted privately",
+   "link": "https://www.channelnewsasia.com/asia/indias-top-court-asks-air-india-crash-report-submitted-privately-6719381",
+   "summary": "Aviation safety experts have raised concerns over transparency and possible breaches of international aviation rules after India's Supreme Court requested a confidential review of the crash report.",
+   "date": "2026-12-16T11:32:43+08:00",
+   "source": "CNA Asia",
+   "source_id": "cna-asia",
+   "cat": "general",
+   "topic": "Southeast Asia",
+   "key": "ae000ff95c112d1f"
+  },
+  {
+   "title": "Asian stocks fall sharply as worries over AI trade, US rate hikes swirl",
+   "link": "https://www.straitstimes.com/business/asian-stocks-fall-sharply-as-worries-over-ai-trade-us-rate-hikes-swirl",
+   "summary": "Global stocks have been hit by bouts of sell-offs in recent months due to a doubt over AI.",
+   "date": "2026-12-16T11:30:00+08:00",
+   "source": "Straits Times Business",
+   "source_id": "st-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "67aeee3226ec7208"
+  },
+  {
+   "title": "Batam Centre ferry terminal to expand immigration facilities by June 2027",
+   "link": "https://www.channelnewsasia.com/asia/indonesia-batam-centre-international-ferry-terminal-expansion-travellers-6719176",
+   "summary": "The terminal will have more automated immigration gates and bigger arrival and departure areas, with works slated for completion by June 2027.",
+   "date": "2026-12-16T11:26:38+08:00",
+   "source": "CNA Asia",
+   "source_id": "cna-asia",
+   "cat": "general",
+   "topic": "Southeast Asia",
+   "key": "6aae2f564e97f2e5"
+  },
+  {
+   "title": "SpaceX reports small fire at Starbase test site in Texas, none injured",
+   "link": "https://www.channelnewsasia.com/business/spacex-reports-small-fire-starbase-test-site-in-texas-none-injured-6719356",
+   "summary": "",
+   "date": "2026-12-16T11:16:17+08:00",
+   "source": "CNA Business",
+   "source_id": "cna-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "2144ebec2dad314b"
+  },
+  {
+   "title": "River Wonder\u2019s Karma the red panda euthanised after health deterioration",
+   "link": "https://www.straitstimes.com/singapore/river-wonders-karma-the-red-panda-euthanised-after-health-deterioration",
+   "summary": "Karma\u2019s health had deteriorated \u201csignificantly\u201d recently, affecting his appetite and mobility.",
+   "date": "2026-12-16T11:13:16+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "5f9db33f61d12a09"
+  },
+  {
+   "title": "Three men sentenced for pinning down NSF in bunk room and using criminal force against him",
+   "link": "https://www.channelnewsasia.com/singapore/nsf-hazing-pin-down-tap-sentence-6719221",
+   "summary": "The men were each ordered to undergo a short detention order of 14 days and to perform community service.",
+   "date": "2026-12-16T11:09:00+08:00",
+   "source": "CNA Singapore",
+   "source_id": "cna-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "9abe09d910f1c86c"
+  },
+  {
+   "title": "Motorcyclist who stopped on SLE to sleep among 28 to be charged with drink driving",
+   "link": "https://www.straitstimes.com/singapore/motorcyclist-who-stopped-along-sle-to-sleep-among-28-to-be-charged-with-drink-driving",
+   "summary": "He had consumed alcohol before riding his motorcycle and then stopping on the SLE road shoulder.",
+   "date": "2026-12-16T11:04:00+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "f64a10f0b5124cca"
+  },
+  {
+   "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
+   "link": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
+   "summary": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
+   "date": "2026-12-16T03:00:46+00:00",
+   "source": "BBC Business",
+   "source_id": "bbc-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "26aa662aa5af07b1"
+  },
+  {
+   "title": "South Korea turns to AI, robots to guard border with North Korea as troop numbers shrink",
+   "link": "https://www.channelnewsasia.com/east-asia/south-korea-ai-robots-guard-border-6719201",
+   "summary": "The military wants to reduce the number of troops at frontline outposts from 22,000 to about 6,000 by 2040.",
+   "date": "2026-12-16T11:00:24+08:00",
+   "source": "CNA Asia",
+   "source_id": "cna-asia",
+   "cat": "general",
+   "topic": "Southeast Asia",
+   "key": "840bf79bbf93eb23"
+  },
+  {
+   "title": "New York Times signs expanded AI content deal with Google",
+   "link": "https://www.straitstimes.com/business/new-york-times-signs-expanded-ai-content-deal-with-google",
+   "summary": "Google said in October it had partnered more than 400 publishers.",
+   "date": "2026-12-16T11:00:00+08:00",
+   "source": "Straits Times Business",
+   "source_id": "st-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "aac69a4ee05ef343"
+  },
+  {
+   "title": "Nvidia CEO Jensen Huang acknowledged more affairs with foreigners: Reports",
+   "link": "https://www.channelnewsasia.com/world/nvidia-ceo-jensen-huang-acknowledged-more-affairs-foreigners-6719036",
+   "summary": "The latest revelations come amid scrutiny of Nvidia chief Jensen Huang's personal relationships and their potential implications for US national security.",
+   "date": "2026-12-16T10:45:00+08:00",
+   "source": "CNA Business",
+   "source_id": "cna-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "316b20cbe8ec19f6"
+  },
+  {
+   "title": "Hong Kong securities regulator urges tighter client data safeguards as breaches rise",
+   "link": "https://www.channelnewsasia.com/business/hong-kong-securities-regulator-urges-tighter-client-data-safeguards-breaches-rise-6719236",
+   "summary": "",
+   "date": "2026-12-16T10:43:17+08:00",
+   "source": "CNA Business",
+   "source_id": "cna-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "f02e6f3a2d395599"
+  },
+  {
+   "title": "Music retailer Swee Lee hit by data breach at service provider",
+   "link": "https://www.channelnewsasia.com/singapore/swee-lee-singapore-music-data-breach-6719066",
+   "summary": "There is no indication so far that customers' financial information or account passwords were compromised, Swee Lee said.",
+   "date": "2026-12-16T10:31:00+08:00",
+   "source": "CNA Singapore",
+   "source_id": "cna-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "46f015cb75abae9c"
+  },
+  {
+   "title": "Hong Kong\u2019s luxury retail revival faces test from regional rivals, changing consumer habits",
+   "link": "https://www.channelnewsasia.com/east-asia/hong-kong-luxury-brands-retail-market-momentum-challenges-6719061",
+   "summary": "Competition from regional shopping destinations and subdued mainland Chinese demand are threatening to slow the city\u2019s luxury retail market recovery.",
+   "date": "2026-12-16T10:17:00+08:00",
+   "source": "CNA Asia",
+   "source_id": "cna-asia",
+   "cat": "general",
+   "topic": "Southeast Asia",
+   "key": "4ff9456e5028f5f5"
+  },
+  {
+   "title": "Thailand bids grand farewell to late queen mother Sirikit",
+   "link": "https://www.channelnewsasia.com/asia/thailand-grand-farewell-late-queen-mother-sirikit-6719156",
+   "summary": "Thousands of mourners dressed in black lined the streets of Bangkok for the elaborate royal cremation ceremony, steeped in centuries-old traditions.",
+   "date": "2026-12-16T10:11:00+08:00",
+   "source": "CNA Asia",
+   "source_id": "cna-asia",
+   "cat": "general",
+   "topic": "Southeast Asia",
+   "key": "fb5c54a2ae8c76ca"
+  },
+  {
+   "title": "Why it is easier to dump surplus food than donate it in Singapore",
+   "link": "https://www.straitstimes.com/singapore/why-it-is-easier-to-dump-surplus-food-than-donate-it-in-singapore",
+   "summary": "Changing our mindset on expiring food can help tackle Singapore\u2019s food waste problem.",
+   "date": "2026-12-16T10:00:00+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "0b8c415e60232f28"
+  },
+  {
+   "title": "G20 exposes rifts between Trump and allies on Russia",
+   "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+   "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+   "date": "2026-12-16T01:44:27+00:00",
+   "source": "BBC World",
+   "source_id": "bbc-world",
+   "cat": "global",
+   "topic": "Global event",
+   "key": "18242001953d5662"
+  },
+  {
+   "title": "China's economy limps towards year-end as trade risks mount",
+   "link": "https://www.channelnewsasia.com/east-asia/chinas-economy-factory-output-exports-trade-risks-6716491",
+   "summary": "Weak consumer spending, a prolonged property slump and falling investment are leaving China increasingly dependent on exports at a time of mounting global trade tensions.",
+   "date": "2026-12-16T09:16:44+08:00",
+   "source": "CNA Asia",
+   "source_id": "cna-asia",
+   "cat": "general",
+   "topic": "Southeast Asia",
+   "key": "374c086ee6633872"
+  },
+  {
+   "title": "CNA Now: More data breaches reported in Singapore amid wave of cyber incidents, and other news as it happens",
+   "link": "https://www.channelnewsasia.com/singapore/cna-now-dec-16-live-blog-chan-brothers-data-breach-6717341",
+   "summary": "Stay on top of the day's biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world.",
+   "date": "2026-12-16T09:04:00+08:00",
+   "source": "CNA Singapore",
+   "source_id": "cna-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "f1006852623633ae"
+  },
+  {
+   "title": "Australia's Universal Store reports cyber breach involving customer, employee data",
+   "link": "https://www.channelnewsasia.com/business/australias-universal-store-reports-cyber-breach-involving-customer-employee-data-6719031",
+   "summary": "",
+   "date": "2026-12-16T08:53:50+08:00",
+   "source": "CNA Business",
+   "source_id": "cna-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "23540fa685f3a89a"
+  },
+  {
+   "title": "Bankers who rode Asia data centre boom brace themselves for sharp slowdown",
+   "link": "https://www.straitstimes.com/business/bankers-who-rode-asia-data-centre-boom-brace-for-sharp-slowdown",
+   "summary": "Banks expect slower loan growth in 2027, fewer data centre deals, and tougher lending terms.",
+   "date": "2026-12-16T08:52:00+08:00",
+   "source": "Straits Times Business",
+   "source_id": "st-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "bdf9b649b6499f76"
+  },
+  {
+   "title": "Japan Dec manufacturing activity hits four-month high, PMI shows",
+   "link": "https://www.channelnewsasia.com/business/japan-dec-manufacturing-activity-hits-four-month-high-pmi-shows-6719001",
+   "summary": "",
+   "date": "2026-12-16T08:32:34+08:00",
+   "source": "CNA Business",
+   "source_id": "cna-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "326dea10ca256cab"
+  },
+  {
+   "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
+   "link": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
+   "summary": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
+   "date": "2026-12-16T00:25:42+00:00",
+   "source": "BBC World",
+   "source_id": "bbc-world",
+   "cat": "global",
+   "topic": "Global event",
+   "key": "d947f011812207a6"
+  },
+  {
+   "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+   "link": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
+   "summary": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
+   "date": "2026-12-16T00:23:55+00:00",
+   "source": "BBC World",
+   "source_id": "bbc-world",
+   "cat": "global",
+   "topic": "Global event",
+   "key": "1e86fa7cd6341dc3"
+  },
+  {
+   "title": "Lynx Software hires Goldman to explore sale, sources say",
+   "link": "https://www.channelnewsasia.com/business/lynx-software-hires-goldman-explore-sale-sources-say-6718981",
+   "summary": "",
+   "date": "2026-12-16T08:18:25+08:00",
+   "source": "CNA Business",
+   "source_id": "cna-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "6b0dc699e80b493a"
+  },
+  {
+   "title": "Japan exports rise 11.5% year/year in November",
+   "link": "https://www.channelnewsasia.com/business/japan-exports-rise-115-yearyear-in-november-6718951",
+   "summary": "",
+   "date": "2026-12-16T08:01:01+08:00",
+   "source": "CNA Business",
+   "source_id": "cna-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "bf21dec7f42662e9"
+  },
+  {
+   "title": "Assessing impact of supervision in aerobic exercise training on fitness and clinical outcomes: supervision, intensity, and standardised fitness effects. Comment on Br J Anaesth 2026; 137: 976\u201396",
+   "link": "https://www.bjanaesthesia.org/article/S0007-0912(26)00911-6/fulltext?rss=yes",
+   "summary": "Liu and colleagues1 examined an important source of heterogeneity in exercise prehabilitation, that is, supervision. Their meta-analysis found fewer postoperative complications with aerobic exercise overall and concluded that the benefit favoured supervised high-intensity programmes, with supervision potentially necessary to achieve therapeutic exercise intensity. The data warrant a narrower interpretation.",
+   "date": "2026-12-16T00:00:00+00:00",
+   "source": "British Journal of Anaesthesia",
+   "source_id": "bja",
+   "cat": "medical",
+   "topic": "Anaesthesia",
+   "key": "914b2edbcd706ff7"
+  },
+  {
+   "title": "Postoperative hypotension in patients recovering from noncardiac surgery: estimating episode duration from hourly measurements. Comment on Br J Anaesth 2026; 137: 66\u201373",
+   "link": "https://www.bjanaesthesia.org/article/S0007-0912(26)00832-9/fulltext?rss=yes",
+   "summary": "We read with interest the prospective, blinded observational study by Flick and colleagues,1 which provides valuable information on postoperative blood pressure patterns in 1002 patients recovering from noncardiac surgery. The finding that low MAP measurements remained common beyond the immediate postoperative period highlights an important monitoring gap. However, the interpretation of the reported duration and cumulative exposure to hypotension depends on an assumption that warrants further clarification.",
+   "date": "2026-12-16T00:00:00+00:00",
+   "source": "British Journal of Anaesthesia",
+   "source_id": "bja",
+   "cat": "medical",
+   "topic": "Anaesthesia",
+   "key": "f5d21dd7871801d7"
+  },
+  {
+   "title": "Radiant World executive admits fabricating e-mails from Glencore",
+   "link": "https://www.straitstimes.com/business/radiant-world-executive-admits-fabricating-e-mails-from-glencore",
+   "summary": "The statement and other recent filings represent the most substantive account offered so far of what transpired.",
+   "date": "2026-12-16T07:55:00+08:00",
+   "source": "Straits Times Business",
+   "source_id": "st-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "6348d3954c9c7208"
+  },
+  {
+   "title": "FDA approves unproven blood test for multiple cancers; experts wary",
+   "link": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+   "summary": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
+   "date": "2026-12-15T23:33:33+00:00",
+   "source": "Ars Technica",
+   "source_id": "ars",
+   "cat": "general",
+   "topic": "Tech/AI",
+   "key": "33bebbd34f655521"
+  },
+  {
+   "title": "Nvidia\u2019s stock swings wildly as Jensen Huang scrutiny lingers over firm",
+   "link": "https://www.straitstimes.com/business/companies-markets/nvidias-stock-swings-wildly-as-jensen-huang-scrutiny-lingers-over-firm",
+   "summary": "The leading AI chipmaker continues to be rocked by revelations about its CEO\u2019s extramarital affairs.",
+   "date": "2026-12-16T07:25:00+08:00",
+   "source": "Straits Times Business",
+   "source_id": "st-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "c8ee8b0add13b506"
+  },
+  {
+   "title": "At 10, she co-founded a free violin programme for low-income kids \u2013 a decade later, she\u2019s still teaching",
+   "link": "https://www.channelnewsasia.com/lifestyle/women/heema-izzati-zainudin-heartstrings-free-violin-lessons-children-6601741",
+   "summary": "What began with four students has grown into a programme that has supported more than 40 young musicians, including children with special needs. For singer-songwriter Heema Izzati Zainudin, music is about giving others opportunities they might otherwise miss out on.",
+   "date": "2026-12-16T07:22:28+08:00",
+   "source": "CNA Singapore",
+   "source_id": "cna-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "d3794e9b1a096f20"
+  },
+  {
+   "title": "Besides guardrails for AI, countries should be concerned about using it to improve lives: PM Wong",
+   "link": "https://www.straitstimes.com/singapore/politics/besides-guardrails-for-ai-countries-should-be-concerned-about-using-it-to-improve-lives-pm-wong",
+   "summary": "S'pore is concerned that it is not moving fast enough to use AI to create value, he said at the G20 summit.",
+   "date": "2026-12-16T07:08:18+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "7cd8bc58f2cd7f71"
+  },
+  {
+   "title": "\u2018Not moving fast enough\u2019: PM Wong flags concern at speed in creating value from AI",
+   "link": "https://www.channelnewsasia.com/singapore/pm-lawrence-wong-ai-g20-summit-6718801",
+   "summary": "Prime Minister Lawrence Wong was speaking at a plenary session on energy abundance and innovation on the second day of the G20 summit in Miami, Florida.",
+   "date": "2026-12-16T06:53:00+08:00",
+   "source": "CNA Singapore",
+   "source_id": "cna-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "64a8763a37ae60e1"
+  },
+  {
+   "title": "Bold moves help Castlery stay profitable amid US trade tariffs",
+   "link": "https://www.straitstimes.com/business/companies-markets/how-spore-furniture-brand-castlery-navigates-tariffs-to-expand-in-us-its-largest-market",
+   "summary": "The Singapore furniture brand taps dual supply chains as it expands overseas, including in America.",
+   "date": "2026-12-16T06:00:00+08:00",
+   "source": "Straits Times Business",
+   "source_id": "st-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "029fa7cf89499339"
+  },
+  {
+   "title": "\u2018Exceptional temperatures\u2019 as Singapore sees warmest start to December on record",
+   "link": "https://www.channelnewsasia.com/singapore/warmest-december-record-temperature-heat-weather-6717991",
+   "summary": "Daily maximum temperatures exceeded 35\u00b0C on 10 of the first 14 days of the month, peaking at 35.8\u00b0C on Dec 11.",
+   "date": "2026-12-16T06:00:00+08:00",
+   "source": "CNA Singapore",
+   "source_id": "cna-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "65d72cd6d86642ef"
+  },
+  {
+   "title": "Commentary: There\u2019s more at stake than prices in the proposed StarHub-M1 deal",
+   "link": "https://www.channelnewsasia.com/commentary/starhub-m1-merger-prices-plans-5g-coverage-security-6717291",
+   "summary": "Capabilities to address challenges such as scams, and the quality of products and services from the telcos should also be considered when assessing the proposed merger, says strategic consultancy managing director Nicholas Fang.",
+   "date": "2026-12-16T06:00:00+08:00",
+   "source": "CNA Singapore",
+   "source_id": "cna-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "c7e1b0bc00a364c3"
+  },
+  {
+   "title": "Their husbands gambled online. These Indonesian women lost their savings, homes and marriages",
+   "link": "https://www.channelnewsasia.com/asia/indonesian-wives-husbands-online-gambling-divorce-6651581",
+   "summary": "From financial hardship and domestic violence to divorce, some Indonesian women are fighting to reclaim their lives from the devastating impact of their husbands' online gambling.",
+   "date": "2026-12-16T06:00:00+08:00",
+   "source": "CNA Asia",
+   "source_id": "cna-asia",
+   "cat": "general",
+   "topic": "Southeast Asia",
+   "key": "bdb2f94d2237498b"
+  },
+  {
+   "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+   "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+   "date": "2026-12-15T21:32:38+00:00",
+   "source": "BBC World",
+   "source_id": "bbc-world",
+   "cat": "global",
+   "topic": "Global event",
+   "key": "b3385468a2e1d701"
+  },
+  {
+   "title": "Oracle jumps but US stocks close down as energy shares weigh",
+   "link": "https://www.straitstimes.com/business/companies-markets/oracle-jumps-but-us-stocks-close-down-as-energy-shares-weigh",
+   "summary": "The Dow Jones Industrial Average fell 780.52 points, or 1.61%, to 47,719.03.",
+   "date": "2026-12-16T05:21:56+08:00",
+   "source": "Straits Times Business",
+   "source_id": "st-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "5ae43b26f3772c87"
+  },
+  {
+   "title": "This is how ADHD feels",
+   "link": "https://www.straitstimes.com/singapore/health/this-is-how-adhd-feels",
+   "summary": "Simply reading about ADHD has its limits. So, you\u2019re going to experience it in this simulator.",
+   "date": "2026-12-16T05:00:00+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "a3ee144582917e3d"
+  },
+  {
+   "title": "Credit union closes as members' savings returned",
+   "link": "https://www.bbc.co.uk/news/articles/c6d913j8y0vdo?at_medium=RSS&at_campaign=rss",
+   "summary": "Nearly 400 members will have money returned after Medway Credit Union stopped trading.",
+   "date": "2026-12-15T20:12:06+00:00",
+   "source": "BBC Business",
+   "source_id": "bbc-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "7fd710b7028bc574"
+  },
+  {
+   "title": "Driving trains and fixing faults: Meet the MRT network\u2019s \u2018first responders\u2019",
+   "link": "https://www.straitstimes.com/singapore/transport/driving-trains-and-fixing-faults-meet-the-mrt-networks-first-responders",
+   "summary": "Beyond assisting commuters, SMRT station staff are also responsible for investigating and resolving operational faults \u2013 sometimes operating driverless trains.",
+   "date": "2026-12-16T04:00:00+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "77912a2d9a4d6cc2"
+  },
+  {
+   "title": "What happens behind the scenes before a new MRT interchange station opens?",
+   "link": "https://www.straitstimes.com/singapore/transport/what-happens-behind-the-scenes-before-a-new-mrt-interchange-station-opens",
+   "summary": "At the upcoming Sungei Bedok station, staff spent 10 weeks practising for emergency scenarios from lift faults and disruptions to station blackouts and fires.",
+   "date": "2026-12-16T04:00:00+08:00",
+   "source": "Straits Times Singapore",
+   "source_id": "st-sg",
+   "cat": "general",
+   "topic": "Singapore",
+   "key": "023a64613b191f20"
+  },
+  {
+   "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
+   "link": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
+   "summary": "Cases of the parasitic flies have tripled since the start of November.",
+   "date": "2026-12-15T19:44:38+00:00",
+   "source": "Ars Technica",
+   "source_id": "ars",
+   "cat": "general",
+   "topic": "Tech/AI",
+   "key": "cbe4493917b1a3c9"
+  },
+  {
+   "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+   "link": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
+   "summary": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
+   "date": "2026-12-15T19:32:53+00:00",
+   "source": "BBC World",
+   "source_id": "bbc-world",
+   "cat": "global",
+   "topic": "Global event",
+   "key": "8f398f48518fe2f2"
+  },
+  {
+   "title": "Wikipedia\u2019s AI woes: Hardware demand triples costs, while scraping strains servers",
+   "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+   "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
+   "date": "2026-12-15T18:49:20+00:00",
+   "source": "Ars Technica",
+   "source_id": "ars",
+   "cat": "general",
+   "topic": "Tech/AI",
+   "key": "901a18ca3a600a7f"
+  },
+  {
+   "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+   "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+   "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+   "date": "2026-12-15T18:22:58+00:00",
+   "source": "BBC World",
+   "source_id": "bbc-world",
+   "cat": "global",
+   "topic": "Global event",
+   "key": "6b3f8160f404266e"
+  },
+  {
+   "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+   "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+   "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+   "date": "2026-12-15T18:02:43+00:00",
+   "source": "BBC World",
+   "source_id": "bbc-world",
+   "cat": "global",
+   "topic": "Global event",
+   "key": "5071823acf5ef54b"
+  },
+  {
+   "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+   "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+   "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+   "date": "2026-12-15T18:00:31+00:00",
+   "source": "Ars Technica",
+   "source_id": "ars",
+   "cat": "general",
+   "topic": "Tech/AI",
+   "key": "a7813bcbc1153898"
+  },
+  {
+   "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+   "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+   "summary": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
+   "date": "2026-12-15T17:42:03+00:00",
+   "source": "BBC World",
+   "source_id": "bbc-world",
+   "cat": "global",
+   "topic": "Global event",
+   "key": "374ad1c338cf1fb3"
+  },
+  {
+   "title": "24 states challenge Trump admin's \"unlawful power grab\" over sports gambling",
+   "link": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/",
+   "summary": "AG: Prediction market regulator \"cannot rewrite law to take control of sports betting.\"",
+   "date": "2026-12-15T17:39:31+00:00",
+   "source": "Ars Technica",
+   "source_id": "ars",
+   "cat": "general",
+   "topic": "Tech/AI",
+   "key": "4eafc3202637e1e1"
+  },
+  {
+   "title": "UN decries Haiti raids that killed nearly 300 people",
+   "link": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
+   "summary": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
+   "date": "2026-12-15T17:32:27+00:00",
+   "source": "BBC World",
+   "source_id": "bbc-world",
+   "cat": "global",
+   "topic": "Global event",
+   "key": "9d24481e0852133f"
+  },
+  {
+   "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
+   "link": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
+   "summary": "Neanderthal hunters wanted reindeer not just for meat, but for warm hides.",
+   "date": "2026-12-15T17:03:32+00:00",
+   "source": "Ars Technica",
+   "source_id": "ars",
+   "cat": "general",
+   "topic": "Tech/AI",
+   "key": "78ea7fe20efa327f"
+  },
+  {
+   "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+   "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+   "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
+   "date": "2026-12-15T17:02:38+00:00",
+   "source": "BBC World",
+   "source_id": "bbc-world",
+   "cat": "global",
+   "topic": "Global event",
+   "key": "e0e525b01b7915fe"
+  },
+  {
+   "title": "Belgium confirms raids on houses linked to DR Congo president",
+   "link": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
+   "summary": "Nine relatives of F\u00e9lix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
+   "date": "2026-12-15T16:49:17+00:00",
+   "source": "BBC World",
+   "source_id": "bbc-world",
+   "cat": "global",
+   "topic": "Global event",
+   "key": "29a24bb76c79f96e"
+  },
+  {
+   "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
+   "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+   "summary": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
+   "date": "2026-12-15T16:49:01+00:00",
+   "source": "BBC World",
+   "source_id": "bbc-world",
+   "cat": "global",
+   "topic": "Global event",
+   "key": "f47096f70d5453e2"
+  },
+  {
+   "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+   "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+   "summary": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around \u00a3829 per mis-sold agreement.",
+   "date": "2026-12-15T16:46:39+00:00",
+   "source": "BBC Business",
+   "source_id": "bbc-biz",
+   "cat": "general",
+   "topic": "Markets",
+   "key": "3e51323a050ab6b4"
+  },
+  {
+   "title": "CORRECTION: Chilling effects of ice lolly consumption after anaesthesia (Icesthesia): cluster randomised, single blind trial.",
+   "link": "http://www.bmj.com/content/395/bmj-2026-101752.short?rss=1",
+   "summary": "In this research article (BMJ 2026;395;e101491, doi:10.1136/bmj-2026-101491, published 14 December 2026), the treatment effect labels in figure 2 were in the incorrect order. These now align with the correct data points and have been updated in the online and print version.",
+   "date": "2026-12-15T08:16:05-08:00",
+   "source": "BMJ",
+   "source_id": "bmj",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "9eaf032c2ded83dd"
+  },
   {
    "title": "Families rethink festive spend as budgets tighten",
    "link": "https://www.bbc.co.uk/news/articles/cqkgr59pvznjo?at_medium=RSS&at_campaign=rss",
@@ -23,17 +1211,6 @@
    "cat": "general",
    "topic": "Tech/AI",
    "key": "0563364490afde37"
-  },
-  {
-   "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-   "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-   "date": "2026-12-15T15:28:02+00:00",
-   "source": "BBC World",
-   "source_id": "bbc-world",
-   "cat": "global",
-   "topic": "Global event",
-   "key": "b3385468a2e1d701"
   },
   {
    "title": "Mis-sold car finance scheme scrapped - what happens now?",
@@ -73,33 +1250,11 @@
    "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
    "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
    "date": "2026-12-15T15:06:25+00:00",
-   "source": "BBC World",
-   "source_id": "bbc-world",
-   "cat": "global",
-   "topic": "Global event",
-   "key": "006d745e26250824"
-  },
-  {
-   "title": "Formula milk: UK ministers must tackle high prices to help struggling families, say campaigners",
-   "link": "http://www.bmj.com/content/395/bmj-2026-101753.short?rss=1",
-   "summary": "Ministers in the UK should \u201cexpedite progress\u201d on implementing recommendations from the consumer protection watchdog for tackling the high price of infant formula, campaigners have argued.It is now 22 months since the Competition and Markets Authority (CMA) published 11 recommendations1 to restrict marketing of infant formula products, and it is a year since the government responded by accepting six of these \u201cin principle.\u201dLast week a BMJ investigation2 found that the government had repeatedly met formula milk manufacturers in the months before it dismissed almost half of the CMA\u2019s recommendat",
-   "date": "2026-12-15T07:01:19-08:00",
-   "source": "BMJ",
-   "source_id": "bmj",
-   "cat": "medical",
-   "topic": "General medicine",
-   "key": "48b769721a25ffc1"
-  },
-  {
-   "title": "Swiss-based Terra Quantum pushes $3.5 billion listing into 2027",
-   "link": "https://www.channelnewsasia.com/business/swiss-based-terra-quantum-pushes-35-billion-listing-2027-6718111",
-   "summary": "",
-   "date": "2026-12-15T22:56:53+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
+   "source": "BBC Business",
+   "source_id": "bbc-biz",
    "cat": "general",
    "topic": "Markets",
-   "key": "3f09678edf280536"
+   "key": "006d745e26250824"
   },
   {
    "title": "The satellite launch market is broken\u2014how might we fix it?",
@@ -111,6 +1266,17 @@
    "cat": "general",
    "topic": "Tech/AI",
    "key": "d09b3346da399b07"
+  },
+  {
+   "title": "Israel and EU's top diplomats promise to repair strained relations",
+   "link": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+   "summary": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
+   "date": "2026-12-15T14:46:47+00:00",
+   "source": "BBC World",
+   "source_id": "bbc-world",
+   "cat": "global",
+   "topic": "Global event",
+   "key": "61d3b91c29c14bc5"
   },
   {
    "title": "A majestic Aslan is front and center in new Magician's Nephew trailer",
@@ -168,59 +1334,15 @@
    "key": "d92e64472f87d29b"
   },
   {
-   "title": "New York Times signs expanded AI content deal with Google",
-   "link": "https://www.channelnewsasia.com/business/new-york-times-signs-expanded-ai-content-deal-google-6718016",
-   "summary": "",
-   "date": "2026-12-15T22:13:35+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "8be94a0a03bffbc8"
-  },
-  {
    "title": "Tesla's self-driving system approved for whole of EU",
    "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
    "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
    "date": "2026-12-15T14:06:38+00:00",
-   "source": "BBC World",
-   "source_id": "bbc-world",
-   "cat": "global",
-   "topic": "Global event",
-   "key": "0c1d0392e02ff0e1"
-  },
-  {
-   "title": "Oracle jumps as cloud growth, funding ease AI worries",
-   "link": "https://www.channelnewsasia.com/business/oracle-jumps-cloud-growth-funding-ease-ai-worries-6718011",
-   "summary": "",
-   "date": "2026-12-15T22:05:55+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "8a933dc85510efd8"
-  },
-  {
-   "title": "Doctor substitution and ACPs: \u201cSignificant\u201d patient safety risks highlighted in new BMA dossier",
-   "link": "http://www.bmj.com/content/395/bmj-2026-101750.short?rss=1",
-   "summary": "Doctor substitution is endangering patients and will have \u201ccatastrophic\u201d long term effects without urgent action, the BMA warns.Advanced clinical practitioners (ACPs), healthcare professionals working at an \u201cadvanced practice\u201d level but who originally trained as nurses, paramedics, pharmacists, or midwives, are routinely replacing doctors in NHS workplaces, the union warned.This \u201cdamaging imbalance\u201d is denying the consultants and GPs of the future the breadth of clinical experience they need during training, which will ultimately weaken patient care, it said.The warning was issued as the BMA p",
-   "date": "2026-12-15T06:01:22-08:00",
-   "source": "BMJ",
-   "source_id": "bmj",
-   "cat": "medical",
-   "topic": "General medicine",
-   "key": "d94221608d9cd129"
-  },
-  {
-   "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-   "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
-   "summary": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around \u00a3829 per mis-sold agreement.",
-   "date": "2026-12-15T13:58:14+00:00",
    "source": "BBC Business",
    "source_id": "bbc-biz",
    "cat": "general",
    "topic": "Markets",
-   "key": "3e51323a050ab6b4"
+   "key": "0c1d0392e02ff0e1"
   },
   {
    "title": "Singapore and Netherlands to enhance partnership in areas such as security, trade",
@@ -289,17 +1411,6 @@
    "key": "2f23f308419811bd"
   },
   {
-   "title": "UK's Sainsbury's says customer data exposed in cyberattack",
-   "link": "https://www.channelnewsasia.com/business/uks-sainsburys-says-customer-data-exposed-in-cyberattack-6717856",
-   "summary": "",
-   "date": "2026-12-15T21:03:47+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "ecd2341cb0e0bdb5"
-  },
-  {
    "title": "Foster parents get HealthHub access for children\u2019s appointments; Parents Gateway to follow in Q1 2027",
    "link": "https://www.straitstimes.com/singapore/community/foster-parents-get-healthhub-access-for-childrens-appointments-parents-gateway-to-follow-in-q1-2027",
    "summary": "Since Oct 7, foster parents have been able to book and manage appointments through the app.",
@@ -344,39 +1455,6 @@
    "key": "dea05113d4dcaf2c"
   },
   {
-   "title": "Ecuador's Jambato toad returned from the dead, now a highway threatens its second extinction",
-   "link": "https://www.channelnewsasia.com/business/ecuadors-jambato-toad-returned-dead-now-highway-threatens-its-second-extinction-6717771",
-   "summary": "",
-   "date": "2026-12-15T20:21:55+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "fcbdedc685ff7d5b"
-  },
-  {
-   "title": "Iceye-Avio deal with stronger Leonardo role will boost Europe's space autonomy, Italy says",
-   "link": "https://www.channelnewsasia.com/business/iceye-avio-deal-stronger-leonardo-role-will-boost-europes-space-autonomy-italy-says-6717756",
-   "summary": "",
-   "date": "2026-12-15T20:15:18+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "cdb9e078a8dcbfec"
-  },
-  {
-   "title": "Neighbourhood health reforms won\u2019t succeed without transformation funding",
-   "link": "http://www.bmj.com/content/395/bmj-2026-101747.short?rss=1",
-   "summary": "The government recently announced the rollout of new neighbourhood support teams, intended to provide more personalised care and help keep 1.8 million people out of hospital.1 This is another sign of it\u2019s commitment to shifting care closer to home, but the ambition is not new. Successive governments have spent decades trying to move care from hospitals to community settings.Yet despite broad agreement on the direction of travel, the shift itself has remained stubbornly elusive. Even with repeated commitments to move care closer to the community, frontline spending on hospitals has continued to",
-   "date": "2026-12-15T04:06:31-08:00",
-   "source": "BMJ",
-   "source_id": "bmj",
-   "cat": "medical",
-   "topic": "General medicine",
-   "key": "8a649684e538d954"
-  },
-  {
    "title": "Manila says talks set with Moscow over Filipino war recruits",
    "link": "https://www.channelnewsasia.com/asia/manila-talks-moscow-filipino-war-recruits-6717691",
    "summary": "Hundreds of Southeast Asians have been confirmed to be serving in the Russian army with little understanding of what their duties would entail.",
@@ -388,17 +1466,6 @@
    "key": "0bdf7f398a1c4aeb"
   },
   {
-   "title": "Insurance giant MetLife reveals data breach as cyber hacks surge",
-   "link": "https://www.channelnewsasia.com/business/insurance-giant-metlife-reveals-data-breach-cyber-hacks-surge-6717701",
-   "summary": "",
-   "date": "2026-12-15T19:58:44+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "6c6249c7ae308e77"
-  },
-  {
    "title": "SIA Group passenger traffic rises 0.5% in November but cargo loads decline",
    "link": "https://www.straitstimes.com/business/sia-passenger-traffic-rises-0-5-in-november-but-cargo-loads-decline",
    "summary": "SIA said stronger traffic in East Asia, Europe and the South West Pacific was offset by higher capacity.",
@@ -408,28 +1475,6 @@
    "cat": "general",
    "topic": "Markets",
    "key": "a68db811e46e2811"
-  },
-  {
-   "title": "France urges swift EU approval of Bromo satellite project",
-   "link": "https://www.channelnewsasia.com/business/france-urges-swift-eu-approval-bromo-satellite-project-6717671",
-   "summary": "",
-   "date": "2026-12-15T19:42:27+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "e007b54e2965ff1d"
-  },
-  {
-   "title": "Global health as the UK\u2019s proof of concept for G20 cooperation",
-   "link": "http://www.bmj.com/content/395/bmj-2026-101729.short?rss=1",
-   "summary": "On 15 December 2026 the UK took over the G20 presidency from the US. During 2027 it will host the world\u2019s largest economies at a moment when fiscal space and faith in multilateralism are both in short supply. Health will compete with economic growth, trade, tax, debt, energy, and AI, all against the pull of geopolitical crises.For a new UK government, the presidency is a rare chance to show the major economies something tangible. Reform of the international economic architecture is rightly the organising ambition, but this advances through showing that coordinated action works, and health is u",
-   "date": "2026-12-15T03:36:19-08:00",
-   "source": "BMJ",
-   "source_id": "bmj",
-   "cat": "medical",
-   "topic": "General medicine",
-   "key": "bbdb5307fdb43df9"
   },
   {
    "title": "Instarem, Amaze card users frustrated by lack of updates as suspension enters second week",
@@ -465,17 +1510,6 @@
    "key": "47f4c6aa21b580cd"
   },
   {
-   "title": "Interpreting industry responses to public health policy: the scream test",
-   "link": "http://www.bmj.com/content/395/bmj-2026-101640.short?rss=1",
-   "summary": "In tobacco control, a simple rule has circulated for decades: if the industry screams about a proposed measure, it may threaten something commercially important. A muted reaction invites a different question: does the proposal leave the business model untouched?This rule, known among advocates as the \u201cscream test,\u201d emerged from practice rather than theory. Its precise origins remain unclear, but its use in Australian tobacco control was documented as early as 2014.1 Companies did not oppose every policy intervention with equal force. They fought hardest against measures that threatened the com",
-   "date": "2026-12-15T03:26:18-08:00",
-   "source": "BMJ",
-   "source_id": "bmj",
-   "cat": "medical",
-   "topic": "General medicine",
-   "key": "1e6123a24a4eedd2"
-  },
-  {
    "title": "Venezuela pardons more than 1,000 people detained over political protests",
    "link": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
    "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
@@ -509,17 +1543,6 @@
    "key": "3dd5851abd482402"
   },
   {
-   "title": "Australia says Big Tech failing to tackle AI-generated child sexual abuse material",
-   "link": "https://www.channelnewsasia.com/business/australia-says-big-tech-failing-tackle-ai-generated-child-sexual-abuse-material-6717586",
-   "summary": "",
-   "date": "2026-12-15T19:08:52+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "3c556f625fe225ea"
-  },
-  {
    "title": "US star Dionne Warwick, 86, announces retirement from performing",
    "link": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
    "summary": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\".",
@@ -529,17 +1552,6 @@
    "cat": "global",
    "topic": "Global event",
    "key": "bf0395659af2c576"
-  },
-  {
-   "title": "Busking comes to the heartlands this festive season under new NAC pilot",
-   "link": "https://www.channelnewsasia.com/singapore/busking-heartlands-festive-season-nac-pilot-6717396",
-   "summary": "The initiative offers more than 70 performance slots across six locations, giving buskers opportunities to reach audiences beyond Orchard Road.",
-   "date": "2026-12-15T19:08:07+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "704a017375b4fca3"
   },
   {
    "title": "Oklahoma town reels after police force quits following violent traffic stop",
@@ -553,28 +1565,6 @@
    "key": "b7180a615aba456d"
   },
   {
-   "title": "Former SATS vice-president among 5 men charged in corruption case over frozen food sales worth millions",
-   "link": "https://www.channelnewsasia.com/singapore/sats-vice-president-corruption-frozen-food-sales-millions-6717346",
-   "summary": "Ang Chin Loong allegedly cheated SATS' subsidiary Country Foods into selling at least S$11 million worth of frozen food to a company in which he had a financial interest.",
-   "date": "2026-12-15T18:59:00+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "8fa41a1a661c8807"
-  },
-  {
-   "title": "Spain's Redsys says November cyberattack may have affected 500,000 bank cards",
-   "link": "https://www.channelnewsasia.com/business/spains-redsys-says-november-cyberattack-may-have-affected-500000-bank-cards-6717556",
-   "summary": "",
-   "date": "2026-12-15T18:55:48+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "60ecb9b7ae840bf3"
-  },
-  {
    "title": "SGX\u2019s Next 50 mid-cap index hits 12-month low; six stocks reshuffled",
    "link": "https://www.straitstimes.com/business/companies-markets/sgxs-next-50-mid-cap-index-hits-12-month-low-six-stocks-reshuffled",
    "summary": "Geo Energy Resources, Bumitama Agri and Hutchison Port Holdings Trust will join the two indexes.",
@@ -586,59 +1576,15 @@
    "key": "8b8cb13fc7351247"
   },
   {
-   "title": "Tesla's assisted driving system wins EU-wide approval",
-   "link": "https://www.channelnewsasia.com/business/teslas-assisted-driving-system-wins-eu-wide-approval-6717521",
-   "summary": "",
-   "date": "2026-12-15T18:41:35+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "17b1fa08106dd646"
-  },
-  {
-   "title": "Video game health potions: a cure-all that would never receive regulatory approval",
-   "link": "http://www.bmj.com/content/395/bmj-2026-101385.short?rss=1",
-   "summary": "Every clinician has met the patient who wants a drug that works immediately, cures everything, and has no side effects. For over 40 years, video game players have had exactly that: health potions.These medicines behave the same way across a range of titles, genres, and platforms. A recent study of 416 medical scenarios across 55 games found in-game treatment to be frequently inaccurate.1 Judged as a real drug rather than for its realism, no such potion would survive assessment. Assembling the relevant information into a summary of product characteristics (fig) shows that the health potion igno",
-   "date": "2026-12-15T02:41:12-08:00",
+   "title": "UK G20 presidency: addressing health crises beyond humanitarian relief",
+   "link": "http://www.bmj.com/content/395/bmj-2026-101742.short?rss=1",
+   "summary": "As the UK assumes the 2027 presidency of the G20 it is provided a unique opportunity to galvanise action in support of the 250 million people in need of humanitarian assistance globally.1 Although the G20\u2019s primary focus is economic cooperation, these goals cannot be pursued in isolation of the massive scale of humanitarian needs worldwide and their entanglement with the politics and power imbued in the 19 sovereign nations of the G20 that comprise about 85% of the world\u2019s economy. The UK government has demonstrated such awareness, when the new minister for international development, Kirsty Mc",
+   "date": "2026-12-15T02:40:59-08:00",
    "source": "BMJ",
    "source_id": "bmj",
    "cat": "medical",
    "topic": "General medicine",
-   "key": "6523996fd0042b6a"
-  },
-  {
-   "title": "India court pauses probe of Walmart's Myntra after potential $535 million penalty warning",
-   "link": "https://www.channelnewsasia.com/business/india-court-pauses-probe-walmarts-myntra-after-potential-535-million-penalty-warning-6717501",
-   "summary": "",
-   "date": "2026-12-15T18:32:54+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "927b3e8620d00fc3"
-  },
-  {
-   "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-   "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-   "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
-   "date": "2026-12-15T10:24:52+00:00",
-   "source": "BBC World",
-   "source_id": "bbc-world",
-   "cat": "global",
-   "topic": "Global event",
-   "key": "3269d483cc7cbcda"
-  },
-  {
-   "title": "French competition watchdog fines Meta \u20ac275 million for abusing position in online ad market",
-   "link": "https://www.channelnewsasia.com/business/french-competition-watchdog-fines-meta-eu275-million-abusing-position-in-online-ad-market-6717456",
-   "summary": "",
-   "date": "2026-12-15T18:10:59+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "4d9df36c7d153b5b"
+   "key": "1f0db600228e956e"
   },
   {
    "title": "Chinese executive Shuwei Shao resigns after US accusations of chip smuggling",
@@ -663,50 +1609,6 @@
    "key": "d65b2365cfde0f11"
   },
   {
-   "title": "Singapore to expand youth esports league, build talent pipeline ahead of 2029 SEA Games",
-   "link": "https://www.channelnewsasia.com/singapore/esports-youth-talent-expand-pipeline-sea-games-6717381",
-   "summary": "Funding pressures and the demands of competitive gaming remain challenges to sustaining the industry's growth.",
-   "date": "2026-12-15T18:04:20+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "ea781c53d3e3cc81"
-  },
-  {
-   "title": "Aid network SG for Humanity contributes more than S$200,000 for Gaza winter relief supplies",
-   "link": "https://www.channelnewsasia.com/singapore/sg-humanity-winter-aid-volunteer-gaza-6716591",
-   "summary": "The winter relief supplies, sourced from Singapore and Egypt, form part of the first joint humanitarian initiative by the network that brings together Singapore\u2019s aid groups, companies, community partners and volunteers.",
-   "date": "2026-12-15T18:00:00+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "5d86e8473e8d6bcf"
-  },
-  {
-   "title": "HDB blocks could feature solar panels inspired by Peranakan tiles",
-   "link": "https://www.channelnewsasia.com/singapore/hdb-blocks-solar-panels-peranakan-tiles-design-6717366",
-   "summary": "First showcased in 2022, the technology is being developed with the aim of bringing it to market within the next three years.",
-   "date": "2026-12-15T17:44:11+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "0786dc935678e6a9"
-  },
-  {
-   "title": "Singapore wants to plant 100,000 corals. But can they survive warming seas?",
-   "link": "https://www.channelnewsasia.com/singapore/100000-corals-singapore-transplant-survive-warming-seas-6715001",
-   "summary": "Two years into Singapore\u2019s coral restoration initiative, about 3,000 corals have been transplanted. Researchers are exploring ways to improve their chances of long-term survival.",
-   "date": "2026-12-15T17:41:27+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "550a2572240bd3e5"
-  },
-  {
    "title": "Singapore business sentiment for Q1 2027 improves moderately: Survey",
    "link": "https://www.straitstimes.com/business/singapore-business-sentiment-for-q1-2027-improves-moderately-survey",
    "summary": "The improvement is driven by stronger optimism in the wholesale and transportation sectors.",
@@ -729,17 +1631,6 @@
    "key": "e6718bf2c985c8af"
   },
   {
-   "title": "Global investors stay bullish in December despite AI fears, BofA survey shows",
-   "link": "https://www.channelnewsasia.com/business/global-investors-stay-bullish-in-december-despite-ai-fears-bofa-survey-shows-6717356",
-   "summary": "",
-   "date": "2026-12-15T17:27:25+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "ebcff2623b88296d"
-  },
-  {
    "title": "Dyson wins $159 million in damages against supplier of defective vacuum cleaner capacitors",
    "link": "https://www.straitstimes.com/singapore/courts-crime/dyson-wins-159-million-in-damages-against-supplier-of-defective-vacuum-cleaner-capacitors",
    "summary": "The defect caused an increased failure rate of Dyson\u2019s vacuum cleaners.",
@@ -751,37 +1642,15 @@
    "key": "eb135dca065f1c8a"
   },
   {
-   "title": "Namjooning, fishing and pickleball? What we imagine BTS members would do in Singapore",
-   "link": "https://www.channelnewsasia.com/lifestyle/entertainment/bts-singapore-imagining-members-downtime-6716951",
-   "summary": "From RM's well-documented love of art and Jin's enthusiasm for fishing to V's appreciation of jazz and Jungkook's love of food and exercise, here's how we imagine the seven members spending their downtime in Singapore.",
-   "date": "2026-12-15T17:12:57+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "d73c8fcd6f1973cb"
-  },
-  {
-   "title": "Mazda recalls more than 142,000 US vehicles over Takata air bag rupture risk, NHTSA says",
-   "link": "https://www.channelnewsasia.com/business/mazda-recalls-more-142000-us-vehicles-over-takata-air-bag-rupture-risk-nhtsa-says-6717326",
-   "summary": "",
-   "date": "2026-12-15T17:06:22+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "49b43ac8e8353bba"
-  },
-  {
-   "title": "Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
-   "link": "https://www.channelnewsasia.com/east-asia/nvidia-halts-china-ai-chip-shipments-us-export-rulres-6716871",
-   "summary": "Nvidia has paused China shipments of four AI chips it can still legally sell, including the L20, RTX Pro 5000 and RTX Pro 6000D.",
-   "date": "2026-12-15T17:01:00+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "bfa058c8d59e9edd"
+   "title": "Neuraxial vs. general anaesthesia for patients undergoing hip fracture surgery: recommendations from the International Consensus on Anaesthesia\u2010Related Outcomes after Surgery (ICAROS) Group, based on a systematic review and meta\u2010analysis",
+   "link": "https://associationofanaesthetists-publications.onlinelibrary.wiley.com/doi/10.1111/anae.70465?af=R",
+   "summary": "Anaesthesia, EarlyView.",
+   "date": "2026-12-15T01:00:02-08:00",
+   "source": "Anaesthesia",
+   "source_id": "anaesthesia",
+   "cat": "medical",
+   "topic": "Anaesthesia",
+   "key": "04b975ba06c1fdfb"
   },
   {
    "title": "Memory chip prices could fall from 2028 as supply overtakes demand",
@@ -806,17 +1675,6 @@
    "key": "957680c4c7b3d275"
   },
   {
-   "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
-   "link": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
-   "summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
-   "date": "2026-12-15T08:47:52+00:00",
-   "source": "BBC World",
-   "source_id": "bbc-world",
-   "cat": "global",
-   "topic": "Global event",
-   "key": "3694c72bbd354861"
-  },
-  {
    "title": "Sheng Siong shares hit one-year low after DBS cuts price target by 22%",
    "link": "https://www.straitstimes.com/business/market-watch-sheng-siong-shares-hit-one-year-low-after-dbs-cuts-price-target-by-22",
    "summary": "The counter fell after DBS lowered its target price from $2.70 to $2.10.",
@@ -837,17 +1695,6 @@
    "cat": "general",
    "topic": "Markets",
    "key": "6cfc852bf291b54a"
-  },
-  {
-   "title": "Memory chip prices set to slide from 2028 as supply outpaces demand",
-   "link": "https://www.channelnewsasia.com/business/memory-chip-prices-set-slide-2028-supply-outpaces-demand-6717276",
-   "summary": "",
-   "date": "2026-12-15T16:33:10+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "f8470c7eae1e2d17"
   },
   {
    "title": "China premier set for royal invite on UK visit, Burnham says",
@@ -872,50 +1719,6 @@
    "key": "4e1121c2a46cc992"
   },
   {
-   "title": "Italian data centre prepares for hackers as Europe builds digital euro",
-   "link": "https://www.channelnewsasia.com/business/italian-data-centre-prepares-hackers-europe-builds-digital-euro-6717221",
-   "summary": "",
-   "date": "2026-12-15T16:07:06+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "40c9bc49cbad45f8"
-  },
-  {
-   "title": "Stellantis to compensate French drivers in Takata recall case",
-   "link": "https://www.channelnewsasia.com/business/stellantis-compensate-french-drivers-in-takata-recall-case-6717211",
-   "summary": "",
-   "date": "2026-12-15T16:03:41+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "0efef04e55161b4c"
-  },
-  {
-   "title": "Bank of Korea sees lingering inflation risks despite split on rate hike pace, minutes show",
-   "link": "https://www.channelnewsasia.com/business/bank-korea-sees-lingering-inflation-risks-despite-split-rate-hike-pace-minutes-show-6717171",
-   "summary": "",
-   "date": "2026-12-15T15:58:07+08:00",
-   "source": "CNA Business",
-   "source_id": "cna-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "39f9e1e12edd6881"
-  },
-  {
-   "title": "Hope and anguish as Indian miners remain trapped since Sunday",
-   "link": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
-   "summary": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
-   "date": "2026-12-15T07:53:41+00:00",
-   "source": "BBC World",
-   "source_id": "bbc-world",
-   "cat": "global",
-   "topic": "Global event",
-   "key": "7523eea84047c8d0"
-  },
-  {
    "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
    "link": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
    "summary": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality.",
@@ -929,35 +1732,13 @@
   {
    "title": "'Some of them I do not like': Trump on G20 leaders",
    "link": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
-   "summary": "Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
+   "summary": "Donald Trump hosted a banquet at Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
    "date": "2026-12-15T07:42:28+00:00",
    "source": "BBC World",
    "source_id": "bbc-world",
    "cat": "global",
    "topic": "Global event",
    "key": "e4e5061d0711e699"
-  },
-  {
-   "title": "Man warded for blurred vision and giddiness molests hospital employee, gets jail",
-   "link": "https://www.channelnewsasia.com/singapore/man-warded-molest-hospital-employee-jail-6717011",
-   "summary": "He molested the woman while she was performing an echocardiogram on him in an enclosed space.",
-   "date": "2026-12-15T15:22:45+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "68d915db21cc6a89"
-  },
-  {
-   "title": "Troubled cop puts drug in waitress' drink, gets jail after she spots it",
-   "link": "https://www.channelnewsasia.com/singapore/cop-drug-waitress-drink-jail-6716976",
-   "summary": "When the woman discovered the pill, the police officer assured her that he would handle it and got her to hand it over.",
-   "date": "2026-12-15T15:09:00+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "1fed6de4b0e9cde5"
   },
   {
    "title": "Blizzards, freezing rain paralyse travel across central and eastern China",
@@ -993,17 +1774,6 @@
    "key": "126fb920adf572a6"
   },
   {
-   "title": "Singapore police seize infrastructure believed to be linked to Akira ransomware group in international operation",
-   "link": "https://www.channelnewsasia.com/singapore/akira-ransomware-cybercrime-police-operation-infrastructure-6716701",
-   "summary": "There have been at least 37 cases involving Akira ransomware in Singapore since 2023, with losses of at least S$1.83 million (US$1.4 million), said the Singapore Police Force.",
-   "date": "2026-12-15T13:13:00+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "cf3b4a1f5bf1d1db"
-  },
-  {
    "title": "Koufu confirms May data breach exposing customer records, says incident \u2018fully contained\u2019",
    "link": "https://www.straitstimes.com/singapore/koufu-confirms-may-data-breach-exposing-customer-records-says-incident-fully-contained",
    "summary": "An unauthorised party accessed an archived database holding customer records up to April 2022.",
@@ -1013,6 +1783,28 @@
    "cat": "general",
    "topic": "Singapore",
    "key": "06fd6028f37e2cf3"
+  },
+  {
+   "title": "Early Alert: Edwards Lifesciences Removes ECLIPTIS Left Atrial Appendage Exclusion System",
+   "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-edwards-lifesciences-removes-ecliptis-left-atrial-appendage-exclusion-system",
+   "summary": "The ECLIPTIS LAA exclusion system clip may be displaced or detach, which could require surgical intervention and increase the risk of stroke and cardiac injury.",
+   "date": "2026-12-15T00:00:00-05:00",
+   "source": "FDA MedWatch safety alerts",
+   "source_id": "fda-medwatch",
+   "cat": "safety",
+   "topic": "General medicine",
+   "key": "6578d2e24b6510d6"
+  },
+  {
+   "title": "Spring Wire Guide Recall: Arrow International Removes Products Containing Spring Wire Guide Components",
+   "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/spring-wire-guide-recall-arrow-international-removes-products-containing-spring-wire-guide",
+   "summary": "Spring Wire Guides containing hydrophilic coating may detach and release particles into the bloodstream, risking embolism.",
+   "date": "2026-12-15T00:00:00-05:00",
+   "source": "FDA MedWatch safety alerts",
+   "source_id": "fda-medwatch",
+   "cat": "safety",
+   "topic": "General medicine",
+   "key": "f65a7ea4a19bac8b"
   },
   {
    "title": "How much extra will tourists pay in Japan? Kyoto\u2019s bus fare hike tests limits",
@@ -1035,17 +1827,6 @@
    "cat": "general",
    "topic": "Singapore",
    "key": "c0f8ce8e4187ca23"
-  },
-  {
-   "title": "Former PizzaFace co-owner finds a fresh start making pizzas with his wife at home",
-   "link": "https://www.channelnewsasia.com/lifestyle/dining/pizzaface-co-owner-start-hdb-based-ppizza-6716351",
-   "summary": "Louis Tan and his wife Winnie Chua now sell over 40 Neapolitan-style pizzas daily from their five-room flat.",
-   "date": "2026-12-15T12:37:39+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "4a32af1dfff6edd1"
   },
   {
    "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
@@ -1081,17 +1862,6 @@
    "key": "ec664b7aa13037ae"
   },
   {
-   "title": "BTS in Singapore: Ticket advisories, bag restrictions, concert timings and what to know before going",
-   "link": "https://www.channelnewsasia.com/lifestyle/entertainment/bts-singapore-concerts-2026-guide-tickets-bags-prohibited-items-6716386",
-   "summary": "From accessing your concert tickets and checking bag dimensions to knowing which water bottles and cameras are permitted, here's what ARMYs should take note of before BTS' shows.",
-   "date": "2026-12-15T12:02:20+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "1e15c0dd1fd06cdf"
-  },
-  {
    "title": "Economists lift Singapore\u2019s 2027 GDP forecast to 3.8% as AI-driven growth holds: MAS survey",
    "link": "https://www.straitstimes.com/business/economists-lift-singapores-2027-gdp-forecast-to-3-8-as-ai-driven-growth-holds-mas-survey",
    "summary": "They also pointed to a de-escalation or resolution of the Middle East conflict as an important upside.",
@@ -1101,28 +1871,6 @@
    "cat": "general",
    "topic": "Markets",
    "key": "f73a50fb6d354d48"
-  },
-  {
-   "title": "Economists expect Singapore's economy to grow 3.8% in 2027, flag potential AI bubble burst as key risk: MAS survey",
-   "link": "https://www.channelnewsasia.com/singapore/singapore-economy-gdp-growth-ai-bubble-mas-survey-6716571",
-   "summary": "Economists also raised their growth forecast for 2026 to 6 per cent, while lowering inflation forecasts for both this year and next.",
-   "date": "2026-12-15T12:00:00+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "54c68a501d339c7d"
-  },
-  {
-   "title": "Rescue teams struggle to reach 50 workers trapped in Indian coal mine",
-   "link": "https://www.channelnewsasia.com/asia/rescue-teams-struggle-reach-50-workers-trapped-indian-coal-mine-6716656",
-   "summary": "Dense smoke, hazardous gases and damaged ventilation systems are hampering efforts to reach miners who have been trapped underground for more than 36 hours.",
-   "date": "2026-12-15T11:52:00+08:00",
-   "source": "CNA Asia",
-   "source_id": "cna-asia",
-   "cat": "general",
-   "topic": "Southeast Asia",
-   "key": "4eb75fa141ee0652"
   },
   {
    "title": "Missing: 80-year-old man last seen in Woodlands on Dec 14",
@@ -1169,28 +1917,6 @@
    "key": "d9aa0b884e54cf87"
   },
   {
-   "title": "Xi tells Macron that EU, China should make \u2018right choice\u2019 on relations",
-   "link": "https://www.channelnewsasia.com/east-asia/xi-jinping-macron-eu-china-relations-6716601",
-   "summary": "\"Developing sound China-Europe relations is not only beneficial to both sides, but also of great significance to building an equal and orderly multipolar world and safeguarding world peace and stability,\" President Xi Jinping was reported by CCTV as saying.",
-   "date": "2026-12-15T11:01:00+08:00",
-   "source": "CNA Asia",
-   "source_id": "cna-asia",
-   "cat": "general",
-   "topic": "Southeast Asia",
-   "key": "49a811e4207a4491"
-  },
-  {
-   "title": "Indonesian police dismantle two drug trafficking syndicates with suspected links to Malaysia",
-   "link": "https://www.channelnewsasia.com/asia/indonesia-drug-syndicates-dismantled-east-java-east-kalimantan-6716501",
-   "summary": "The syndicates allegedly made US$245.4 million in transactions and operated in East Java and East Kalimantan provinces, said Indonesia National Police chief Suyudi Ario Seto.",
-   "date": "2026-12-15T10:43:40+08:00",
-   "source": "CNA Asia",
-   "source_id": "cna-asia",
-   "cat": "general",
-   "topic": "Southeast Asia",
-   "key": "43bcd1121282fc52"
-  },
-  {
    "title": "CPF Basic Healthcare Sum to rise to $83,000 for those under 65 from Jan 1, 2027",
    "link": "https://www.straitstimes.com/singapore/cpf-basic-healthcare-sum-to-rise-to-83000-for-those-under-65-from-jan-1-2027",
    "summary": "The SMRA interest rate will remain unchanged at the floor rate of 4% per annum from Jan 1 to March 31, 2027.",
@@ -1224,6 +1950,28 @@
    "key": "f2c3afa153b988f2"
   },
   {
+   "title": "Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy",
+   "link": "https://www.nejm.org/doi/full/10.1056/NEJMoa2613294?af=R&rss=currentIssue",
+   "summary": "New England Journal of Medicine, Ahead of Print.",
+   "date": "2026-12-15T01:30:00+00:00",
+   "source": "NEJM",
+   "source_id": "nejm",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "a5d0f91ccb875b55"
+  },
+  {
+   "title": "Bitopertin for Erythropoietic Protoporphyria and X-Linked Protoporphyria",
+   "link": "https://www.nejm.org/doi/full/10.1056/NEJMoa2613896?af=R&rss=currentIssue",
+   "summary": "New England Journal of Medicine, Ahead of Print.",
+   "date": "2026-12-15T01:30:00+00:00",
+   "source": "NEJM",
+   "source_id": "nejm",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "face97ebd281e0da"
+  },
+  {
    "title": "Changi Airport Group data breach: Stolen data tied to flights completed before Aug 1",
    "link": "https://www.straitstimes.com/singapore/changi-airport-group-data-breach-stolen-data-tied-to-flights-completed-before-aug-1-2026",
    "summary": "Changi Airport Group said it is working with airlines to inform their affected passengers.",
@@ -1235,17 +1983,6 @@
    "key": "5f54aaf23f82c695"
   },
   {
-   "title": "Stolen passenger data linked to flights before Aug 1: Changi Airport Group",
-   "link": "https://www.channelnewsasia.com/singapore/changi-airport-group-data-breach-stolen-data-aug-1-6716391",
-   "summary": "Information from flights completed on or after Aug 1 was not affected, and the stolen data did not contain image files.",
-   "date": "2026-12-15T09:23:00+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "1f9547abe0e0f5a7"
-  },
-  {
    "title": "Skims to open South-east Asia\u2019s first store at Ion Orchard in 2027",
    "link": "https://www.straitstimes.com/singapore/skims-to-open-south-east-asias-first-store-at-ion-orchard-in-2027",
    "summary": "The brand, co-founded by reality star Kim Kardashian, is best known for its shapewear line.",
@@ -1255,17 +1992,6 @@
    "cat": "general",
    "topic": "Singapore",
    "key": "5af46a8960a8348e"
-  },
-  {
-   "title": "CNA Now: Two security lapses led to Parking.sg breach, plus other news as it happened",
-   "link": "https://www.channelnewsasia.com/singapore/cna-now-dec-15-live-blog-parking-sg-breach-6714816",
-   "summary": "Stay on top of the day's biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world.",
-   "date": "2026-12-15T09:00:00+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "5a51f641444258bd"
   },
   {
    "title": "SK Hynix to build semiconductor facility in Japan: Report",
@@ -1323,6 +2049,523 @@
    "key": "8f5298d21854ae9d"
   },
   {
+   "title": "JAMA",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2857934",
+   "summary": "",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "d64eaaf9a730a6d5"
+  },
+  {
+   "title": "JAMA Editors' Summary Podcast November 20, 2026",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2857227",
+   "summary": "Listen to the JAMA Editor\u2019s Summary for an overview and discussion of the important articles appearing in JAMA.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "fb670e19c338a69d"
+  },
+  {
+   "title": "The Latest on Lp(a) Lowering and More From AHA 2026",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2857195",
+   "summary": "This Medical News article is an interview with Brahmajee Nallamothu, MD, vice chair of this year\u2019s American Heart Association Scientific Sessions.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "6df361dc35b03c49"
+  },
+  {
+   "title": "Some Anniversaries of 1926",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2857045",
+   "summary": "From a nationalistic standpoint, the year 1926 has afforded opportunity for notable anniversary celebrations. In this country the sesquicentennial of the declaration of the independence of the United States has assumed the greatest prominence. The history of medicine also affords occasion for retrospect and commemoration. In 1776, the year brought so conspicuously into the public mind at the present time, the Prussian army surgeon Jasser successfully operated on the mastoid; Cruikshank of Edinburgh investigated the reunion and regeneration of severed nerves, and showed that they will grow toge",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "bd4d5e56d11e0aeb"
+  },
+  {
+   "title": "Global Burden of Disease Assessment of Elevated LDL-C",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2857043",
+   "summary": "To the Editor The Global Burden of Disease 2023 LDL Cholesterol Collaborators provided a timely assessment of the worldwide cardiovascular burden attributable to elevated low-density lipoprotein cholesterol (LDL-C). The finding that this burden is shifting toward middle sociodemographic index (SDI) settings is especially relevant for prevention. We would welcome clarification of 1 analytical choice.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "f2be2b2e5e8f889c"
+  },
+  {
+   "title": "Global Burden of Disease Assessment of Elevated LDL-C\u2014Reply",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2857042",
+   "summary": "In Reply We thank Dr Tan and colleagues for the opportunity to clarify whether classifying countries into fixed 2023 SDI quantiles confuses true within-country changes in LDL-C attributable burden with countries moving between SDI tiers over time.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "aa8bd0a3e11cff19"
+  },
+  {
+   "title": "Like Self-Driving Cars, Who or What Do We Actually Want Driving Health Care?",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2857041",
+   "summary": "The balance between efficiency and value in AI is discussed by JAMA and JAMA+ AI Associate Editor Yulin Hswen, ScD, MPH, and Wilko Schulz-Mahlendorf, PhD, director of Amazon Health Services, for this episode of the JAMA+ AI Conversations podcast.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "6a67e4a67271276d"
+  },
+  {
+   "title": "Call for Papers on the Future of Obesity",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2856969",
+   "summary": "With 1 in 7 people (1.1 billion) worldwide affected by obesity, the possibility of widespread, effective medical treatment for this chronic condition has catalyzed a field previously beset by a sense of fatalism. The glucagon-like peptide-1 (GLP-1) and multiple receptor agonist peptide and nonpeptide therapies have yielded weight loss outcomes exceeding what their most ardent proponents could have imagined. Yet the availability of these novel therapeutics is limited by access and adverse effects. Perhaps even more important, their integration into an overall strategy addressing the complex bio",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "0ceafc48b2563f27"
+  },
+  {
+   "title": "Terminating Trials Early",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2856892",
+   "summary": "To the Editor A recent Editorial summarized recent trends in early trial termination, with examples illustrating the scientific and commercial rationale behind these decisions. Scientific reasons should be widely accepted if they are explained with rigor and transparency. Unless the likelihood of market viability is remote (eg, a competitor product becomes available), early termination for other commercial reasons raises ethical concerns. Data show that 36% of industry-sponsored phase 2 and 3 trials terminate early for business reasons.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "f5b8c136b12248da"
+  },
+  {
+   "title": "Terminating Trials Early\u2014Reply",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2856891",
+   "summary": "In Reply In their letter about our recent Editorial on trials terminated early, Dr Dal-R\u00e9 and colleagues highlight an unfortunate\u2014though perhaps inescapable\u2014consequence of the current model of governmental funding of clinical research in the US: that which political will helps to create, it also holds the power to take away. Recent terminations of US government funding for clinical trials due to shifting political priorities have eroded a long taken-for-granted expectation that a trial launched with a commitment of government funding will continue to receive that support for the project\u2019s dura",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "96c25386672a1080"
+  },
+  {
+   "title": "Vaccines: The Best of Times, the Worst of Times",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2856890",
+   "summary": "The history of vaccines and vaccine hesitancy are discussed by JAMA Senior Editor Derek C. Angus, MD, MPH, and Paul Offit, MD, director of the Vaccine Education Center and an attending physician at the Children\u2019s Hospital of Philadelphia, for this episode of the Healthy Dialogue podcast.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "8d8e796b3b794b25"
+  },
+  {
+   "title": "M&M",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2856889",
+   "summary": "We force the residents to have a learning point. A [made up] graduation requirement. They are all made up.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "2b31b7aa2f938c28"
+  },
+  {
+   "title": "Poetry, and Medicine\u2019s Hidden Curriculum",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2856888",
+   "summary": "Medical training\u2019s formal curriculum is explicit, if partly conveyed subliminally: anatomy and physiology in darkened lecture halls, clinical rotations under hospital wards\u2019 unsparing fluorescent lights. Alongside this obligatory education run other lessons, unacknowledged yet equally formative, that constitute the so-called \u201chidden curriculum,\u201d covertly propagated by habits of speech, rituals of evaluation, and the exercise of authority. The poem \u201cM&M\u201d surfaces this mode of instruction, in the theater of the morbidity and mortality (M&M) conference, its bare-knuckle vernacular ironically akin",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "fd6e558c79623ce4"
+  },
+  {
+   "title": "FDA Approves Novel Treatment for Chronic Hepatitis B",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2856883",
+   "summary": "The US Food and Drug Administration (FDA) approved bepirovirsen, marketed as Hibsago, in combination with existing antiviral therapy for adults without cirrhosis who have chronic hepatitis B virus (HBV) infection.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "8081795df44872ac"
+  },
+  {
+   "title": "CDC Report Highlights Growing Threat From Drug-Resistant Germs",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2856882",
+   "summary": "The US Centers for Disease Control and Prevention (CDC) reported that drug-resistant bacteria and fungi cause an estimated 10 million infections and nearly 51 000 deaths in the US each year.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "8d6d3bddc980b51e"
+  },
+  {
+   "title": "FDA Approves First Generic Hormone Therapy Patch for Women",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2856881",
+   "summary": "The US Food and Drug Administration (FDA) approved the first once-weekly generic hormone therapy patch containing estradiol and levonorgestrel.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "63e22d2921cf64dd"
+  },
+  {
+   "title": "ACOG Releases Guidance on GLP-1 Use in Pregnancy and Lactation",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2856880",
+   "summary": "The American College of Obstetricians and Gynecologists (ACOG) released new guidelines on the use of glucagon-like peptide-1 (GLP-1) drugs before, during, and after pregnancy. The medications are increasingly popular among women of reproductive age, with as many as 1 in 300 women using GLP-1 drugs before pregnancy.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "45a7ad1f80289bd8"
+  },
+  {
+   "title": "Study Finds Nearly 75% of Deceased Former NFL Players Had CTE",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2856879",
+   "summary": "Nearly 75% of former National Football League (NFL) players who died between 2008 and 2023 had chronic traumatic encephalopathy (CTE) neuropathology, according to a cross-sectional study published in JAMA Network Open.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "f000fad2ba14b397"
+  },
+  {
+   "title": "Nicotine Vaping Linked to Reduced Vascular Function in Young Adults",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2856878",
+   "summary": "Regular daily nicotine vape use was associated with reduced vascular function and lower cardiorespiratory fitness in young adults without known cardiovascular disease or major risk factors, according to a study published in JAMA Cardiology.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "0f77ddf6c11746cb"
+  },
+  {
+   "title": "Salt Substitutes Come to the Table",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2856876",
+   "summary": "This Medical News article discusses efforts to increase the use of potassium-enriched salt substitutes to lower sodium intake and prevent and manage hypertension.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "db38c8122754e457"
+  },
+  {
+   "title": "GLP-1 Utilization After Withdrawal of Medicaid Coverage for Weight Loss",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2856802",
+   "summary": "This cross-sectional study uses data from Medicaid State Drug Utilization Data to examine associations of coverage withdrawal with Medicaid beneficiaries\u2019 utilization of weight loss\u2013approved glucagon-like peptide-1s.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "cec88aef416bbb57"
+  },
+  {
+   "title": "Alcohol Consumption During Pregnancy",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2856801",
+   "summary": "To the Editor The Research Letter by Dr Bruzelius and colleagues documented increased prevalence of alcohol use among pregnant women in the US from 2011 to 2024, particularly among those with older maternal age (35-49 years; 18.2%) and tobacco use (26.3%). Among pregnant women reporting any alcohol use, 68.1% of those who used tobacco also reported binge or heavy drinking compared with 31.3% of people who did not use tobacco, suggesting a particularly high-risk subgroup that warrants further investigation.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "20bdc747eff1b208"
+  },
+  {
+   "title": "Alcohol Consumption During Pregnancy\u2014Reply",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2856800",
+   "summary": "In Reply We thank Fan and colleagues for their thoughtful letter and for engaging with our study, which reported an increasing trend in alcohol consumption during pregnancy in the US over the past 2 decades. As discussed by Fan and colleagues, our descriptive results indicate that older maternal age and tobacco use were both notable correlates of any alcohol use, raising questions about overlapping exposure patterns and potential synergistic effects. While our study was designed to assess population-level trends and does not address etiologic aims directly, we are encouraged that the findings ",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "e2d042f880056b51"
+  },
+  {
+   "title": "Toward a Healthier Future Through Obesity Prevention and Care",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2856764",
+   "summary": "This Special Communication discusses the nature of the obesity epidemic; strengths and weaknesses of current approaches to it, including GLP-1 drugs; and roles for different stakeholders.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "5c5e5202923f8335"
+  },
+  {
+   "title": "Too Tall",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2856708",
+   "summary": "In this narrative medicine essay, a physician discusses the way his tall height changed his perspective during his residency.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "a0856a75858e63d3"
+  },
+  {
+   "title": "Causal Language for Studies Using Regression Discontinuity Approaches",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2856172",
+   "summary": "Uncontrolled confounding is a major threat to the validity of observational analyses attempting to quantify the causal effects of interventions. Commonly used methods for addressing confounding in observational analyses rely on modeling the relationship between measured patient characteristics and outcomes (eg, regression and standardization methods) or between measured patient characteristics and treatment (eg, propensity score\u2013based methods). However, these methods cannot fully address confounding by unmeasured patient characteristics. In some cases, specialized knowledge of the mechanism by",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "8ec73b0edbda6845"
+  },
+  {
+   "title": "Regression Discontinuity Approaches to Evaluate Threshold-Guided Interventions in Observational Studies",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2856171",
+   "summary": "This Guide to Statistics and Methods provides an overview of the regression discontinuity approach, including its use in observational studies, particularly with threshold-guided interventions, and its limitations.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "561744aeb5fdf217"
+  },
+  {
+   "title": "Service Use After Introduction of AI-Enabled Prior Authorization in Medicare",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2855989",
+   "summary": "This study uses Epic Cosmos data to assess changes in use of medical services by Medicare recipients after the implementation of artificial intelligence\u2013enabled prior authorization requirements under the Center for Medicare & Medicaid Innovation WISeR (Wasteful and Inappropriate Service Reduction) model.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "14f5d7e290492c19"
+  },
+  {
+   "title": "LBB Area vs Right Ventricular Pacing",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2855975",
+   "summary": "This multicenter randomized clinical trial compares 24-month clinical outcomes of left bundle-branch area pacing vs right ventricular pacing in patients with atrioventricular block and preserved left ventricular ejection fraction.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "8d6f2ef7d408964a"
+  },
+  {
+   "title": "Left Bundle-Branch Area Pacing vs Right Ventricular Pacing for Atrioventricular Block and Preserved Left Ventricular Function Research Summary",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2855972",
+   "summary": "This trial asked whether left bundle-branch area pacing (LBBAP) improves 24-month clinical outcomes vs right ventricular pacing (RVP) in patients with atrioventricular block, preserved left ventricular ejection fraction (LVEF), and expected high pacing burden.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "f50712df7c7848f5"
+  },
+  {
+   "title": "Why Epidemic Responses Need Operational Field Ethics",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2855971",
+   "summary": "This Viewpoint defines operational field ethics and explains its value in epidemic preparedness; highlights areas in which field ethics can be helpful in addressing community resistance to public health protocols; and suggests ways in which field ethicists might be integrated into public health infrastructure to improve epidemic responses.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "6989a8361ec7ee83"
+  },
+  {
+   "title": "Peptides, FDA\u2019s Pharmacy Compounding Advisory Committee, and the Future of FDA Drug Approval",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2855793",
+   "summary": "This Viewpoint discusses the US Food and Drug Administration\u2019s (FDA) Pharmacy Compounding Advisory Committee\u2019s recommendation to add 7 peptides to the compounding 503A Bulks List and the profound threat that compounding these peptides could represent to the drug-approval process and patients.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "a4b1012b68f0694a"
+  },
+  {
+   "title": "CD36 Variant and the Genetic Landscape of Dilated Cardiomyopathy",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2855486",
+   "summary": "This multicohort genetic association study compares the contribution of a CD36 nonsense variant to risk of dilated cardiomyopathy vs the contribution of truncating variants in TTN and pathogenic or likely pathogenic variants in other established genes for dilated cardiomyopathy.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "e6f8bbb9e04acbf8"
+  },
+  {
+   "title": "Inhaled Sedation in Acute Respiratory Failure",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2855467",
+   "summary": "Critically ill patients receiving invasive mechanical ventilation for acute hypoxemic respiratory failure or acute respiratory distress syndrome often require continuous sedation to ensure comfort, facilitate lung-protective ventilation, and prevent self-inflicted lung injury. However, conventional intravenous sedatives carry a high burden of adverse events: benzodiazepines are linked to delirium and coma, propofol can cause hemodynamic instability or infusion syndrome, and \u03b1-2 agonists like dexmedetomidine may precipitate bradycardia or prove insufficient for deep sedation. Consequently, find",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "3e002755cc41e70a"
+  },
+  {
+   "title": "Inhaled Sedation Strategy for Acute Hypoxemic Respiratory Failure",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2855465",
+   "summary": "Acute hypoxemic respiratory failure is common in the intensive care unit (ICU), and patients typically require sedation for ventilator-associated discomfort. Sedation using intravenous medications, particularly at high doses, is associated with important adverse effects, including hypotension, prolonged duration of mechanical ventilation, and delirium. A potential alternative approach is to use inhaled anesthetic agents because they may have fewer adverse effects, but these agents are typically only used in the operating room, not in the ICU. In this issue of JAMA, Jerath and colleagues report",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "bf1e14f45470c870"
+  },
+  {
+   "title": "Isoflurane in Mechanically Ventilated Adults With Acute Hypoxemic Respiratory Failure",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2855464",
+   "summary": "This randomized clinical trial evaluates whether an inhaled sedation strategy lowers hospital mortality compared with usual care intravenous sedation strategy in mechanically ventilated adults with acute hypoxemic respiratory failure from non-COVID respiratory failure or COVID-19.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "daf57403be9feb2b"
+  },
+  {
+   "title": "Isoflurane-Based Inhaled Sedation in Mechanically Ventilated Adults With Acute Hypoxemic Respiratory Failure Research Summary",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2855461",
+   "summary": "This trial evaluated whether inhaled sedation using isoflurane could lower hospital mortality vs usual intravenous (IV) sedation in mechanically ventilated adults with acute hypoxemic respiratory failure (AHRF).",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "d8a4ec0c7800bb21"
+  },
+  {
+   "title": "Autopsy in the US",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2855367",
+   "summary": "This JAMA Insights discusses the role of autopsies in public health surveillance and the differences between medicolegal autopsies performed by forensic pathologists and hospital autopsies performed by hospital pathologists.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "93d991d490a57c11"
+  },
+  {
+   "title": "Patient Information: Autopsy",
+   "link": "https://jamanetwork.com/journals/jama/fullarticle/2855361",
+   "summary": "This JAMA Patient Page describes benefits, barriers, and the types of autopsy performed in the US along with the reasons why autopsies are performed.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "JAMA",
+   "source_id": "jama",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "69177bfa82dba4df"
+  },
+  {
+   "title": "Reframing \u2018paradoxical\u2019 excitation: disentangling electroencephalogram complexity and entropy reveals resting-state dynamics associated with propofol susceptibility in healthy adults. Comment on Br J Anaesth 2026; 137: 525\u201334",
+   "link": "https://www.bjanaesthesia.org/article/S0007-0912(26)00926-8/fulltext?rss=yes",
+   "summary": "Newman and colleagues1 used the complexity\u2013entropy causal plane to separate Lempel\u2013Ziv complexity from statistical complexity during propofol sedation. The resulting trajectories are informative. Our concern is narrower, namely that the claim that resting statistical complexity indexes susceptibility and defines a reproducible boundary relies in part on correlating baseline statistical complexity with a change score containing the same baseline measurement.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "British Journal of Anaesthesia",
+   "source_id": "bja",
+   "cat": "medical",
+   "topic": "Anaesthesia",
+   "key": "97b61c1672280952"
+  },
+  {
+   "title": "Placental transfer of sugammadex: an ex vivo human placental perfusion study\u2730",
+   "link": "https://www.bjanaesthesia.org/article/S0007-0912(26)00924-4/fulltext?rss=yes",
+   "summary": "General anaesthesia during pregnancy frequently warrants rapid sequence induction because of a high rate of emergency procedures or increased risk of aspiration. Sugammadex, a modified \u03b3-cyclodextrin, rapidly reverses steroidal neuromuscular blocking agents and reduces the incidence of residual paralysis compared with neostigmine.1 However, despite widespread clinical adoption, professional guidelines remain cautious regarding the use of sugammadex during antepartum procedures because of limited safety data.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "British Journal of Anaesthesia",
+   "source_id": "bja",
+   "cat": "medical",
+   "topic": "Anaesthesia",
+   "key": "4e8b1f9a2d9f73f6"
+  },
+  {
+   "title": "Three pain trajectories after adenotonsillectomy: research findings or model-based summaries? Comment on Br J Anaesth 2026; 136: 167\u201378",
+   "link": "https://www.bjanaesthesia.org/article/S0007-0912(26)00922-0/fulltext?rss=yes",
+   "summary": "We read with interest the prospective cohort study by Frigon and colleagues1 examining the association between obstructive sleep-disordered breathing (oSDB) severity and pain after adenotonsillectomy in children. The study provides valuable prospective longitudinal data on postoperative pain at home. However, caution is warranted in interpreting the three identified pain trajectories as distinct clinical patterns.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "British Journal of Anaesthesia",
+   "source_id": "bja",
+   "cat": "medical",
+   "topic": "Anaesthesia",
+   "key": "ae49d45611f525f7"
+  },
+  {
+   "title": "Negative pressure ventilation during induction of general anaesthesia in predicted difficult airways. Comment on Br J Anaesth 2026; 137: 1532\u20134",
+   "link": "https://www.bjanaesthesia.org/article/S0007-0912(26)00905-0/fulltext?rss=yes",
+   "summary": "We read with interest the feasibility study by Natalini and colleagues1 evaluating negative pressure ventilation (NPV) during induction of general anaesthesia in patients with predicted difficult airways. NPV was successful in 22 of the 23 patients, with preserved oxygenation and tidal volumes exceeding the predefined target. The concept is clinically attractive because NPV could maintain ventilation while airway instrumentation is performed. Three points are important when considering how these findings should inform difficult-airway practice.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "British Journal of Anaesthesia",
+   "source_id": "bja",
+   "cat": "medical",
+   "topic": "Anaesthesia",
+   "key": "f320c5ca30c8a59a"
+  },
+  {
+   "title": "Reactive astrocyte-specific AhR signaling tunes morphine antinociceptive effectiveness through enhanced metabolism in mice",
+   "link": "https://www.bjanaesthesia.org/article/S0007-0912(26)00890-1/fulltext?rss=yes",
+   "summary": "Pathological conditions can elicit neuroinflammation associated with glial reactivity, leading to profound alterations in metabolic degradation processes. Reactive astrocytes induced by microglia exhibit increased expression of metabolic enzymes such as Uridine 5'-diphospho-glucuronosyltransferases (UGTs), but their role in inflammatory conditions remains unclear.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "British Journal of Anaesthesia",
+   "source_id": "bja",
+   "cat": "medical",
+   "topic": "Anaesthesia",
+   "key": "3069ce934d0e2e3f"
+  },
+  {
+   "title": "Perioperative methadone dosing: a single-centre retrospective cohort study",
+   "link": "https://www.bjanaesthesia.org/article/S0007-0912(26)00878-0/fulltext?rss=yes",
+   "summary": "Despite growing evidence of its clinical effectiveness, perioperative i.v. methadone might be underutilised in clinical practice. Some reported barriers, many of which reflect persistent misconceptions, include concerns regarding onset of action, respiratory depression, sedation, QT interval prolongation, and patient stigma.1 Intraoperative methadone could lower postoperative pain scores and reduce the need for short-acting opioids postoperatively. Achieving the desired clinical effect requires an understanding of the relationship between dose and the mechanism by which analgesia is terminated",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "British Journal of Anaesthesia",
+   "source_id": "bja",
+   "cat": "medical",
+   "topic": "Anaesthesia",
+   "key": "cf0a71a216601c40"
+  },
+  {
+   "title": "Predictive performance of the STUMBL score clinical prediction model: a systematic review and individual participant data meta-analysis",
+   "link": "https://www.bjanaesthesia.org/article/S0007-0912(26)00877-9/fulltext?rss=yes",
+   "summary": "The STUMBL score is a clinical prediction model used to guide the management of patients with blunt chest wall trauma. This systematic review and individual participant data meta-analysis (IPD-MA) aimed to evaluate the predictive capabilities of the STUMBL score for mortality and delayed-onset pulmonary complications in adult patients with blunt chest wall trauma presenting to the emergency department.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "British Journal of Anaesthesia",
+   "source_id": "bja",
+   "cat": "medical",
+   "topic": "Anaesthesia",
+   "key": "1d659f1fddfd717d"
+  },
+  {
+   "title": "Isoflurane and mitochondrial dysfunction impair astrocyte responses to norepinephrine in mice",
+   "link": "https://www.bjanaesthesia.org/article/S0007-0912(26)00868-8/fulltext?rss=yes",
+   "summary": "Changes to complex I (CI) of the mitochondrial electron transport chain significantly modify sensitivity to volatile anaesthetics (VAs) across the animal kingdom. Genetic defects in CI subunit-encoding genes are associated with VA hypersensitivity in humans, and loss of Ndufs4, a CI subunit, leads to VA hypersensitivity in Ndufs4(-/-) mice. In astrocyte-specific Ndufs4 knockout animals, concentrations of anaesthetics for induction of anaesthesia are unchanged, while emergence occurs at concentrations \u223c50% that of control animals.",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "British Journal of Anaesthesia",
+   "source_id": "bja",
+   "cat": "medical",
+   "topic": "Anaesthesia",
+   "key": "c966097e7069412f"
+  },
+  {
    "title": "Oracle\u2019s contracted backlog falls despite US$42 billion in new deals",
    "link": "https://www.straitstimes.com/business/oracles-contracted-backlog-falls-despite-us42-billion-in-new-deals",
    "summary": "Some deals were removed under a new US rule on remote access to advanced AI chips.",
@@ -1332,17 +2575,6 @@
    "cat": "general",
    "topic": "Markets",
    "key": "36c1a025aa06c81e"
-  },
-  {
-   "title": "Xi, Trump split on tariffs ahead of trade talks at G20 summit",
-   "link": "https://www.channelnewsasia.com/world/us-china-tariffs-xi-trump-trade-talks-g20-summit-6715901",
-   "summary": "President Donald Trump and Chinese counterpart Xi Jinping are due to discuss a potential extension of a year-old US-China trade truce on Tuesday during a bilateral meeting as the two-day G20 summit wraps up.",
-   "date": "2026-12-15T07:49:00+08:00",
-   "source": "CNA Asia",
-   "source_id": "cna-asia",
-   "cat": "general",
-   "topic": "Southeast Asia",
-   "key": "9168019815274647"
   },
   {
    "title": "Be careful not to create new trade barriers in addressing market distortions: PM Wong at G20 summit",
@@ -1356,6 +2588,39 @@
    "key": "13f196560e83415c"
   },
   {
+   "title": "Validity of the Spinal Tap curse among heavy metal drummers: retrospective cohort study",
+   "link": "http://www.bmj.com/content/395/bmj-2026-101536.short?rss=1",
+   "summary": "AbstractObjectiveTo determine whether drummers die at a higher rate than other band members as the curse of the drummer in This Is Spinal Tap (1984) asserts.DesignRetrospective cohort study.SettingEncyclopaedia Metallum, a collectively maintained archive recording the worldwide population of heavy metal bands, members, instrument roles, and deaths, 1950-2025.Participants614 340 full band members of 172 769 bands followed from first membership to death or censoring at the end of 2025 (13 131 586 person years; 7696 deaths).Main outcome measuresMortality by instrument role expressed as rate ratio",
+   "date": "2026-12-14T15:31:37-08:00",
+   "source": "BMJ",
+   "source_id": "bmj",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "27354d9d3052c000"
+  },
+  {
+   "title": "Chilling effects of ice lolly consumption after anaesthesia (Icesthesia): cluster randomised, single blind trial",
+   "link": "http://www.bmj.com/content/395/bmj-2026-101491.short?rss=1",
+   "summary": "AbstractObjectiveTo determine whether offering ice lollies to patients in the postanaesthesia care unit shortens the time to discharge to the general ward.DesignCluster randomised, single blind (to primary outcome) trial with anonymised data collection.SettingA 25 bed postanaesthesia care unit of LMU University Hospital, Munich, Germany, between 28 July 2025 and 20 January 2026.Participants3220 patients from the age of 2 years, treated over 108 study days (55 randomised to ice lolly days, 53 to control days), after surgery.InterventionAvailability of a commercially available, orange flavoured ",
+   "date": "2026-12-14T15:31:02-08:00",
+   "source": "BMJ",
+   "source_id": "bmj",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "89c2b813af2826e4"
+  },
+  {
+   "title": "Wacky health trends of 2026",
+   "link": "http://www.bmj.com/content/395/bmj-2026-101636.short?rss=1",
+   "summary": "Humans have always had an appetite for a wellness trend, but today\u2019s fads can go viral overnight. The global wellness economy is worth an estimated $2.7tn,1 and is growing 5-10% annually.2 And, as science evolves, fads are becoming more sophisticated, making it even more challenging to discern the genuine science.PeptidesPromoted by athletes, celebrities, and influencers, peptides have gone mainstream this year. \u201cPeptide\u201d is a broad term, simply describing short chains of amino acids\u2014the building blocks of proteins.Peptides can be naturally produced in the body as cellular messengers, or they ",
+   "date": "2026-12-14T15:30:55-08:00",
+   "source": "BMJ",
+   "source_id": "bmj",
+   "cat": "medical",
+   "topic": "General medicine",
+   "key": "c8e121950690f932"
+  },
+  {
    "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
    "link": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
    "summary": "Aapple Wong is suing the boy, his parents, school officials and the Malaysian government.",
@@ -1365,17 +2630,6 @@
    "cat": "global",
    "topic": "Global event",
    "key": "0e69bff3be672dd2"
-  },
-  {
-   "title": "PM Wong urges G20 members to tackle \u2018structural impediments\u2019 to achieve stronger, more sustained growth",
-   "link": "https://www.channelnewsasia.com/singapore/pm-wong-g20-summit-achieve-stronger-growth-6715431",
-   "summary": "Prime Minister Lawrence Wong was speaking at the Group of 20 (G20) summit in Miami, Florida, which he is attending at the invitation of United States President Donald Trump as the 2026 G20 president.",
-   "date": "2026-12-15T07:08:00+08:00",
-   "source": "CNA Singapore",
-   "source_id": "cna-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "9ef5232d3ac4f151"
   },
   {
    "title": "Socio\u2010economic disadvantage and general anaesthesia for caesarean birth in Scotland: a population\u2010based study",
@@ -1389,17 +2643,6 @@
    "key": "c3afe7f710466bcb"
   },
   {
-   "title": "US signs trade deals with India, Vietnam on G20 summit sidelines",
-   "link": "https://www.channelnewsasia.com/world/us-india-vietnam-trade-deal-g20-summit-6716176",
-   "summary": "During a meeting with Indian Prime Minister Narendra Modi, President Donald Trump called the pact \"one of the biggest\" trade deals and said it was worth about US$500 billion.",
-   "date": "2026-12-15T06:50:00+08:00",
-   "source": "CNA Asia",
-   "source_id": "cna-asia",
-   "cat": "general",
-   "topic": "Southeast Asia",
-   "key": "14547b306ca50431"
-  },
-  {
    "title": "Wall Street indexes fall 1% as AI concerns persist",
    "link": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-with-chip-stocks-ai-concerns-linger",
    "summary": "The Dow Jones Industrial Average fell 494.33 points, or 1.01%, to 48,499.55, the S&P 500 lost 81.59 points, or 1.15%, to 6,984.58.",
@@ -1411,961 +2654,15 @@
    "key": "4da5eecbf83b496c"
   },
   {
-   "title": "After years of turbulence, airline Garuda Indonesia aims for \u2018total transformation\u2019, says new CEO",
-   "link": "https://www.channelnewsasia.com/asia/indonesia-garuda-airline-profitability-thomas-oentoro-6681586",
-   "summary": "Speaking to CNA, Garuda Indonesia CEO Thomas Oentoro outlines plans to return the beleaguered flag carrier to profitability, overhaul its corporate culture and streamline its sprawling network of subsidiaries.",
-   "date": "2026-12-15T06:00:00+08:00",
-   "source": "CNA Asia",
-   "source_id": "cna-asia",
-   "cat": "general",
-   "topic": "Southeast Asia",
-   "key": "d07402c68e9d9224"
-  },
-  {
-   "title": "Commentary: From smart glasses to wireless earphones, AI cheating forces South Korea to redesign national exams",
-   "link": "https://www.channelnewsasia.com/commentary/ai-cheating-south-korea-national-exam-suneung-smart-glasses-6714736",
-   "summary": "The cheating crisis is forcing South Korea to revisit what exams measure and reward, and how results affect students\u2019 educational opportunities, says an academic.",
-   "date": "2026-12-15T05:59:00+08:00",
-   "source": "CNA Asia",
-   "source_id": "cna-asia",
-   "cat": "general",
-   "topic": "Southeast Asia",
-   "key": "dfeb6efcc3d8c501"
-  },
-  {
-   "title": "Diplomacy and Trump branding collide at G20 summit",
-   "link": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
-   "summary": "The annual G20 Summit is taking place at the US president\u2019s South Florida golf resort, Trump National Doral Miami.",
-   "date": "2026-12-14T21:38:18+00:00",
-   "source": "BBC World",
-   "source_id": "bbc-world",
-   "cat": "global",
-   "topic": "Global event",
-   "key": "233c64a773b13c64"
-  },
-  {
-   "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-   "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-   "summary": "The NemesIIS fallout is still very much in play.",
-   "date": "2026-12-14T21:38:06+00:00",
-   "source": "Ars Technica",
-   "source_id": "ars",
-   "cat": "general",
-   "topic": "Tech/AI",
-   "key": "23e05a0a597a8d15"
-  },
-  {
-   "title": "Business Daily",
-   "link": "https://www.bbc.co.uk/sounds/play/w3ct8gry?at_medium=RSS&at_campaign=rss",
-   "summary": "Billions are left unspent on gift cards worldwide. But who profits?",
-   "date": "2026-12-14T21:30:00+00:00",
-   "source": "BBC Business",
-   "source_id": "bbc-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "1ebc2e4a51693b2b"
-  },
-  {
-   "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
-   "link": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
-   "summary": "\"The booster is meant to land with tiny residuals.\"",
-   "date": "2026-12-14T21:28:02+00:00",
-   "source": "Ars Technica",
-   "source_id": "ars",
-   "cat": "general",
-   "topic": "Tech/AI",
-   "key": "9e8863d4cbefc281"
-  },
-  {
-   "title": "Apple\u2019s messy compliance with Russia sanctions hits developers who left country",
-   "link": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
-   "summary": "Apple ignores citizenship, requires developers to remove apps to reinstate accounts.",
-   "date": "2026-12-14T21:18:21+00:00",
-   "source": "Ars Technica",
-   "source_id": "ars",
-   "cat": "general",
-   "topic": "Tech/AI",
-   "key": "f1ebaea2518b2541"
-  },
-  {
-   "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
-   "link": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
-   "summary": "The 1970s action series was a global sensation, rocketing the actor to mega-stardom.",
-   "date": "2026-12-14T21:00:25+00:00",
-   "source": "Ars Technica",
-   "source_id": "ars",
-   "cat": "general",
-   "topic": "Tech/AI",
-   "key": "78da9df4826709d9"
-  },
-  {
-   "title": "The looming shortage of astronaut transportation is no longer theoretical",
-   "link": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
-   "summary": "Only Vast Space has secured transportation for its mission to the ISS.",
-   "date": "2026-12-14T20:12:41+00:00",
-   "source": "Ars Technica",
-   "source_id": "ars",
-   "cat": "general",
-   "topic": "Tech/AI",
-   "key": "91ce356abc309e52"
-  },
-  {
-   "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
-   "link": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
-   "summary": "Tooling and permissions issues led to a delay in automated recovery.",
-   "date": "2026-12-14T19:47:27+00:00",
-   "source": "Ars Technica",
-   "source_id": "ars",
-   "cat": "general",
-   "topic": "Tech/AI",
-   "key": "70f4c0f51c62425c"
-  },
-  {
-   "title": "Are those mods California-compliant? Ars visits SEMA's emissions lab.",
-   "link": "https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab/",
-   "summary": "It even tests modded EVs to ensure their range isn't too diminished.",
-   "date": "2026-12-14T19:42:07+00:00",
-   "source": "Ars Technica",
-   "source_id": "ars",
-   "cat": "general",
-   "topic": "Tech/AI",
-   "key": "9eb59f4e64f85e3c"
-  },
-  {
-   "title": "Satellite images reveal scale of Serbia blast damage",
-   "link": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
-   "summary": "More than 2,000 buildings have been damaged or destroyed in a deadly blast at an explosives factory in Serbia, BBC Verify analysis shows.",
-   "date": "2026-12-14T18:07:22+00:00",
-   "source": "BBC World",
-   "source_id": "bbc-world",
-   "cat": "global",
-   "topic": "Global event",
-   "key": "86f3b1c17cafd4b5"
-  },
-  {
-   "title": "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement",
-   "link": "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/",
-   "summary": "Microsoft says it has fixed an issue that \"incorrectly suspended\" many players.",
-   "date": "2026-12-14T17:55:56+00:00",
-   "source": "Ars Technica",
-   "source_id": "ars",
-   "cat": "general",
-   "topic": "Tech/AI",
-   "key": "ff08fb439bf1355d"
-  },
-  {
-   "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
-   "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
-   "summary": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
-   "date": "2026-12-14T17:52:09+00:00",
-   "source": "BBC Business",
-   "source_id": "bbc-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "e208da16121f1475"
-  },
-  {
-   "title": "The Nissan Sentra review: Someone remembered how to make a good car",
-   "link": "https://arstechnica.com/cars/2026/12/thought-regular-cars-were-extinct-the-nissan-sentra-says-otherwise/",
-   "summary": "The sub-$30,000 sedan still exists, and this one is actually rather decent.",
-   "date": "2026-12-14T17:20:58+00:00",
-   "source": "Ars Technica",
-   "source_id": "ars",
-   "cat": "general",
-   "topic": "Tech/AI",
-   "key": "9a2ed3fc66e00617"
-  },
-  {
-   "title": "Billionaire Warren Buffett leaves money for his family and all long-time employees at his HQ",
-   "link": "https://www.straitstimes.com/business/billionaire-warren-buffetts-will-sets-aside-money-for-all-the-longtime-employees-at-his-hq",
-   "summary": "His assistant Debbie Bosanek will receive US$3m and long-time chief financial officer Marc Hamburg will get US$2m.",
-   "date": "2026-12-15T01:11:53+08:00",
-   "source": "Straits Times Business",
-   "source_id": "st-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "0934c69eb9bd8209"
-  },
-  {
-   "title": "Monkeys solve the \"knapsack problem\" using approaches like algorithms",
-   "link": "https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/",
-   "summary": "Evidence suggests they identify an upper bounds on the best possible result.",
-   "date": "2026-12-14T17:10:12+00:00",
-   "source": "Ars Technica",
-   "source_id": "ars",
-   "cat": "general",
-   "topic": "Tech/AI",
-   "key": "b3f576e87d6ee3e8"
-  },
-  {
-   "title": "The free Gemini Agent begins rolling out in Gemini app today",
-   "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-   "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
-   "date": "2026-12-14T17:00:04+00:00",
-   "source": "Ars Technica",
-   "source_id": "ars",
-   "cat": "general",
-   "topic": "Tech/AI",
-   "key": "1bea0156f7642239"
-  },
-  {
-   "title": "SIA extends Singapore-Dubai flight cancellations to May 2027",
-   "link": "https://www.straitstimes.com/singapore/sia-extends-singapore-dubai-flight-cancellations-to-march-27-2027",
-   "summary": "Travel to the region has been disrupted since the Iran war broke out in February.",
-   "date": "2026-12-15T00:03:57+08:00",
-   "source": "Straits Times Singapore",
-   "source_id": "st-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "7d6e480b5768b300"
-  },
-  {
-   "title": "Trade wars, real wars and the economics of the G20",
-   "link": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
-   "summary": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
-   "date": "2026-12-14T15:44:55+00:00",
-   "source": "BBC Business",
-   "source_id": "bbc-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "99e54134509f1557"
-  },
-  {
-   "title": "\"Zombie Planets\" appear to harbor life, but that may be an illusion",
-   "link": "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
-   "summary": "New study casts doubt on how we read atmospheric gases to find extraterrestrial life.",
-   "date": "2026-12-14T15:38:29+00:00",
-   "source": "Ars Technica",
-   "source_id": "ars",
-   "cat": "general",
-   "topic": "Tech/AI",
-   "key": "915bbf318b1cf463"
-  },
-  {
-   "title": "S\u2019pore\u2019s public accounts watchdog calls for measurable outcomes when addressing audit issues",
-   "link": "https://www.straitstimes.com/singapore/politics/spores-public-accounts-watchdog-calls-for-measurable-outcomes-when-addressing-audit-issues",
-   "summary": "The Public Accounts Committee recommended the Government consider a structured risk framework to measure progress.",
-   "date": "2026-12-14T23:12:49+08:00",
-   "source": "Straits Times Singapore",
-   "source_id": "st-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "8afbc78e7c704147"
-  },
-  {
-   "title": "The Soviet space program was born there\u2014now it's part of NASA's new Moon program",
-   "link": "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/",
-   "summary": "\"We look forward to working with NASA.\"",
-   "date": "2026-12-14T14:59:03+00:00",
-   "source": "Ars Technica",
-   "source_id": "ars",
-   "cat": "general",
-   "topic": "Tech/AI",
-   "key": "d024a481af4ecb32"
-  },
-  {
-   "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
-   "link": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
-   "summary": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
-   "date": "2026-12-14T14:56:59+00:00",
-   "source": "BBC World",
-   "source_id": "bbc-world",
-   "cat": "global",
-   "topic": "Global event",
-   "key": "380ef4ad690f8c5a"
-  },
-  {
-   "title": "Over 47,800 Parking.sg session records accessed in data breach; personal, payment details safe",
-   "link": "https://www.straitstimes.com/singapore/over-47800-parking-sg-session-records-accessed-in-data-breach-personal-payment-details-safe",
-   "summary": "Those potentially affected include motorists who had a parking session between midnight and 7.59pm on Dec 12.",
-   "date": "2026-12-14T22:46:51+08:00",
-   "source": "Straits Times Singapore",
-   "source_id": "st-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "9eaa58a201ea17b6"
-  },
-  {
-   "title": "What's happening with BP's sell-off in the North Sea?",
-   "link": "https://www.bbc.co.uk/news/videos/cm5y15w1x743o?at_medium=RSS&at_campaign=rss",
-   "summary": "BP agrees $3.6bn deal to exit North Sea after 60 years. But what could it mean?",
-   "date": "2026-12-14T14:38:35+00:00",
-   "source": "BBC Business",
-   "source_id": "bbc-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "a0ccd885a0d809f5"
-  },
-  {
-   "title": "Micron, Apple and Visa record nearly US$12 billion in Singapore top-up tax charges",
-   "link": "https://www.straitstimes.com/business/micron-apple-and-visa-record-nearly-us12-billion-in-singapore-top-up-tax-charges",
-   "summary": "Singapore\u2019s 15% minimum tax is raising revenue from big MNCs and reducing the value of long-used tax incentives.",
-   "date": "2026-12-14T22:10:00+08:00",
-   "source": "Straits Times Business",
-   "source_id": "st-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "b771bbf0652b6ad0"
-  },
-  {
-   "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-   "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-   "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
-   "date": "2026-12-14T12:53:07+00:00",
-   "source": "BBC Business",
-   "source_id": "bbc-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "cc6d95b2bcc4f9b6"
-  },
-  {
-   "title": "Nithya Priyan School of Yoga to close after nine years",
-   "link": "https://www.straitstimes.com/singapore/nithya-priyan-school-of-yoga-to-close-after-nine-years",
-   "summary": "No final closure date has been set, though the studio said it hopes to run classes until the end of January.",
-   "date": "2026-12-14T20:35:00+08:00",
-   "source": "Straits Times Singapore",
-   "source_id": "st-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "61c3ef25a0ecc003"
-  },
-  {
-   "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-   "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-   "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
-   "date": "2026-12-14T12:31:22+00:00",
-   "source": "BBC Business",
-   "source_id": "bbc-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "dfc3c1e1bf1d5c8b"
-  },
-  {
-   "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
-   "link": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
-   "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
-   "date": "2026-12-14T12:00:59+00:00",
-   "source": "Ars Technica",
-   "source_id": "ars",
-   "cat": "general",
-   "topic": "Tech/AI",
-   "key": "c1ef8c1715ffda79"
-  },
-  {
-   "title": "Adding immunotherapy to chemotherapy improves outcomes for operable gastric cancer patients",
-   "link": "https://www.straitstimes.com/singapore/health/adding-immunotherapy-to-chemotherapy-improves-outcomes-in-operable-gastric-cancer-patients",
-   "summary": "One patient was discharged 10 days after having his entire stomach removed.",
-   "date": "2026-12-14T19:33:00+08:00",
-   "source": "Straits Times Singapore",
-   "source_id": "st-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "a68c4ed023413c3b"
-  },
-  {
-   "title": "The Cost of Not Asking",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43186269/?utm_source=MorningBriefingBot&utm_medium=rss&utm_campaign=None&utm_content=1B98O_JcD-BEUF2g7MAd73PYA88BW_yeqwJsyd1qGM6vGTdoWh&fc=None&ff=20261215110627&v=2.20.2",
-   "summary": "No abstract",
-   "date": "2026-12-14T06:00:00-05:00",
-   "source": "Annals of Internal Medicine (via PubMed)",
-   "source_id": "annals",
-   "cat": "medical",
-   "topic": "General medicine",
-   "key": "bac7bee80e809934"
-  },
-  {
-   "title": "Proximity",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43186268/?utm_source=MorningBriefingBot&utm_medium=rss&utm_campaign=None&utm_content=1B98O_JcD-BEUF2g7MAd73PYA88BW_yeqwJsyd1qGM6vGTdoWh&fc=None&ff=20261215110627&v=2.20.2",
-   "summary": "No abstract",
-   "date": "2026-12-14T06:00:00-05:00",
-   "source": "Annals of Internal Medicine (via PubMed)",
-   "source_id": "annals",
-   "cat": "medical",
-   "topic": "General medicine",
-   "key": "540af0547f3117aa"
-  },
-  {
-   "title": "Annals On Call - Iron Deficiency in Women",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43186267/?utm_source=MorningBriefingBot&utm_medium=rss&utm_campaign=None&utm_content=1B98O_JcD-BEUF2g7MAd73PYA88BW_yeqwJsyd1qGM6vGTdoWh&fc=None&ff=20261215110627&v=2.20.2",
-   "summary": "No abstract",
-   "date": "2026-12-14T06:00:00-05:00",
-   "source": "Annals of Internal Medicine (via PubMed)",
-   "source_id": "annals",
-   "cat": "medical",
-   "topic": "General medicine",
-   "key": "1807556e2c6d9f5f"
-  },
-  {
-   "title": "Under the Tractor",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43186266/?utm_source=MorningBriefingBot&utm_medium=rss&utm_campaign=None&utm_content=1B98O_JcD-BEUF2g7MAd73PYA88BW_yeqwJsyd1qGM6vGTdoWh&fc=None&ff=20261215110627&v=2.20.2",
-   "summary": "No abstract",
-   "date": "2026-12-14T06:00:00-05:00",
-   "source": "Annals of Internal Medicine (via PubMed)",
-   "source_id": "annals",
-   "cat": "medical",
-   "topic": "General medicine",
-   "key": "adc1ad0c863ab0c8"
-  },
-  {
-   "title": "Annals Consult Guys - Coronary Artery Calcification in a 60-Year-Old Athlete",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43186265/?utm_source=MorningBriefingBot&utm_medium=rss&utm_campaign=None&utm_content=1B98O_JcD-BEUF2g7MAd73PYA88BW_yeqwJsyd1qGM6vGTdoWh&fc=None&ff=20261215110627&v=2.20.2",
-   "summary": "No abstract",
-   "date": "2026-12-14T06:00:00-05:00",
-   "source": "Annals of Internal Medicine (via PubMed)",
-   "source_id": "annals",
-   "cat": "medical",
-   "topic": "General medicine",
-   "key": "0656d3565e7b0b67"
-  },
-  {
-   "title": "Primary Care Physician Time Spent in Patient Care",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43186264/?utm_source=MorningBriefingBot&utm_medium=rss&utm_campaign=None&utm_content=1B98O_JcD-BEUF2g7MAd73PYA88BW_yeqwJsyd1qGM6vGTdoWh&fc=None&ff=20261215110627&v=2.20.2",
-   "summary": "No abstract",
-   "date": "2026-12-14T06:00:00-05:00",
-   "source": "Annals of Internal Medicine (via PubMed)",
-   "source_id": "annals",
-   "cat": "medical",
-   "topic": "General medicine",
-   "key": "aaf6b9465c6ccb30"
-  },
-  {
-   "title": "Artificial Intelligence-Assisted Data Extraction With a Large Language Model",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43186262/?utm_source=MorningBriefingBot&utm_medium=rss&utm_campaign=None&utm_content=1B98O_JcD-BEUF2g7MAd73PYA88BW_yeqwJsyd1qGM6vGTdoWh&fc=None&ff=20261215110627&v=2.20.2",
-   "summary": "No abstract",
-   "date": "2026-12-14T06:00:00-05:00",
-   "source": "Annals of Internal Medicine (via PubMed)",
-   "source_id": "annals",
-   "cat": "medical",
-   "topic": "General medicine",
-   "key": "49a172a78f47a5cb"
-  },
-  {
-   "title": "Annals for Educators - December 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43186261/?utm_source=MorningBriefingBot&utm_medium=rss&utm_campaign=None&utm_content=1B98O_JcD-BEUF2g7MAd73PYA88BW_yeqwJsyd1qGM6vGTdoWh&fc=None&ff=20261215110627&v=2.20.2",
-   "summary": "No abstract",
-   "date": "2026-12-14T06:00:00-05:00",
-   "source": "Annals of Internal Medicine (via PubMed)",
-   "source_id": "annals",
-   "cat": "medical",
-   "topic": "General medicine",
-   "key": "7321fc8aaac200b3"
-  },
-  {
-   "title": "Peeking Through",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43186259/?utm_source=MorningBriefingBot&utm_medium=rss&utm_campaign=None&utm_content=1B98O_JcD-BEUF2g7MAd73PYA88BW_yeqwJsyd1qGM6vGTdoWh&fc=None&ff=20261215110627&v=2.20.2",
-   "summary": "No abstract",
-   "date": "2026-12-14T06:00:00-05:00",
-   "source": "Annals of Internal Medicine (via PubMed)",
-   "source_id": "annals",
-   "cat": "medical",
-   "topic": "General medicine",
-   "key": "11bf9bae0150b8ac"
-  },
-  {
-   "title": "The Super El Ni\u00f1o of Primary Care",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43186258/?utm_source=MorningBriefingBot&utm_medium=rss&utm_campaign=None&utm_content=1B98O_JcD-BEUF2g7MAd73PYA88BW_yeqwJsyd1qGM6vGTdoWh&fc=None&ff=20261215110627&v=2.20.2",
-   "summary": "No abstract",
-   "date": "2026-12-14T06:00:00-05:00",
-   "source": "Annals of Internal Medicine (via PubMed)",
-   "source_id": "annals",
-   "cat": "medical",
-   "topic": "General medicine",
-   "key": "ef0a913dfda89732"
-  },
-  {
-   "title": "Practical Magic",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43186256/?utm_source=MorningBriefingBot&utm_medium=rss&utm_campaign=None&utm_content=1B98O_JcD-BEUF2g7MAd73PYA88BW_yeqwJsyd1qGM6vGTdoWh&fc=None&ff=20261215110627&v=2.20.2",
-   "summary": "No abstract",
-   "date": "2026-12-14T06:00:00-05:00",
-   "source": "Annals of Internal Medicine (via PubMed)",
-   "source_id": "annals",
-   "cat": "medical",
-   "topic": "General medicine",
-   "key": "6b17b818f1c8652c"
-  },
-  {
-   "title": "Correction: Alcohol Use Between 2018 and 2024: A National Cross-Sectional Study",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43186247/?utm_source=MorningBriefingBot&utm_medium=rss&utm_campaign=None&utm_content=1B98O_JcD-BEUF2g7MAd73PYA88BW_yeqwJsyd1qGM6vGTdoWh&fc=None&ff=20261215110627&v=2.20.2",
-   "summary": "No abstract",
-   "date": "2026-12-14T06:00:00-05:00",
-   "source": "Annals of Internal Medicine (via PubMed)",
-   "source_id": "annals",
-   "cat": "medical",
-   "topic": "General medicine",
-   "key": "6149f7799bfb22a2"
-  },
-  {
-   "title": "A new definition of acute-on-chronic liver failure",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43186246/?utm_source=MorningBriefingBot&utm_medium=rss&utm_campaign=None&utm_content=1B98O_JcD-BEUF2g7MAd73PYA88BW_yeqwJsyd1qGM6vGTdoWh&fc=None&ff=20261215110627&v=2.20.2",
-   "summary": "No abstract",
-   "date": "2026-12-14T06:00:00-05:00",
-   "source": "Annals of Internal Medicine (via PubMed)",
-   "source_id": "annals",
-   "cat": "medical",
-   "topic": "General medicine",
-   "key": "75a47723c578b45f"
-  },
-  {
-   "title": "Quality Indicators and Core Performance Measures for Cancer Screening: A Critical Appraisal by the American College of Physicians",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43186245/?utm_source=MorningBriefingBot&utm_medium=rss&utm_campaign=None&utm_content=1B98O_JcD-BEUF2g7MAd73PYA88BW_yeqwJsyd1qGM6vGTdoWh&fc=None&ff=20261215110627&v=2.20.2",
-   "summary": "Cancer screening is a vital component of early detection, diagnosis, and timely management that can significantly lower morbidity and mortality rates for some types of cancer. Numerous performance measures are currently used to assess cancer screening. The American College of Physicians (ACP) supports the utilization of performance measures to enhance patient care. ACP believes performance measures should be considered for inclusion in reporting, accountability, or payment programs only if they...",
-   "date": "2026-12-14T06:00:00-05:00",
-   "source": "Annals of Internal Medicine (via PubMed)",
-   "source_id": "annals",
-   "cat": "medical",
-   "topic": "General medicine",
-   "key": "da0797da225ef52b"
-  },
-  {
-   "title": "Efficacy of Arch Contouring Foot Orthoses for Midfoot Osteoarthritis : A Randomized Controlled Trial",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43186244/?utm_source=MorningBriefingBot&utm_medium=rss&utm_campaign=None&utm_content=1B98O_JcD-BEUF2g7MAd73PYA88BW_yeqwJsyd1qGM6vGTdoWh&fc=None&ff=20261215110627&v=2.20.2",
-   "summary": "CONCLUSION: Prefabricated molded inserts did not provide additional pain reduction over flat sham inserts and were associated with a higher risk for nonserious adverse events. This trial does not support the use of this type of insert for midfoot osteoarthritis.",
-   "date": "2026-12-14T06:00:00-05:00",
-   "source": "Annals of Internal Medicine (via PubMed)",
-   "source_id": "annals",
-   "cat": "medical",
-   "topic": "General medicine",
-   "key": "8859ba2535df709e"
-  },
-  {
-   "title": "National Trends in Screening for Health-Related Social Needs Among U.S. Adults",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43186243/?utm_source=MorningBriefingBot&utm_medium=rss&utm_campaign=None&utm_content=1B98O_JcD-BEUF2g7MAd73PYA88BW_yeqwJsyd1qGM6vGTdoWh&fc=None&ff=20261215110627&v=2.20.2",
-   "summary": "No abstract",
-   "date": "2026-12-14T06:00:00-05:00",
-   "source": "Annals of Internal Medicine (via PubMed)",
-   "source_id": "annals",
-   "cat": "medical",
-   "topic": "General medicine",
-   "key": "1480e440d4e4eb76"
-  },
-  {
-   "title": "Arch Contouring Foot Orthoses for Midfoot Osteoarthritis",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43186242/?utm_source=MorningBriefingBot&utm_medium=rss&utm_campaign=None&utm_content=1B98O_JcD-BEUF2g7MAd73PYA88BW_yeqwJsyd1qGM6vGTdoWh&fc=None&ff=20261215110627&v=2.20.2",
-   "summary": "No abstract",
-   "date": "2026-12-14T06:00:00-05:00",
-   "source": "Annals of Internal Medicine (via PubMed)",
-   "source_id": "annals",
-   "cat": "medical",
-   "topic": "General medicine",
-   "key": "b9c41592e0d2ea94"
-  },
-  {
-   "title": "Anesthesia Dreaming in the Operating Room: Reply",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43186127/?utm_source=MorningBriefingBot&utm_medium=rss&utm_campaign=None&utm_content=1tKhRtdb-g-omBGEYFXdvuuSbbs6pk9Jw7oyza9Osq8sfC79dg&fc=None&ff=20261215110628&v=2.20.2",
-   "summary": "No abstract",
-   "date": "2026-12-14T06:00:00-05:00",
-   "source": "Anesthesiology (via PubMed)",
-   "source_id": "anesthesiology",
-   "cat": "medical",
-   "topic": "Anaesthesia",
-   "key": "c9c14a3f32879e84"
-  },
-  {
-   "title": "Anesthesia Dreaming in the Operating Room: Comment",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43186126/?utm_source=MorningBriefingBot&utm_medium=rss&utm_campaign=None&utm_content=1tKhRtdb-g-omBGEYFXdvuuSbbs6pk9Jw7oyza9Osq8sfC79dg&fc=None&ff=20261215110628&v=2.20.2",
-   "summary": "No abstract",
-   "date": "2026-12-14T06:00:00-05:00",
-   "source": "Anesthesiology (via PubMed)",
-   "source_id": "anesthesiology",
-   "cat": "medical",
-   "topic": "Anaesthesia",
-   "key": "2f8359f213821c80"
-  },
-  {
-   "title": "Deep Spinal Infection after Epidural Injection: Reply",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43186112/?utm_source=MorningBriefingBot&utm_medium=rss&utm_campaign=None&utm_content=1tKhRtdb-g-omBGEYFXdvuuSbbs6pk9Jw7oyza9Osq8sfC79dg&fc=None&ff=20261215110628&v=2.20.2",
-   "summary": "No abstract",
-   "date": "2026-12-14T06:00:00-05:00",
-   "source": "Anesthesiology (via PubMed)",
-   "source_id": "anesthesiology",
-   "cat": "medical",
-   "topic": "Anaesthesia",
-   "key": "79830c8647d74285"
-  },
-  {
-   "title": "Deep Spinal Infection after Epidural Injection: Comment",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43186111/?utm_source=MorningBriefingBot&utm_medium=rss&utm_campaign=None&utm_content=1tKhRtdb-g-omBGEYFXdvuuSbbs6pk9Jw7oyza9Osq8sfC79dg&fc=None&ff=20261215110628&v=2.20.2",
-   "summary": "No abstract",
-   "date": "2026-12-14T06:00:00-05:00",
-   "source": "Anesthesiology (via PubMed)",
-   "source_id": "anesthesiology",
-   "cat": "medical",
-   "topic": "Anaesthesia",
-   "key": "c4f5017070592e4e"
-  },
-  {
-   "title": "Recovery Room Monitoring Predicts Delirium: Comment",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43186000/?utm_source=MorningBriefingBot&utm_medium=rss&utm_campaign=None&utm_content=1tKhRtdb-g-omBGEYFXdvuuSbbs6pk9Jw7oyza9Osq8sfC79dg&fc=None&ff=20261215110628&v=2.20.2",
-   "summary": "No abstract",
-   "date": "2026-12-14T06:00:00-05:00",
-   "source": "Anesthesiology (via PubMed)",
-   "source_id": "anesthesiology",
-   "cat": "medical",
-   "topic": "Anaesthesia",
-   "key": "51a55735f0adbbbe"
-  },
-  {
-   "title": "Postoperative Opioid Prescribing Patterns and Opioid Use Disorder Incidence after Major Surgery",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43185931/?utm_source=MorningBriefingBot&utm_medium=rss&utm_campaign=None&utm_content=1tKhRtdb-g-omBGEYFXdvuuSbbs6pk9Jw7oyza9Osq8sfC79dg&fc=None&ff=20261215110628&v=2.20.2",
-   "summary": "No abstract",
-   "date": "2026-12-14T06:00:00-05:00",
-   "source": "Anesthesiology (via PubMed)",
-   "source_id": "anesthesiology",
-   "cat": "medical",
-   "topic": "Anaesthesia",
-   "key": "383dfe76201010f0"
-  },
-  {
-   "title": "Awake Tracheal Intubation: A Narrative Review",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43185912/?utm_source=MorningBriefingBot&utm_medium=rss&utm_campaign=None&utm_content=1tKhRtdb-g-omBGEYFXdvuuSbbs6pk9Jw7oyza9Osq8sfC79dg&fc=None&ff=20261215110628&v=2.20.2",
-   "summary": "Awake tracheal intubation (ATI) is a well-established component of airway management, but there is uncertainty regarding ideal techniques for oxygenation, topicalization, sedation, and procedural performance. This review therefore assessed contemporary literature to establish current best practices. The review found that a number of strategies could be used with acceptable safety and efficacy. High-flow nasal oxygen has particular benefits for ATI, and avoiding invasive nerve block techniques is...",
-   "date": "2026-12-14T06:00:00-05:00",
-   "source": "Anesthesiology (via PubMed)",
-   "source_id": "anesthesiology",
-   "cat": "medical",
-   "topic": "Anaesthesia",
-   "key": "a0de3e7694f71e18"
-  },
-  {
-   "title": "Poorly Adherent Cerebral Oximetry Sensor Mimicking Progressive Unilateral Desaturation",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43183148/?utm_source=MorningBriefingBot&utm_medium=rss&utm_campaign=None&utm_content=1tKhRtdb-g-omBGEYFXdvuuSbbs6pk9Jw7oyza9Osq8sfC79dg&fc=None&ff=20261215110628&v=2.20.2",
-   "summary": "No abstract",
-   "date": "2026-12-14T06:00:00-05:00",
-   "source": "Anesthesiology (via PubMed)",
-   "source_id": "anesthesiology",
-   "cat": "medical",
-   "topic": "Anaesthesia",
-   "key": "1abce25029c4fd9e"
-  },
-  {
-   "title": "Two students arrested for suspected drug offences; CNB warns against ordering drugs online",
-   "link": "https://www.straitstimes.com/singapore/two-students-arrested-for-suspected-drug-offences-cnb-warns-against-ordering-drugs-online",
-   "summary": "The CNB warned that ordering drugs online does not make one anonymous.",
-   "date": "2026-12-14T19:00:00+08:00",
-   "source": "Straits Times Singapore",
-   "source_id": "st-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "ce5ad6e023a1bccd"
-  },
-  {
-   "title": "IndiGo flights resume after Microsoft outage sparks chaos in India",
-   "link": "https://www.channelnewsasia.com/asia/indigo-flights-resume-after-microsoft-outage-sparks-chaos-in-india-6714926",
-   "summary": "The disruption brought operations at the no-frills carrier to a near standstill for several hours, with long queues forming at airport counters.",
-   "date": "2026-12-14T18:48:00+08:00",
-   "source": "CNA Asia",
-   "source_id": "cna-asia",
-   "cat": "general",
-   "topic": "Southeast Asia",
-   "key": "d50e7f30e4eed0f8"
-  },
-  {
-   "title": "Relief for business costs, rents top Singapore manufacturers\u2019 wish list for Budget 2027",
-   "link": "https://www.straitstimes.com/business/business-cost-rental-reliefs-top-singapore-manufacturers-wish-list-for-budget-2027",
-   "summary": "Half the companies surveyed by SMF said manpower was their single-largest cost pressure.",
-   "date": "2026-12-14T18:35:00+08:00",
-   "source": "Straits Times Business",
-   "source_id": "st-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "e49c4838f957a8a1"
-  },
-  {
-   "title": "Former master franchisee for Chagee in Singapore in legal dispute over sub-licence agreement",
-   "link": "https://www.straitstimes.com/singapore/courts-crime/former-master-franchisee-for-chagee-in-singapore-in-legal-dispute-over-sub-licence-agreement",
-   "summary": "The claimants claimed they were held \u201chostage\u201d in signing the Ampstea agreements.",
-   "date": "2026-12-14T18:33:49+08:00",
-   "source": "Straits Times Singapore",
-   "source_id": "st-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "3c39a852e48dba52"
-  },
-  {
-   "title": "Leukemia-Restricted FOLR1 CAR T Cells for Acute Myeloid Leukemia",
-   "link": "https://www.nejm.org/doi/full/10.1056/NEJMc2612743?af=R&rss=currentIssue",
-   "summary": "New England Journal of Medicine, Ahead of Print.",
-   "date": "2026-12-14T10:30:00+00:00",
-   "source": "NEJM",
-   "source_id": "nejm",
-   "cat": "medical",
-   "topic": "General medicine",
-   "key": "f0d95cb74f0b175e"
-  },
-  {
-   "title": "Samsung Electro-Mechanics faces new competition in AI chip glass substrates",
-   "link": "https://www.straitstimes.com/business/samsung-electro-mechanics-faces-new-competition-in-ai-chip-glass-substrates",
-   "summary": "Broadcom has reportedly been working with Samsung Electro-Mechanics to develop glass substrates.",
-   "date": "2026-12-14T18:15:00+08:00",
-   "source": "Straits Times Business",
-   "source_id": "st-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "4dc35035dc389cd1"
-  },
-  {
-   "title": "Driver taken to hospital after multi-vehicle accident on CTE leaves car on its side",
-   "link": "https://www.straitstimes.com/singapore/driver-taken-to-hospital-after-multi-vehicle-accident-on-cte-leaves-car-on-its-side",
-   "summary": "One person was taken to hospital and four others had minor injuries.",
-   "date": "2026-12-14T18:05:00+08:00",
-   "source": "Straits Times Singapore",
-   "source_id": "st-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "48c0961d37ac2be9"
-  },
-  {
-   "title": "Asian stocks start week on front foot as tech leads gains",
-   "link": "https://www.straitstimes.com/business/asian-stocks-start-week-on-front-foot-as-tech-leads-gains",
-   "summary": "Investors picked up bargains following recent volatility in tech stocks, though lingering worries about the AI boom tempered gains.",
-   "date": "2026-12-14T17:50:00+08:00",
-   "source": "Straits Times Business",
-   "source_id": "st-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "60500e4197e12e3a"
-  },
-  {
-   "title": "Man gets 2 weeks\u2019 jail for assaulting girlfriend\u2019s 10-year-old son",
-   "link": "https://www.straitstimes.com/singapore/courts-crime/man-gets-2-weeks-jail-for-assaulting-girlfriends-10-year-old-son",
-   "summary": "The man attacked the victim after he saw him throwing a ball at his own son.",
-   "date": "2026-12-14T17:35:40+08:00",
-   "source": "Straits Times Singapore",
-   "source_id": "st-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "7f7a7a616553b245"
-  },
-  {
-   "title": "Thai Airways set to appoint its first female CEO: Local media reports",
-   "link": "https://www.straitstimes.com/business/thai-airways-set-to-appoint-its-first-female-ceo-local-media-report",
-   "summary": "Varangkana Luerojvong is being backed for the post after 30 years with the flag carrier.",
-   "date": "2026-12-14T17:03:00+08:00",
-   "source": "Straits Times Business",
-   "source_id": "st-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "685ebc9a221ba3af"
-  },
-  {
-   "title": "New vogue: Young Singaporean creators turn to zines to capture feelings of everyday life",
-   "link": "https://www.straitstimes.com/singapore/community/new-vogue-young-singaporean-creators-turn-to-zines-to-capture-feelings-of-everyday-life",
-   "summary": "Their zines cover topics like memories of a Sengkang mall and material culture.",
-   "date": "2026-12-14T17:00:00+08:00",
-   "source": "Straits Times Singapore",
-   "source_id": "st-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "8867c2c6b24f74b6"
-  },
-  {
-   "title": "MAS introduces simplified advisory framework to facilitate purchase of basic insurance protection",
-   "link": "https://www.straitstimes.com/business/mas-introduces-simplified-advisory-framework-to-facilitate-purchase-of-basic-insurance-protection",
-   "summary": "The recommendations are based on MoneySense\u2019s Your Financial Basics guide.",
-   "date": "2026-12-14T16:16:00+08:00",
-   "source": "Straits Times Business",
-   "source_id": "st-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "65b0971da530f1b3"
-  },
-  {
-   "title": "Britain looks to India, China to boost tourism beyond London",
-   "link": "https://www.channelnewsasia.com/world/britain-chinese-indian-travellers-uk-tourism-london-visitors-6714621",
-   "summary": "Long-haul visitor numbers to Britain fell an estimated 7 per cent in the first half of 2026.",
-   "date": "2026-12-14T16:08:00+08:00",
-   "source": "CNA Asia",
-   "source_id": "cna-asia",
-   "cat": "general",
-   "topic": "Southeast Asia",
-   "key": "98c4771c5119e10c"
-  },
-  {
-   "title": "Malaysian singers Hael Husaini and Dayang Nurfaizah confirm marriage after months of speculation",
-   "link": "https://www.channelnewsasia.com/lifestyle/entertainment/hael-husaini-dayang-nurfaizah-marriage-wedding-2026-6714566",
-   "summary": "They tied the knot on Jun 12 but only made their marriage public on Dec 13.",
-   "date": "2026-12-14T15:58:04+08:00",
-   "source": "CNA Asia",
-   "source_id": "cna-asia",
-   "cat": "general",
-   "topic": "Southeast Asia",
-   "key": "fe178c73e62a902c"
-  },
-  {
-   "title": "Vietnam announces Boeing deals, approval of Trump Tower ahead of US trade agreement",
-   "link": "https://www.channelnewsasia.com/asia/vietnam-boeing-airline-deals-trump-tower-6714371",
-   "summary": "The Boeing deals include an order by Sun PhuQuoc Airways for up to 20 jets with a list price of US$19.5 billion and a US$3.3 billion agreement by Vietnam Airlines to lease 19 aircraft.",
-   "date": "2026-12-14T15:48:16+08:00",
-   "source": "CNA Asia",
-   "source_id": "cna-asia",
-   "cat": "general",
-   "topic": "Southeast Asia",
-   "key": "665e68e24157dbeb"
-  },
-  {
-   "title": "Sembcorp to acquire minority stake in Thai energy company B.Grimm Power for $441 million",
-   "link": "https://www.straitstimes.com/business/sembcorp-to-acquire-minority-stake-in-thai-energy-company-b-grimm-power-for-441-million",
-   "summary": "According to a company statement, the deal will likely be completed in the first half of 2027.",
-   "date": "2026-12-14T15:26:00+08:00",
-   "source": "Straits Times Business",
-   "source_id": "st-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "1a70f3441b8e91ab"
-  },
-  {
-   "title": "Doubt abounds in Asia\u2019s once-hot AI trade as governments step in",
-   "link": "https://www.straitstimes.com/business/doubt-abounds-in-asias-once-hot-ai-trade-as-governments-step-in",
-   "summary": "South Korea\u2019s KOSPI, a barometer for regional AI trade, doubled in the first half of 2026 but has since lost 40%.",
-   "date": "2026-12-14T15:25:00+08:00",
-   "source": "Straits Times Business",
-   "source_id": "st-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "f3a859889cde77b1"
-  },
-  {
-   "title": "India coal mine explosion kills two and leaves at least 53 workers trapped",
-   "link": "https://www.channelnewsasia.com/asia/india-coal-mine-explosion-west-bengal-6714236",
-   "summary": "Authorities say high carbon monoxide concentrations and elevated explosive gas levels were hampering rescue efforts.",
-   "date": "2026-12-14T14:54:00+08:00",
-   "source": "CNA Asia",
-   "source_id": "cna-asia",
-   "cat": "general",
-   "topic": "Southeast Asia",
-   "key": "4b319891f9e3e49e"
-  },
-  {
-   "title": "Man charged over driving deregistered car in Woodlands on 11 occasions in two months",
-   "link": "https://www.straitstimes.com/singapore/courts-crime/man-charged-for-driving-deregistered-car-in-woodlands-on-11-occasions-in-two-months",
-   "summary": "Lionel Heng Jia Hao, 36, faces 33 charges for using the vehicle 11 times in February and March.",
-   "date": "2026-12-14T14:39:56+08:00",
-   "source": "Straits Times Singapore",
-   "source_id": "st-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "2328c18d394d4e84"
-  },
-  {
-   "title": "Dozens of sea turtles wash up dead on Philippine shores",
-   "link": "https://www.channelnewsasia.com/asia/dozens-sea-turtles-wash-up-dead-philippines-6714441",
-   "summary": "",
-   "date": "2026-12-14T14:39:00+08:00",
-   "source": "CNA Asia",
-   "source_id": "cna-asia",
-   "cat": "general",
-   "topic": "Southeast Asia",
-   "key": "cbdef3771e853885"
-  },
-  {
-   "title": "HSA warns against taking product found to contain potent ingredients",
-   "link": "https://www.straitstimes.com/singapore/hsa-warns-against-product-found-to-contain-potent-ingredients",
-   "summary": "All sellers and suppliers must ensure they stop selling the product, the authority says.",
-   "date": "2026-12-14T14:35:00+08:00",
-   "source": "Straits Times Singapore",
-   "source_id": "st-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "7d7b6114e642ee7a"
-  },
-  {
-   "title": "SingPost street posting boxes to be upgraded to accept shoebox-size parcels",
-   "link": "https://www.straitstimes.com/singapore/singpost-street-posting-boxes-to-be-upgraded-to-accept-shoebox-sized-parcels",
-   "summary": "A wider drop-off slot will accept parcels up to 26cm by 13cm.",
-   "date": "2026-12-14T14:30:00+08:00",
-   "source": "Straits Times Singapore",
-   "source_id": "st-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "63accc96cd4a8013"
-  },
-  {
-   "title": "Amazon Web Services looks to add 100MW of data centre capacity in Singapore",
-   "link": "https://www.straitstimes.com/tech/aws-looks-to-add-100mw-of-new-data-centre-capacity-in-singapore",
-   "summary": "The move will boost Singapore\u2019s position as a trusted hub for deploying advanced AI and chip tech.",
-   "date": "2026-12-14T14:02:41+08:00",
-   "source": "Straits Times Singapore",
-   "source_id": "st-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "aa74ab8194f12382"
-  },
-  {
-   "title": "10-cent coin found in stomach of dwarf caiman at Mandai Wildlife Reserve",
-   "link": "https://www.straitstimes.com/singapore/10-cent-coin-found-in-stomach-of-dwarf-caiman-at-mandai-wildlife-reserve",
-   "summary": "The coin was retrieved from the animal through gastroscopy, removing the need for any surgery.",
-   "date": "2026-12-14T13:38:44+08:00",
-   "source": "Straits Times Singapore",
-   "source_id": "st-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "30bc69738ab1cea1"
-  },
-  {
-   "title": "Car driver under the influence of \u2018intoxicating substance\u2019 arrested after accident in Bugis",
-   "link": "https://www.straitstimes.com/singapore/car-driver-under-the-influence-of-intoxicating-substance-arrested-after-accident-in-bugis",
-   "summary": "The car was believed to have skidded and mounted a road divider.",
-   "date": "2026-12-14T13:10:00+08:00",
-   "source": "Straits Times Singapore",
-   "source_id": "st-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "feb963042b9a14c6"
-  },
-  {
-   "title": "B. Braun Medical Inc. Issues Nationwide Recall of Certain B3 Low Volume Bloodlines Due to Potential Blood Leakage",
-   "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/b-braun-medical-inc-issues-nationwide-recall-certain-b3-low-volume-bloodlines-due-potential-blood",
-   "summary": "FOR IMMEDIATE RELEASE \u2013 December 14, 2026\u2013 Bethlehem, PA, B. Braun Medical Inc. is recalling 11 lots of B3 Low Volume Bloodlines, product codes B3-3632M3705 (Low Vol, No Chamber 2.6mm Pump Segment) and B3-4630M4705 (Low Vol, No Chamber 4.8mm Pump Segment), to the hospital/healthcare facility level",
-   "date": "2026-12-14T00:00:00-05:00",
-   "source": "FDA MedWatch safety alerts",
-   "source_id": "fda-medwatch",
-   "cat": "safety",
-   "topic": "General medicine",
-   "key": "fe172d74a947a4f9"
-  },
-  {
-   "title": "WhatsApp and other Meta service disruptions resolved after outage affects thousands of S\u2019pore users",
-   "link": "https://www.straitstimes.com/singapore/whatsapp-users-report-service-outage-facebook-instagram-muse-reportedly-affected-too",
-   "summary": "Meta\u2019s status page marked all previously affected services as resolved as at 3.35pm.",
-   "date": "2026-12-14T12:58:06+08:00",
-   "source": "Straits Times Singapore",
-   "source_id": "st-sg",
-   "cat": "general",
-   "topic": "Singapore",
-   "key": "2ef2cb6c0651a9cd"
-  },
-  {
-   "title": "Anthropic boss says 'we don't know how' AI models work",
-   "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
-   "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
-   "date": "2026-12-14T04:45:19+00:00",
-   "source": "BBC Business",
-   "source_id": "bbc-biz",
-   "cat": "general",
-   "topic": "Markets",
-   "key": "8b234aed04f720de"
-  },
-  {
-   "title": "IndiGo cancels about 270 flights amid Microsoft outage, says systems back up",
-   "link": "https://www.channelnewsasia.com/asia/indigo-cancels-about-270-flights-amid-microsoft-outage-says-systems-back-up-6714221",
-   "summary": "The global Microsoft service outage disrupted some of the airline's systems and online services, affecting about 12 per cent of its daily flight operations. IndiGo did not say whether it expected further cancellations.",
-   "date": "2026-12-14T12:26:00+08:00",
-   "source": "CNA Asia",
-   "source_id": "cna-asia",
-   "cat": "general",
-   "topic": "Southeast Asia",
-   "key": "9bf463cf8a7c24d3"
-  },
-  {
-   "title": "15 December 2026 15 December 2026 CPF INTEREST RATES FROM 1 JANUARY TO 31 MARCH 2027 AND BASIC HEALTHCARE SUM FOR 2027 Press Releases",
-   "link": "https://www.moh.gov.sg/newsroom/cpf-interest-rates-from-1-january-to-31-march-2027-and-basic-healthcare-sum-for-2027/",
+   "title": "16 December 2026 16 December 2026 Glucagon-like peptide-1 receptor agonists: an overview of local adverse event reports Audiences Healthcare professional Industry member Product-type Therapeutic Products Safety Alerts",
+   "link": "https://www.hsa.gov.sg/announcements/glucagon-like-peptide-1-receptor-agonists--an-overview-of-local-adverse-event-reports/",
    "summary": "",
    "date": null,
-   "source": "MOH press room",
-   "source_id": "moh",
+   "source": "HSA announcements",
+   "source_id": "hsa",
    "cat": "sg-health",
    "topic": "Singapore health",
-   "key": "eef740d7f67ec857"
+   "key": "17bef1d9c3abd103"
   }
  ]
 }
