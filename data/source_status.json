@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T04:16:54.970324+00:00",
+ "generated": "2026-12-30T02:51:00.887316+00:00",
  "failed": 0,
  "total": 19,
  "sources": [
@@ -42,8 +42,8 @@
    "id": "bja",
    "name": "British Journal of Anaesthesia",
    "ok": true,
-   "fetched": 244,
-   "new": 0
+   "fetched": 246,
+   "new": 2
   },
   {
    "id": "anaesthesia",
@@ -57,21 +57,21 @@
    "name": "Anesthesiology (via PubMed)",
    "ok": true,
    "fetched": 50,
-   "new": 0
+   "new": 3
   },
   {
    "id": "fda-medwatch",
    "name": "FDA MedWatch safety alerts",
    "ok": true,
    "fetched": 20,
-   "new": 2
+   "new": 0
   },
   {
    "id": "hsa",
    "name": "HSA announcements",
    "ok": true,
    "fetched": 16,
-   "new": 0
+   "new": 1
   },
   {
    "id": "moh",
@@ -84,15 +84,15 @@
    "id": "st-sg",
    "name": "Straits Times Singapore",
    "ok": true,
-   "fetched": 34,
-   "new": 32
+   "fetched": 43,
+   "new": 31
   },
   {
    "id": "st-biz",
    "name": "Straits Times Business",
    "ok": true,
-   "fetched": 20,
-   "new": 18
+   "fetched": 21,
+   "new": 16
   },
   {
    "id": "cna-sg",
@@ -105,8 +105,8 @@
    "id": "cna-asia",
    "name": "CNA Asia",
    "ok": true,
-   "fetched": 16,
-   "new": 13
+   "fetched": 20,
+   "new": 19
   },
   {
    "id": "cna-biz",
@@ -119,22 +119,22 @@
    "id": "bbc-world",
    "name": "BBC World",
    "ok": true,
-   "fetched": 23,
-   "new": 15
+   "fetched": 28,
+   "new": 22
   },
   {
    "id": "bbc-biz",
    "name": "BBC Business",
    "ok": true,
-   "fetched": 50,
-   "new": 6
+   "fetched": 49,
+   "new": 5
   },
   {
    "id": "ars",
    "name": "Ars Technica",
    "ok": true,
    "fetched": 20,
-   "new": 7
+   "new": 8
   }
  ]
 }
